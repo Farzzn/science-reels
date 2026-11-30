@@ -84,6 +84,7 @@ import { ONE_WAY_LIGHT_SHORT_FRAMES, OneWayLightShort } from "./OneWayLight/Shor
 import { ONE_WAY_LIGHT_SHORT2_FRAMES, OneWayLightShort2 } from "./OneWayLight/Short2";
 import { OneWayLightThumbnail } from "./OneWayLight/Thumbnail";
 import { SAND_TO_THINK_FRAMES, SandToThink } from "./SandToThink";
+import { SAND_TO_THINK_SHORT_FRAMES, SandToThinkShort } from "./SandToThink/Short";
 import { SandToThinkThumbnail } from "./SandToThink/Thumbnail";
 
 // Each <Composition> is an entry in the sidebar!
@@ -91,6 +92,14 @@ import { SandToThinkThumbnail } from "./SandToThink/Thumbnail";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="SandToThinkShort"
+        component={SandToThinkShort}
+        durationInFrames={SAND_TO_THINK_SHORT_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="OneWayLightShort2"
         component={OneWayLightShort2}
