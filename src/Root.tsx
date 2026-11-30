@@ -82,12 +82,23 @@ import { CosmicSpeedLimitThumbnail } from "./CosmicSpeedLimit/Thumbnail";
 import { ONE_WAY_LIGHT_FRAMES, OneWayLight } from "./OneWayLight";
 import { ONE_WAY_LIGHT_SHORT_FRAMES, OneWayLightShort } from "./OneWayLight/Short";
 import { OneWayLightThumbnail } from "./OneWayLight/Thumbnail";
+import { SAND_TO_THINK_FRAMES, SandToThink } from "./SandToThink";
+import { SandToThinkThumbnail } from "./SandToThink/Thumbnail";
 
 // Each <Composition> is an entry in the sidebar!
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="SandToThink"
+        component={SandToThink}
+        durationInFrames={SAND_TO_THINK_FRAMES}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Still id="SandToThinkThumbnail" component={SandToThinkThumbnail} width={1920} height={1080} />
       <Composition
         id="CosmicSpeedLimitShort2"
         component={CosmicSpeedLimitShort2}

@@ -1,0 +1,719 @@
+1
+00:00:00,400 --> 00:00:03,660
+This is a grain of sand.
+
+2
+00:00:03,520 --> 00:00:07,790
+Melt it, grow it into a flawless crystal,
+
+3
+00:00:07,640 --> 00:00:12,060
+slice it paper-thin, and carve it with invisible
+
+4
+00:00:11,910 --> 00:00:15,050
+light and somehow, it gains the ability to
+
+5
+00:00:14,900 --> 00:00:16,220
+think.
+
+6
+00:00:16,080 --> 00:00:18,360
+Stop for a second and let that sink
+
+7
+00:00:18,210 --> 00:00:18,870
+in.
+
+8
+00:00:18,720 --> 00:00:21,790
+That tiny speck on a beach is mostly
+
+9
+00:00:21,640 --> 00:00:25,830
+quartz lifeless rock made of silicon and oxygen.
+
+10
+00:00:25,680 --> 00:00:28,790
+It has no brain, no muscles, and no
+
+11
+00:00:28,640 --> 00:00:30,270
+moving gears.
+
+12
+00:00:30,120 --> 00:00:34,900
+Yet right now, billions of microscopic structures sculpted
+
+13
+00:00:34,930 --> 00:00:37,940
+out of that exact same rock are decoding
+
+14
+00:00:37,790 --> 00:00:41,840
+this video, painting millions of pixels, and remembering
+
+15
+00:00:41,690 --> 00:00:43,340
+every word you hear.
+
+16
+00:00:43,200 --> 00:00:47,310
+How does dead stone learn to reason, calculate,
+
+17
+00:00:47,160 --> 00:00:49,010
+and remember?
+
+18
+00:00:48,880 --> 00:00:52,080
+The secret starts in a two-thousand-degree furnace.
+
+19
+00:00:52,840 --> 00:00:56,080
+To make sand think, you first have to
+
+20
+00:00:55,930 --> 00:00:57,100
+tear it apart.
+
+21
+00:00:57,230 --> 00:01:01,460
+Quartz sand is silicon locked tightly to oxygen.
+
+22
+00:01:01,310 --> 00:01:04,140
+Drop it into a blazing electric arc furnace
+
+23
+00:01:03,990 --> 00:01:07,350
+with carbon at two thousand degrees Celsius, and
+
+24
+00:01:07,200 --> 00:01:10,420
+the carbon rips the oxygen away as gas,
+
+25
+00:01:10,270 --> 00:01:12,820
+leaving raw silicon behind.
+
+26
+00:01:12,670 --> 00:01:15,420
+That silicon is still far too dirty for
+
+27
+00:01:15,270 --> 00:01:19,671
+electronics, so chemical refiners purify it to nine
+
+28
+00:01:19,852 --> 00:01:23,924
+nines ninety-nine point nine nine nine nine nine
+
+29
+00:01:23,788 --> 00:01:24,730
+nine nine percent pure.
+
+30
+00:01:24,980 --> 00:01:26,780
+Fewer than one foreign atom in every billion.
+
+31
+00:01:26,630 --> 00:01:30,880
+Next, that ultra-pure silicon melts in a glowing
+
+32
+00:01:30,730 --> 00:01:34,500
+crucible at fourteen hundred and twenty-five degrees.
+
+33
+00:01:34,630 --> 00:01:37,820
+A single tiny seed crystal dips into the
+
+34
+00:01:37,670 --> 00:01:41,460
+molten pool and slowly rises while spinning.
+
+35
+00:01:41,630 --> 00:01:46,160
+Atom by atom, liquid silicon freezes in exact
+
+36
+00:01:46,010 --> 00:01:49,730
+alignment with the seed, pulling out a gleaming,
+
+37
+00:01:49,840 --> 00:01:52,510
+flawless cylinder of single-crystal silicon.
+
+38
+00:01:52,630 --> 00:01:56,280
+A diamond wire saw slices that crystal into
+
+39
+00:01:56,380 --> 00:01:59,610
+mirror-smooth wafers less than a millimeter thick.
+
+40
+00:01:59,630 --> 00:02:01,610
+Then comes the magic of photolithography.
+
+41
+00:02:02,630 --> 00:02:07,200
+Inside a vacuum chamber, extreme ultraviolet light just
+
+42
+00:02:07,284 --> 00:02:10,240
+thirteen point five nanometers wide flashes through a
+
+43
+00:02:10,090 --> 00:02:14,390
+patterned glass mask, shrinking microscopic blueprints onto the
+
+44
+00:02:14,435 --> 00:02:18,780
+wafer and carving billions of nanoscale trenches directly
+
+45
+00:02:18,630 --> 00:02:19,590
+into the crystal.
+
+46
+00:02:20,807 --> 00:02:24,667
+Why carve a flawless crystal this precisely?
+
+47
+00:02:24,517 --> 00:02:27,867
+Because pure silicon has a problem.
+
+48
+00:02:27,717 --> 00:02:32,107
+Every silicon atom holds four outer electrons, locked
+
+49
+00:02:31,957 --> 00:02:34,807
+tightly with its four neighbors in a rigid
+
+50
+00:02:34,657 --> 00:02:35,957
+diamond lattice.
+
+51
+00:02:36,477 --> 00:02:38,827
+Nothing can flow.
+
+52
+00:02:38,677 --> 00:02:41,592
+Pure silicon is basically an insulator.
+
+53
+00:02:41,717 --> 00:02:46,437
+So engineers deliberately break that perfection by injecting
+
+54
+00:02:46,287 --> 00:02:49,977
+trace impurities a process called doping.
+
+55
+00:02:50,187 --> 00:02:53,867
+Slip in phosphorus atoms, which carry five outer
+
+56
+00:02:53,717 --> 00:02:56,977
+electrons, and each one leaves behind a loose
+
+57
+00:02:56,827 --> 00:02:59,337
+extra electron free to roam.
+
+58
+00:02:59,197 --> 00:03:01,417
+That is N-type silicon.
+
+59
+00:03:01,557 --> 00:03:05,347
+Slip in boron atoms, with only three electrons,
+
+60
+00:03:05,197 --> 00:03:09,107
+and they leave behind empty gaps called holes.
+
+61
+00:03:08,957 --> 00:03:11,817
+That is P-type silicon.
+
+62
+00:03:11,677 --> 00:03:14,647
+Now arrange them together, and you build the
+
+63
+00:03:14,497 --> 00:03:18,407
+most important invention of the modern world: a
+
+64
+00:03:18,257 --> 00:03:20,067
+transistor.
+
+65
+00:03:19,917 --> 00:03:23,687
+Imagine a tiny block of P-type silicon holding
+
+66
+00:03:23,537 --> 00:03:26,907
+two N-type islands on either side called the
+
+67
+00:03:26,757 --> 00:03:28,487
+Source and the Drain.
+
+68
+00:03:28,397 --> 00:03:31,387
+Between them lies a narrow gap that blocks
+
+69
+00:03:31,237 --> 00:03:33,587
+electricity cold.
+
+70
+00:03:33,437 --> 00:03:36,947
+Directly over that gap sits a microscopic sheet
+
+71
+00:03:36,797 --> 00:03:40,327
+of glass insulator, topped by a metallic pad
+
+72
+00:03:40,177 --> 00:03:41,647
+called the Gate.
+
+73
+00:03:41,837 --> 00:03:45,147
+With zero volts on the Gate, electrons pile
+
+74
+00:03:44,997 --> 00:03:47,187
+up at the Source, trapped.
+
+75
+00:03:47,037 --> 00:03:49,497
+That is a digital zero.
+
+76
+00:03:49,357 --> 00:03:52,087
+Now apply a tiny positive voltage to the
+
+77
+00:03:51,937 --> 00:03:52,637
+Gate.
+
+78
+00:03:52,517 --> 00:03:55,987
+Its electric field reaches right through the glass,
+
+79
+00:03:55,837 --> 00:03:59,707
+pulling electrons upward into a glowing conductive bridge
+
+80
+00:03:59,557 --> 00:04:01,172
+beneath the insulator.
+
+81
+00:04:01,237 --> 00:04:04,827
+Suddenly current surges from Source to Drain.
+
+82
+00:04:04,677 --> 00:04:06,917
+That is a digital one.
+
+83
+00:04:06,797 --> 00:04:10,037
+No mechanical lever, no moving parts just an
+
+84
+00:04:09,887 --> 00:04:13,937
+invisible electric field flipping rock between off and
+
+85
+00:04:13,787 --> 00:04:16,667
+on, billions of times every second.
+
+86
+00:04:17,381 --> 00:04:20,041
+One switch alone cannot think.
+
+87
+00:04:19,931 --> 00:04:24,081
+Thought begins the moment one transistor's output controls
+
+88
+00:04:23,931 --> 00:04:26,321
+another transistor's gate.
+
+89
+00:04:26,171 --> 00:04:29,761
+From that single idea, we build logic gates
+
+90
+00:04:29,611 --> 00:04:32,651
+physical circuits that make decisions.
+
+91
+00:04:32,531 --> 00:04:35,711
+Start with the simplest: the NOT gate, or
+
+92
+00:04:35,561 --> 00:04:36,201
+inverter.
+
+93
+00:04:36,811 --> 00:04:39,481
+Connect the output line to power at the
+
+94
+00:04:39,331 --> 00:04:41,921
+top, and place one transistor below it leading
+
+95
+00:04:41,771 --> 00:04:42,831
+to ground.
+
+96
+00:04:42,691 --> 00:04:45,721
+Send in a zero, and the transistor stays
+
+97
+00:04:45,571 --> 00:04:48,661
+shut, so the output stays charged high at
+
+98
+00:04:48,511 --> 00:04:49,321
+one.
+
+99
+00:04:49,171 --> 00:04:51,681
+Send in a one, and the transistor opens
+
+100
+00:04:51,531 --> 00:04:54,951
+a drain straight to ground, collapsing the output
+
+101
+00:04:54,801 --> 00:04:55,681
+to zero.
+
+102
+00:04:55,531 --> 00:04:58,281
+It flips truth upside down.
+
+103
+00:04:58,131 --> 00:05:01,291
+Now wire two transistors in series along a
+
+104
+00:05:01,141 --> 00:05:02,881
+single copper path.
+
+105
+00:05:02,731 --> 00:05:04,921
+That is an AND gate.
+
+106
+00:05:04,771 --> 00:05:06,981
+Turn on only the first input, and the
+
+107
+00:05:06,831 --> 00:05:10,161
+second bridge stays broken output zero.
+
+108
+00:05:10,011 --> 00:05:13,431
+Turn on only the second, still blocked output
+
+109
+00:05:13,281 --> 00:05:14,361
+zero.
+
+110
+00:05:14,241 --> 00:05:17,001
+Only when input A and input B are
+
+111
+00:05:16,851 --> 00:05:20,561
+both one do both bridges open together, letting
+
+112
+00:05:20,411 --> 00:05:22,641
+current flood the output.
+
+113
+00:05:22,491 --> 00:05:25,361
+Now move those same two transistors side by
+
+114
+00:05:25,211 --> 00:05:27,601
+side on parallel copper tracks.
+
+115
+00:05:27,451 --> 00:05:29,681
+That is an OR gate.
+
+116
+00:05:29,946 --> 00:05:33,041
+Energize input A, input B, or both, and
+
+117
+00:05:32,891 --> 00:05:36,641
+electricity finds an open highway to the output.
+
+118
+00:05:36,806 --> 00:05:39,331
+Wire just a few of these NOT, AND,
+
+119
+00:05:39,181 --> 00:05:43,481
+and OR gates together, and something extraordinary happens.
+
+120
+00:05:43,461 --> 00:05:46,401
+Feed in one plus one in binary.
+
+121
+00:05:46,251 --> 00:05:49,041
+One group computes the sum bit zero.
+
+122
+00:05:48,891 --> 00:05:52,001
+The AND gate computes the carry bit one.
+
+123
+00:05:51,851 --> 00:05:55,981
+Together they output one zero: the binary number
+
+124
+00:05:56,011 --> 00:05:56,791
+two.
+
+125
+00:05:57,081 --> 00:05:59,611
+Carved sand just did arithmetic.
+
+126
+00:06:00,329 --> 00:06:04,379
+Doing math is astonishing until you notice a
+
+127
+00:06:04,229 --> 00:06:05,789
+fatal catch.
+
+128
+00:06:05,639 --> 00:06:08,709
+The instant you remove the input voltage, every
+
+129
+00:06:08,559 --> 00:06:12,619
+signal collapses and the answer vanishes forever.
+
+130
+00:06:12,479 --> 00:06:15,289
+A calculator that forgets its own answer the
+
+131
+00:06:15,139 --> 00:06:18,349
+microsecond it finishes cannot think.
+
+132
+00:06:18,199 --> 00:06:22,269
+To truly think, sand needs memory.
+
+133
+00:06:22,119 --> 00:06:24,299
+And the trick that creates memory out of
+
+134
+00:06:24,149 --> 00:06:26,979
+thin air is stunningly simple.
+
+135
+00:06:27,159 --> 00:06:29,669
+Take just two NOT gates and wire them
+
+136
+00:06:29,519 --> 00:06:32,429
+nose to tail in a closed loop the
+
+137
+00:06:32,279 --> 00:06:34,979
+output of the first feeds the input of
+
+138
+00:06:34,829 --> 00:06:37,479
+the second, and the output of the second
+
+139
+00:06:37,329 --> 00:06:40,069
+loops straight back into the first.
+
+140
+00:06:39,959 --> 00:06:43,359
+Now pulse a one into the left side.
+
+141
+00:06:43,239 --> 00:06:45,629
+The first inverter flips it to zero.
+
+142
+00:06:45,479 --> 00:06:48,509
+That zero enters the second inverter, which flips
+
+143
+00:06:48,359 --> 00:06:51,009
+it right back to one feeding the exact
+
+144
+00:06:50,859 --> 00:06:53,999
+signal the first inverter needs to stay locked!
+
+145
+00:06:53,879 --> 00:06:56,789
+Now disconnect the input completely.
+
+146
+00:06:56,679 --> 00:06:58,079
+Nothing fades.
+
+147
+00:06:57,959 --> 00:07:00,449
+The two transistors hold each other in a
+
+148
+00:07:00,299 --> 00:07:04,029
+permanent stalemate, trapping a single bit of information
+
+149
+00:07:03,879 --> 00:07:06,169
+as long as power stays on.
+
+150
+00:07:06,039 --> 00:07:07,869
+Want to change that memory?
+
+151
+00:07:07,719 --> 00:07:11,349
+Two tiny access switches briefly overpower the loop
+
+152
+00:07:11,199 --> 00:07:14,549
+with a zero, snapping the entire circuit into
+
+153
+00:07:14,399 --> 00:07:16,839
+the opposite locked state.
+
+154
+00:07:16,719 --> 00:07:20,389
+That six-transistor trap is an SRAM memory cell.
+
+155
+00:07:20,599 --> 00:07:23,309
+Stack millions of them side by side, and
+
+156
+00:07:23,159 --> 00:07:27,669
+carved sand remembers numbers, words, images, and entire
+
+157
+00:07:27,519 --> 00:07:28,159
+programs.
+
+158
+00:07:29,256 --> 00:07:32,566
+Now step back and put all the pieces
+
+159
+00:07:32,416 --> 00:07:33,286
+together.
+
+160
+00:07:33,136 --> 00:07:37,376
+Above those carved silicon switches rise more than
+
+161
+00:07:37,226 --> 00:07:42,116
+a dozen microscopic skyscraper floors of copper wiring,
+
+162
+00:07:41,976 --> 00:07:45,026
+linking logic gates to memory cells in an
+
+163
+00:07:45,306 --> 00:07:48,416
+impossibly dense three-dimensional city.
+
+164
+00:07:48,296 --> 00:07:51,726
+A tiny vibrating crystal sends out a relentless
+
+165
+00:07:51,576 --> 00:07:56,356
+clock pulse billions of synchronized beats every second
+
+166
+00:07:56,216 --> 00:08:00,426
+marching electrons from memory, through logic, and back
+
+167
+00:08:00,276 --> 00:08:03,266
+into memory in perfect rhythm.
+
+168
+00:08:03,136 --> 00:08:07,576
+Zoom out from one single transistor, past thousands
+
+169
+00:08:07,426 --> 00:08:11,926
+of adders, past millions of memory traps, across
+
+170
+00:08:11,776 --> 00:08:14,846
+tens of billions of switches gleaming on a
+
+171
+00:08:14,696 --> 00:08:19,006
+fingernail-sized chip until it sits right back beside
+
+172
+00:08:18,856 --> 00:08:22,236
+the single grain of sand where we began.
+
+173
+00:08:22,096 --> 00:08:26,046
+Melt rock, grow order, carve it with light,
+
+174
+00:08:25,906 --> 00:08:30,686
+wire switches into logic, loop logic into memory
+
+175
+00:08:30,536 --> 00:08:34,616
+and inanimate sand wakes up to compute the
+
+176
+00:08:34,466 --> 00:08:35,886
+universe.
+
+177
+00:08:35,736 --> 00:08:38,326
+If watching rock learn to think blew your
+
+178
+00:08:38,176 --> 00:08:41,036
+mind, hit subscribe, and tell me in the
+
+179
+00:08:40,886 --> 00:08:43,606
+comments which part of a computer chip you
+
+180
+00:08:43,589 --> 00:08:45,036
+want to fly inside next.

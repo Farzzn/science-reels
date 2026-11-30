@@ -1,0 +1,41 @@
+{
+  "total": 526.464,
+  "chapters": [
+    {
+      "id": "ch0",
+      "title": "A Grain of Sand That Thinks",
+      "start": 0.4,
+      "end": 51.94
+    },
+    {
+      "id": "ch1",
+      "title": "From Sand to Mirror Crystal",
+      "start": 52.79,
+      "end": 139.947
+    },
+    {
+      "id": "ch2",
+      "title": "The Switch With No Moving Parts",
+      "start": 140.797,
+      "end": 256.521
+    },
+    {
+      "id": "ch3",
+      "title": "Teaching Switches to Reason",
+      "start": 257.371,
+      "end": 359.469
+    },
+    {
+      "id": "ch4",
+      "title": "How Sand Remembers",
+      "start": 360.319,
+      "end": 448.406
+    },
+    {
+      "id": "ch5",
+      "title": "Billions of Grains Thinking as One",
+      "start": 449.256,
+      "end": 525.064
+    }
+  ]
+}
