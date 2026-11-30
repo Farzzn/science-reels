@@ -58,7 +58,7 @@ const SceneRunner: React.FC<{
         pose={(t) => built.pose(t, camera)}
         samples={samples}
         shutter={0.3}
-        msaa={4}
+        msaa={0}
         bloom={
           bloom === false
             ? false
@@ -104,7 +104,7 @@ export const Stage3D: React.FC<{
           height={height}
           dpr={1}
           shadows="percentage"
-          gl={{ antialias: true, powerPreference: "high-performance" }}
+          gl={{ antialias: true, preserveDrawingBuffer: true, powerPreference: "high-performance" }}
           camera={{ near: 0.05, far: 450, fov: 36 }}
           onCreated={({ gl }) => {
             gl.toneMapping = ACESFilmicToneMapping;

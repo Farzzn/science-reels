@@ -168,7 +168,9 @@ export const Ch5ScaleAndOutro: React.FC = () => {
         emissive: new Color(PAL.signalGate),
         emissiveIntensity: 0.85,
         roughness: 0.12,
-        transmission: 0.65,
+        transparent: true,
+        opacity: 0.85,
+        clearcoat: 1.0,
         ior: 1.544,
         envMap,
       });

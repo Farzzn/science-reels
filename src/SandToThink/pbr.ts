@@ -377,17 +377,15 @@ export const makeMoltenTexture = (seed = 505) => {
 export const makeQuartzMaterial = (envMap: Texture) =>
   new MeshPhysicalMaterial({
     color: new Color("#f0cfa0"),
-    roughness: 0.16,
-    metalness: 0.02,
-    transmission: 0.64,
-    thickness: 1.4,
-    ior: 1.544, // True refractive index of natural quartz
-    clearcoat: 0.9,
-    clearcoatRoughness: 0.14,
-    attenuationColor: new Color("#d99a4a"),
-    attenuationDistance: 1.8,
+    roughness: 0.14,
+    metalness: 0.04,
+    transparent: true,
+    opacity: 0.78,
+    ior: 1.544, // True refractive index of natural quartz (single-pass for fast CPU WebGL!)
+    clearcoat: 1.0,
+    clearcoatRoughness: 0.1,
     envMap,
-    envMapIntensity: 1.5,
+    envMapIntensity: 1.75,
   });
 
 export const makeCopperMaterial = (
@@ -428,16 +426,15 @@ export const makeOxideGlassMaterial = (envMap: Texture) =>
   new MeshPhysicalMaterial({
     color: new Color("#a8e2ff"),
     roughness: 0.09,
-    metalness: 0.0,
-    transmission: 0.72,
+    metalness: 0.05,
     transparent: true,
-    opacity: 0.88,
-    thickness: 0.45,
-    ior: 1.46, // True refractive index of fused SiO2 gate oxide
+    opacity: 0.44,
+    ior: 1.46, // Single-pass frosted SiO2 glass (no costly transmission double-render!)
     clearcoat: 1.0,
     clearcoatRoughness: 0.06,
+    depthWrite: false,
     envMap,
-    envMapIntensity: 1.6,
+    envMapIntensity: 1.8,
   });
 
 export const buildQuartzGrain = (envMap: Texture, seed = 17, scale = 1) => {
@@ -520,7 +517,7 @@ export const buildGroundedStage = (
   );
   key.position.set(7.5, 12, 8.5);
   key.castShadow = true;
-  key.shadow.mapSize.set(2048, 2048);
+  key.shadow.mapSize.set(1024, 1024);
   key.shadow.camera.near = 1;
   key.shadow.camera.far = 42;
   key.shadow.camera.left = -12;

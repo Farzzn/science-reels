@@ -598,7 +598,7 @@ export const Ch0Hook: React.FC = () => {
           position="top-left"
         />
 
-        <Sequence from={fHow} durationInFrames={Math.max(30, howEnd - fHow)} hidden>
+        <Sequence from={fHow} durationInFrames={Math.max(30, howEnd - fHow)}>
           <KineticPunch
             word="HOW?"
             sub="DEAD STONE → REASONING & MEMORY"
