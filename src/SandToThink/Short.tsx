@@ -259,15 +259,10 @@ const ShortSubtitleLayer: React.FC = () => {
           flexWrap: "wrap",
           justifyContent: "center",
           alignItems: "center",
-          columnGap: 16,
-          rowGap: 6,
-          background: "rgba(5, 10, 24, 0.84)",
-          border: "1.5px solid rgba(62, 224, 255, 0.28)",
-          borderRadius: 24,
-          padding: "16px 32px",
-          maxWidth: 940,
+          columnGap: 18,
+          rowGap: 8,
+          maxWidth: 960,
           textAlign: "center",
-          boxShadow: "0 14px 42px rgba(0, 0, 0, 0.82)",
         }}
       >
         {activeChunk.words.map((w, idx) => {
@@ -280,15 +275,17 @@ const ShortSubtitleLayer: React.FC = () => {
               style={{
                 fontFamily: INTER,
                 fontWeight: 900,
-                fontSize: 46,
+                fontSize: 50,
                 lineHeight: 1.24,
                 color: col,
                 letterSpacing: 0.4,
-                transform: isCurrent ? "scale(1.06)" : "scale(1)",
+                transform: isCurrent ? "scale(1.07)" : "scale(1)",
                 display: "inline-block",
+                WebkitTextStroke: "3px rgba(4, 8, 18, 0.92)",
+                paintOrder: "stroke fill",
                 textShadow: isCurrent
-                  ? glow(C.gold, 12)
-                  : "0 4px 16px rgba(0, 0, 0, 0.95)",
+                  ? `0 5px 18px rgba(0, 0, 0, 0.98), ${glow(C.gold, 10)}`
+                  : "0 5px 18px rgba(0, 0, 0, 0.98), 0 0 28px rgba(0, 0, 0, 0.88)",
               }}
             >
               {w.w}
@@ -714,7 +711,7 @@ export const SandToThinkShort: React.FC = () => {
         g.add(ring, lens);
         const setLit = (v: number, hex = PAL.signalHigh) => {
           lensMat.emissive.set(hex);
-          lensMat.emissiveIntensity = v * 1.15;
+          lensMat.emissiveIntensity = v * 0.68;
           lensMat.color.set(v > 0.35 ? hex : "#1b2436");
         };
         return { group: g, setLit };
@@ -1482,8 +1479,8 @@ export const SandToThinkShort: React.FC = () => {
         const mat = new MeshStandardMaterial({
           color: new Color(hex),
           emissive: new Color(hex),
-          emissiveIntensity: 2.6,
-          roughness: 0.12,
+          emissiveIntensity: 1.35,
+          roughness: 0.14,
         });
         const m = new Mesh(new SphereGeometry(r, 16, 12), mat);
         m.visible = false;
@@ -1909,11 +1906,11 @@ export const SandToThinkShort: React.FC = () => {
             inv2.update({ gateLevel: pLatch, sourceLive: 1, flowPhase: fp, showField: pLatch });
             qArcMat.color.set(pLatch > 0.35 ? PAL.signalHigh : "#9a5c3a");
             qArcMat.emissive.set(PAL.signalHigh);
-            qArcMat.emissiveIntensity = pLatch * 0.92;
+            qArcMat.emissiveIntensity = pLatch * 0.62;
             qbArcMat.color.set("#8f4a40");
             qbArcMat.emissive.set(PAL.signalLow);
-            qbArcMat.emissiveIntensity = pLatch * 0.25;
-            qPillMat.emissiveIntensity = pLatch * 1.35;
+            qbArcMat.emissiveIntensity = pLatch * 0.22;
+            qPillMat.emissiveIntensity = pLatch * 0.78;
             qPillMat.color.set(pLatch > 0.35 ? PAL.signalHigh : "#1c283d");
             qbPillMat.emissiveIntensity = pLatch * 0.28;
             extProbe.visible = pRetract < 0.98;
@@ -1986,13 +1983,13 @@ export const SandToThinkShort: React.FC = () => {
         const clkPulse = t >= fQuartzClk - 8 ? 1 : 0.25;
         clkRing.visible = clkPulse > 0.3;
         clkRing.scale.setScalar(0.55 + clkU * 2.1);
-        clkRingMat.opacity = (1 - clkU) * 0.72 * clkPulse;
-        clkCrystalMat.emissiveIntensity = 0.45 + (1 - clkU) * 1.45 * clkPulse;
+        clkRingMat.opacity = (1 - clkU) * 0.68 * clkPulse;
+        clkCrystalMat.emissiveIntensity = 0.35 + (1 - clkU) * 0.75 * clkPulse;
 
         // Act 5A: Program Instructions lighting up in RAM (01 LOAD -> 02 ADD -> 03 STORE)
-        ramLedMats[0].emissiveIntensity = t >= fLoadNum ? 1.85 : 0.18;
-        ramLedMats[1].emissiveIntensity = t >= fAddAnoth ? 1.85 : 0.18;
-        ramLedMats[2].emissiveIntensity = t >= fStoreRes ? 1.85 : 0.18;
+        ramLedMats[0].emissiveIntensity = t >= fLoadNum ? 0.92 : 0.16;
+        ramLedMats[1].emissiveIntensity = t >= fAddAnoth ? 0.92 : 0.16;
+        ramLedMats[2].emissiveIntensity = t >= fStoreRes ? 0.92 : 0.16;
         if (t < fControlUnit) {
           cpuRam.setGlow(0.95, PAL.signalHigh);
         } else if (t < fFetch) {
@@ -2120,8 +2117,8 @@ export const SandToThinkShort: React.FC = () => {
         mood="lab"
         bgColor={PAL.bgLab}
         fogDensity={0.016}
-        exposure={0.88}
-        bloom={{ strength: 0.28, radius: 0.42, threshold: 1.42 }}
+        exposure={0.82}
+        bloom={{ strength: 0.16, radius: 0.32, threshold: 1.55 }}
         build={build}
       >
         {/* Act 0 Top Pills */}

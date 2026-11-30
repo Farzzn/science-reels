@@ -220,9 +220,9 @@ export const buildMosfetRig = (
   // 6. Electrostatic Field Beams piercing through Glass Oxide (visible right on the front cutaway!)
   const fieldGroup = new Group();
   const fieldMat = new MeshStandardMaterial({
-    color: new Color(PAL.signalGate),
-    emissive: new Color(PAL.signalGate),
-    emissiveIntensity: 1.45,
+    color: new Color("#ffae24"),
+    emissive: new Color("#ffa81c"),
+    emissiveIntensity: 0.9,
     transparent: true,
     opacity: 0,
     depthWrite: false,
@@ -240,7 +240,7 @@ export const buildMosfetRig = (
 
   // 7. Instanced Glowing Electrons flowing Source -> Channel -> Drain (front cutaway lane clearly visible!)
   const eGeo = new SphereGeometry(0.064, 12, 10);
-  const eMat = makeElectronMaterial(PAL.signalHigh, 1.85);
+  const eMat = makeElectronMaterial(PAL.signalHigh, 1.15);
   const electrons = new InstancedMesh(eGeo, eMat, nElectrons);
   electrons.renderOrder = 3;
   const eSeeds = Array.from({ length: nElectrons }, (_, idx) => ({
@@ -283,36 +283,36 @@ export const buildMosfetRig = (
 
     // Gate electrode & rim energize rich burnished gold (no whiteout bloom!)
     gateCopperMat.emissive.set(PAL.signalGate);
-    gateCopperMat.emissiveIntensity = g * 0.16;
-    (gateRim.material as MeshStandardMaterial).emissiveIntensity = 0.08 + g * 0.85;
+    gateCopperMat.emissiveIntensity = g * 0.14;
+    (gateRim.material as MeshStandardMaterial).emissiveIntensity = 0.06 + g * 0.42;
 
     // Source & Drain terminals glow crisp electric cyan when energized
     srcCopperMat.emissive.set(PAL.signalHigh);
-    srcCopperMat.emissiveIntensity = src * 0.36;
+    srcCopperMat.emissiveIntensity = src * 0.24;
     drnCopperMat.emissive.set(PAL.signalHigh);
-    drnCopperMat.emissiveIntensity = flowOn * 0.58;
+    drnCopperMat.emissiveIntensity = flowOn * 0.36;
 
     // Drain N-well brightens when current floods through channel
     (drnWell.material as MeshPhysicalMaterial).emissive.set(
       flowOn > 0.15 ? "#1289a6" : "#083e4a",
     );
     (drnWell.material as MeshPhysicalMaterial).emissiveIntensity =
-      0.32 + flowOn * 0.82;
+      0.24 + flowOn * 0.48;
 
-    // Conductive N-channel materializes directly beneath the frosted glass oxide
+    // Conductive N-channel materializes directly beneath the frosted glass oxide (translucent so electrons & field lines stay crisp!)
     channelMesh.visible = g > 0.02;
     channelMesh.scale.set(0.3 + 0.7 * g, 0.35 + 0.65 * g, 1);
-    channelMat.opacity = g * 0.9;
-    channelMat.emissiveIntensity = g * (0.95 + flowOn * 0.85);
+    channelMat.opacity = g * 0.48;
+    channelMat.emissiveIntensity = g * (0.42 + flowOn * 0.38);
 
-    // Electric field lines piercing oxide
+    // Electric field lines piercing oxide (saturated amber-gold, zero blowout)
     const fVis = g * fieldAmt * revG;
     fieldGroup.visible = fVis > 0.02;
-    fieldMat.opacity = fVis * 0.85;
-    fieldMat.emissiveIntensity = 1.0 + fVis * 1.1;
+    fieldMat.opacity = fVis * 0.88;
+    fieldMat.emissiveIntensity = 0.55 + fVis * 0.55;
 
     if (channelLight) {
-      channelLight.intensity = g * (0.9 + flowOn * 1.8);
+      channelLight.intensity = g * (0.35 + flowOn * 0.55);
       channelLight.color.set(flowOn > 0.3 ? PAL.signalHigh : PAL.signalGate);
     }
 
