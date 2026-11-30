@@ -1,6 +1,6 @@
-// Synthesizes a clean, subtle, physically-timed 48 kHz mono SFX track for "SandToThinkShort"
-// strictly anchored to Whisper phrase timestamps in public/sandtothink/short-words.json.
-// Pure Node.js PCM WAV synthesis (zero Python/scipy dependency, deterministic seeded PRNG).
+// Synthesizes a clean, subtle, physically-timed 48 kHz mono SFX track for the standalone 2.8-min
+// 9:16 3D explainer "SandToThinkShort", strictly anchored to public/sandtothink/short-words.json.
+// Pure Node.js PCM WAV synthesis (deterministic seeded PRNG, zero external deps).
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -9,7 +9,7 @@ const shortData = JSON.parse(fs.readFileSync(path.join(ROOT, 'short-words.json')
 const words = shortData.words;
 
 const SR = 48000;
-const totalSec = shortData.duration + 4.0;
+const totalSec = shortData.duration + 2.4;
 const N = Math.ceil(totalSec * SR);
 const buf = new Float32Array(N);
 
@@ -26,7 +26,7 @@ const phraseTime = (phrase) => {
       if (!target.startsWith(acc)) break;
     }
   }
-  console.warn(`WARN: phrase not found -> "${phrase}"`);
+  console.warn(`WARN: SFX phrase not found -> "${phrase}"`);
   return 0;
 };
 
@@ -62,7 +62,7 @@ const addSubRumble = (t0, dur, amp = 0.22) => {
 
 const addCrystalChime = (t0, freq = 523.25, dur = 1.4, amp = 0.16) => {
   mixAt(t0, dur, (t, u) => {
-    const env = Math.min(1, t / 0.015) * Math.exp(-t * 3.2) * (1 - u);
+    const env = Math.min(1, t / 0.015) * Math.exp(-t * 3.1) * (1 - u);
     const sig =
       Math.sin(2 * Math.PI * freq * t) * 0.55 +
       Math.sin(2 * Math.PI * freq * 2.0 * t) * 0.28 * Math.exp(-t * 2.6) +
@@ -71,9 +71,9 @@ const addCrystalChime = (t0, freq = 523.25, dur = 1.4, amp = 0.16) => {
   });
 };
 
-const addLaserPulse = (t0, dur = 0.85, amp = 0.22) => {
+const addLaserPulse = (t0, dur = 0.9, amp = 0.22) => {
   mixAt(t0, dur, (t, u) => {
-    const env = Math.min(1, t / 0.012) * Math.exp(-t * 4.4);
+    const env = Math.min(1, t / 0.012) * Math.exp(-t * 4.3);
     const phase = 2 * Math.PI * (190 * t + (1480 / 4.5) * (1 - Math.exp(-t * 4.5)));
     return (Math.sin(phase) * 0.7 + Math.sin(phase * 2) * 0.22 + rand() * 0.08 * (1 - u)) * env * amp;
   });
@@ -81,10 +81,10 @@ const addLaserPulse = (t0, dur = 0.85, amp = 0.22) => {
 
 const addSwitchClick = (t0, high = true, amp = 0.24) => {
   const f = high ? 880 : 392;
-  mixAt(t0, 0.18, (t) => {
-    const env = Math.min(1, t / 0.003) * Math.exp(-t * 28);
+  mixAt(t0, 0.16, (t) => {
+    const env = Math.min(1, t / 0.003) * Math.exp(-t * 30);
     const body = Math.sin(2 * Math.PI * f * t) * 0.65 + Math.sin(2 * Math.PI * f * 1.5 * t) * 0.35;
-    const snap = Math.exp(-t * 140) * rand() * 1.6;
+    const snap = Math.exp(-t * 140) * rand() * 1.5;
     return (body + snap) * env * amp;
   });
 };
@@ -97,7 +97,7 @@ const addSubDrop = (t0, dur = 1.0, amp = 0.28) => {
   });
 };
 
-const addWhoosh = (t0, dur = 0.55, amp = 0.15) => {
+const addWhoosh = (t0, dur = 0.55, amp = 0.14) => {
   let lp = 0;
   let hp = 0;
   mixAt(t0, dur, (_t, u) => {
@@ -109,51 +109,89 @@ const addWhoosh = (t0, dur = 0.55, amp = 0.15) => {
   });
 };
 
-// ---- Schedule physically-grounded SFX on exact narration timestamps ----
-// Stage 0: Grain -> Molten -> Crystal -> Wafers -> EUV -> Think
-addSubRumble(phraseTime('Melt it'), 2.1, 0.22);
-addCrystalChime(phraseTime('flawless crystal'), 523.25, 1.5, 0.17);
+const addDataZip = (t0, freqStart = 420, freqEnd = 960, dur = 0.42, amp = 0.16) => {
+  mixAt(t0, dur, (t, u) => {
+    const env = Math.sin(u * Math.PI) ** 1.3;
+    const f = freqStart + (freqEnd - freqStart) * u;
+    return (Math.sin(2 * Math.PI * f * t) * 0.65 + Math.sin(2 * Math.PI * f * 1.5 * t) * 0.25) * env * amp;
+  });
+};
+
+// ---- Act 0: Sand -> Melt -> Crystal -> Wafers -> EUV -> HOW? ----
+addSubRumble(phraseTime('Melt it'), 2.3, 0.22);
+addCrystalChime(phraseTime('flawless crystal'), 523.25, 1.6, 0.17);
 addWhoosh(phraseTime('slice it'), 0.6, 0.15);
 addLaserPulse(phraseTime('invisible light'), 0.9, 0.22);
 addCrystalChime(phraseTime('learns to think'), 659.25, 1.5, 0.16);
-
-// Beat 1: HOW? Kinetic punch
 addSubDrop(phraseTime('How'), 0.95, 0.28);
 addSwitchClick(phraseTime('How') + 0.02, true, 0.22);
 
-// Stage 2: Cutaway MOSFET Transistor
+// ---- Act 1: MOSFET Transistor ----
 addWhoosh(phraseTime('Inside sit'), 0.55, 0.14);
 addSwitchClick(phraseTime('Zero volts'), false, 0.22);
 addCrystalChime(phraseTime('tiny charge'), 523.25, 1.3, 0.18);
 addSwitchClick(phraseTime('glowing bridge'), true, 0.24);
 addCrystalChime(phraseTime('digital one'), 659.25, 1.2, 0.16);
-const tZeroMoving = phraseTime('Zero moving parts');
-addSwitchClick(tZeroMoving + 0.12, false, 0.16);
-addSwitchClick(tZeroMoving + 0.42, true, 0.16);
-addSwitchClick(tZeroMoving + 0.72, false, 0.16);
-addSwitchClick(tZeroMoving + 1.02, true, 0.16);
+const tZeroMov = phraseTime('Zero moving parts');
+for (let i = 0; i < 6; i++) addSwitchClick(tZeroMov + 0.2 + i * 0.36, i % 2 === 1, 0.14);
 
-// Stage 3: AND Gate -> OR Gate slide
-addWhoosh(phraseTime('Wire two switches'), 0.55, 0.14);
-addSwitchClick(phraseTime('both must'), false, 0.18);
-addCrystalChime(phraseTime('an AND gate'), 659.25, 1.2, 0.18);
-addWhoosh(phraseTime('Slide them parallel'), 0.65, 0.16);
-addSwitchClick(phraseTime('either works'), true, 0.2);
-addCrystalChime(phraseTime('an OR gate'), 783.99, 1.2, 0.18);
+// ---- Act 2: Logic Gates (NOT, AND, OR, XOR) ----
+addWhoosh(phraseTime('Now wire transistors'), 0.6, 0.14);
+addSwitchClick(phraseTime('zero becomes one'), true, 0.2);
+addSwitchClick(phraseTime('one becomes zero'), false, 0.22);
+addWhoosh(phraseTime('Wire two in series'), 0.55, 0.14);
+addCrystalChime(phraseTime('an AND gate'), 659.25, 1.1, 0.17);
+addWhoosh(phraseTime('Slide them parallel'), 0.6, 0.15);
+addCrystalChime(phraseTime('an OR gate'), 783.99, 1.1, 0.17);
+addWhoosh(phraseTime('Combine them to reject'), 0.55, 0.14);
+addSwitchClick(phraseTime('an XOR gate'), true, 0.22);
+addCrystalChime(phraseTime('inputs disagree'), 880, 1.2, 0.16);
 
-// Stage 4: Cross-Coupled Inverter Memory Loop
-addWhoosh(phraseTime('Loop two inverters'), 0.6, 0.15);
-addCrystalChime(phraseTime('nose to tail'), 587.33, 1.2, 0.16);
+// ---- Act 3: Half Adder -> ALU ----
+addWhoosh(phraseTime('Now combine just'), 0.6, 0.14);
+addSwitchClick(phraseTime('Feed in one plus'), true, 0.2);
+addCrystalChime(phraseTime('carry bit of one'), 783.99, 1.4, 0.19);
+addCrystalChime(phraseTime('which is two'), 1046.5, 1.5, 0.16);
+addWhoosh(phraseTime('Chain dozens together'), 0.85, 0.16);
+addCrystalChime(phraseTime('the ALU'), 659.25, 1.6, 0.18);
+
+// ---- Act 4: Memory (SRAM Loop -> RAM Grid) ----
+addSubDrop(phraseTime('forgets the answer'), 1.1, 0.26);
+addWhoosh(phraseTime('So loop two'), 0.6, 0.15);
+addCrystalChime(phraseTime('Pulse a one'), 587.33, 1.2, 0.17);
 addWhoosh(phraseTime('disconnect the input'), 0.5, 0.15);
-addSwitchClick(phraseTime('lock each other'), true, 0.25);
-addCrystalChime(phraseTime('trapping memory'), 523.25, 2.0, 0.17);
-addCrystalChime(phraseTime('trapping memory') + 0.18, 783.99, 1.8, 0.14);
+addSwitchClick(phraseTime('lock each other'), true, 0.24);
+addCrystalChime(phraseTime('trapping memory'), 523.25, 1.8, 0.16);
+addWhoosh(phraseTime('Stack millions'), 0.9, 0.16);
+addCrystalChime(phraseTime('address in RAM'), 783.99, 1.4, 0.16);
 
-// End-Card Pop Chime
-const tWatch = phraseTime('Watch the full');
-addWhoosh(tWatch - 0.15, 0.45, 0.13);
-addCrystalChime(tWatch, 659.25, 1.6, 0.15);
-addCrystalChime(tWatch + 0.14, 1046.5, 1.8, 0.12);
+// ---- Act 5: Program Instructions -> Control Unit & Quartz Clock ----
+addDataZip(phraseTime('load a number'), 420, 740, 0.4, 0.16);
+addDataZip(phraseTime('add another'), 540, 880, 0.4, 0.16);
+addDataZip(phraseTime('store the result'), 660, 1020, 0.45, 0.16);
+addCrystalChime(phraseTime('is a program'), 659.25, 1.3, 0.16);
+addWhoosh(phraseTime('The Control Unit'), 0.65, 0.15);
+const tClockStart = phraseTime('vibrating quartz crystal');
+const tFetch = phraseTime('First, FETCH');
+for (let t = tClockStart + 0.35; t < tFetch - 0.5; t += 0.62) {
+  addSwitchClick(t, true, 0.12);
+}
+
+// ---- Act 6: Fetch -> Decode -> Execute -> Store ----
+addDataZip(phraseTime('First, FETCH'), 440, 880, 0.55, 0.18);
+addSwitchClick(phraseTime('Second, DECODE'), true, 0.22);
+addCrystalChime(phraseTime('opens the exact'), 659.25, 1.1, 0.16);
+addDataZip(phraseTime('Third, EXECUTE'), 520, 1080, 0.55, 0.18);
+addCrystalChime(phraseTime('computes the answer'), 880, 1.3, 0.18);
+addDataZip(phraseTime('writes it back'), 920, 520, 0.55, 0.17);
+const tRepeat = phraseTime('Repeat that cycle');
+for (let i = 0; i < 8; i++) addSwitchClick(tRepeat + 0.2 + i * 0.28, i % 2 === 0, 0.11);
+
+// ---- Act 7: Finale Return to Sand ----
+addWhoosh(phraseTime('humble grain of sand'), 1.1, 0.16);
+addCrystalChime(phraseTime('made sand think'), 523.25, 2.4, 0.18);
+addCrystalChime(phraseTime('made sand think') + 0.18, 659.25, 2.4, 0.16);
+addCrystalChime(phraseTime('made sand think') + 0.36, 783.99, 2.2, 0.14);
 
 // Soft limiter + encode 16-bit PCM WAV
 const wavSize = 44 + N * 2;
