@@ -81,6 +81,7 @@ import { COSMIC_LIMIT_SHORT2_FRAMES, CosmicSpeedLimitShort2 } from "./CosmicSpee
 import { CosmicSpeedLimitThumbnail } from "./CosmicSpeedLimit/Thumbnail";
 import { ONE_WAY_LIGHT_FRAMES, OneWayLight } from "./OneWayLight";
 import { ONE_WAY_LIGHT_SHORT_FRAMES, OneWayLightShort } from "./OneWayLight/Short";
+import { ONE_WAY_LIGHT_SHORT2_FRAMES, OneWayLightShort2 } from "./OneWayLight/Short2";
 import { OneWayLightThumbnail } from "./OneWayLight/Thumbnail";
 import { SAND_TO_THINK_FRAMES, SandToThink } from "./SandToThink";
 import { SandToThinkThumbnail } from "./SandToThink/Thumbnail";
@@ -90,6 +91,14 @@ import { SandToThinkThumbnail } from "./SandToThink/Thumbnail";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="OneWayLightShort2"
+        component={OneWayLightShort2}
+        durationInFrames={ONE_WAY_LIGHT_SHORT2_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="SandToThink"
         component={SandToThink}
