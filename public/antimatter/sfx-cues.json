@@ -1,0 +1,728 @@
+{
+  "totalSec": 1119.895,
+  "cernWallExplosionSec": 911.135,
+  "cernWallExplosionFrame": 27334,
+  "cueCount": 99,
+  "peakBeforeLimiterDb": -6.74,
+  "peakAfterLimiterDb": -6.74,
+  "usageCounts": {
+    "whoosh-fast.flac": 8,
+    "relay-click.flac": 3,
+    "pop-soft.flac": 4,
+    "blade-slice.flac": 6,
+    "rubber-stamp.flac": 6,
+    "impact-deep.flac": 12,
+    "electric-spark-crackle.flac": 9,
+    "electric-zap.flac": 15,
+    "whoosh-deep.flac": 5,
+    "glass-ting.flac": 10,
+    "vault-clank.flac": 3,
+    "card-riffle.flac": 1,
+    "dslr-shutter.flac": 1,
+    "water-plunge.flac": 1,
+    "underwater-deep.flac": 1,
+    "padlock-close.flac": 3,
+    "bubbles-burst.flac": 1,
+    "tile-clicks.flac": 3,
+    "clock-tick.flac": 2,
+    "phone-vibrate-wood.flac": 1,
+    "wing-flutter.flac": 1,
+    "sonar-ping.flac": 2,
+    "radio-static.flac": 1
+  },
+  "cues": [
+    {
+      "t": 0.75,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13.5,
+      "durSec": 0.38,
+      "note": "ch0 prism reveal"
+    },
+    {
+      "t": 14.48,
+      "file": "relay-click.flac",
+      "gainDb": -12,
+      "durSec": 0.28,
+      "note": "ch0 switch flip"
+    },
+    {
+      "t": 17.44,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch0 CLEAN badge"
+    },
+    {
+      "t": 18.93,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch0 TIDY badge"
+    },
+    {
+      "t": 21.25,
+      "file": "blade-slice.flac",
+      "gainDb": -10.5,
+      "durSec": 0.48,
+      "note": "ch0 textbook crack"
+    },
+    {
+      "t": 41.993,
+      "file": "rubber-stamp.flac",
+      "gainDb": -8.5,
+      "durSec": 0.42,
+      "note": "ch0 1956 Berkeley stamp"
+    },
+    {
+      "t": 50.35,
+      "file": "impact-deep.flac",
+      "gainDb": -5.2,
+      "durSec": 2.2,
+      "note": "ch0 neutron-antineutron annihilation [sub boom]"
+    },
+    {
+      "t": 50.354,
+      "file": "electric-zap.flac",
+      "gainDb": -9.5,
+      "durSec": 0.22,
+      "note": "ch0 neutron-antineutron annihilation [snap]"
+    },
+    {
+      "t": 50.356,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -9.5,
+      "durSec": 1.05,
+      "note": "ch0 neutron-antineutron annihilation [energy crackle]"
+    },
+    {
+      "t": 63.74,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13,
+      "durSec": 1.4,
+      "note": "ch0 quark zoom"
+    },
+    {
+      "t": 106.11,
+      "file": "impact-deep.flac",
+      "gainDb": -8.5,
+      "durSec": 1.6,
+      "note": "ch0 1928 sqrt weight"
+    },
+    {
+      "t": 107.266,
+      "file": "glass-ting.flac",
+      "gainDb": -6.5,
+      "durSec": 1.4,
+      "note": "ch0 1928 ping"
+    },
+    {
+      "t": 123.584,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13,
+      "durSec": 0.38,
+      "note": "ch1 moving frame"
+    },
+    {
+      "t": 129.274,
+      "file": "glass-ting.flac",
+      "gainDb": -7,
+      "durSec": 1.3,
+      "note": "ch1 E^2 equation"
+    },
+    {
+      "t": 151.534,
+      "file": "blade-slice.flac",
+      "gainDb": -11,
+      "durSec": 0.48,
+      "note": "ch1 ±E split"
+    },
+    {
+      "t": 174.524,
+      "file": "blade-slice.flac",
+      "gainDb": -10.5,
+      "durSec": 0.48,
+      "note": "ch1 X crossout"
+    },
+    {
+      "t": 179.499,
+      "file": "rubber-stamp.flac",
+      "gainDb": -9,
+      "durSec": 0.42,
+      "note": "ch1 1928 Dirac"
+    },
+    {
+      "t": 205.284,
+      "file": "glass-ting.flac",
+      "gainDb": -6.5,
+      "durSec": 1.5,
+      "note": "ch1 Dirac Eq"
+    },
+    {
+      "t": 213.314,
+      "file": "electric-zap.flac",
+      "gainDb": -12,
+      "durSec": 0.22,
+      "note": "ch1 emergent spin"
+    },
+    {
+      "t": 220.354,
+      "file": "impact-deep.flac",
+      "gainDb": -7.5,
+      "durSec": 1.7,
+      "note": "ch1 catch rumble"
+    },
+    {
+      "t": 249.044,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12,
+      "durSec": 1.6,
+      "note": "ch1 cascade plunge"
+    },
+    {
+      "t": 249.244,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -11,
+      "durSec": 1.1,
+      "note": "ch1 cascade flashes"
+    },
+    {
+      "t": 262.685,
+      "file": "blade-slice.flac",
+      "gainDb": -11,
+      "durSec": 0.48,
+      "note": "ch2 crisis strike"
+    },
+    {
+      "t": 276.373,
+      "file": "rubber-stamp.flac",
+      "gainDb": -9,
+      "durSec": 0.42,
+      "note": "ch2 1929 stamp"
+    },
+    {
+      "t": 298.985,
+      "file": "vault-clank.flac",
+      "gainDb": -10.5,
+      "durSec": 0.65,
+      "note": "ch2 mass scale slam"
+    },
+    {
+      "t": 310.675,
+      "file": "card-riffle.flac",
+      "gainDb": -8,
+      "durSec": 1,
+      "note": "ch2 1931 paper pages"
+    },
+    {
+      "t": 311.025,
+      "file": "rubber-stamp.flac",
+      "gainDb": -9.5,
+      "durSec": 0.4,
+      "note": "ch2 archive stamp"
+    },
+    {
+      "t": 336.295,
+      "file": "dslr-shutter.flac",
+      "gainDb": -7.5,
+      "durSec": 0.38,
+      "note": "ch2 cloud chamber plate"
+    },
+    {
+      "t": 374.995,
+      "file": "electric-zap.flac",
+      "gainDb": -10.5,
+      "durSec": 0.22,
+      "note": "ch2 curved track zap"
+    },
+    {
+      "t": 377.785,
+      "file": "glass-ting.flac",
+      "gainDb": -6.5,
+      "durSec": 1.6,
+      "note": "ch2 positron confirm"
+    },
+    {
+      "t": 418.82,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13.5,
+      "durSec": 0.38,
+      "note": "ch3 Picture 1 spotlight"
+    },
+    {
+      "t": 421.25,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.4,
+      "note": "ch3 recall ladder"
+    },
+    {
+      "t": 441.97,
+      "file": "water-plunge.flac",
+      "gainDb": -6,
+      "durSec": 1.45,
+      "note": "ch3 ocean plunge"
+    },
+    {
+      "t": 442.17,
+      "file": "underwater-deep.flac",
+      "gainDb": -31,
+      "durSec": 25,
+      "note": "ch3 Dirac Sea subtle bed"
+    },
+    {
+      "t": 458.9,
+      "file": "padlock-close.flac",
+      "gainDb": -11,
+      "durSec": 0.3,
+      "note": "ch3 Pauli lock"
+    },
+    {
+      "t": 465.83,
+      "file": "electric-zap.flac",
+      "gainDb": -10.5,
+      "durSec": 0.22,
+      "note": "ch3 gamma strike"
+    },
+    {
+      "t": 483.74,
+      "file": "bubbles-burst.flac",
+      "gainDb": -11,
+      "durSec": 1.45,
+      "note": "ch3 rising empty bubble"
+    },
+    {
+      "t": 507.12,
+      "file": "impact-deep.flac",
+      "gainDb": -5.7,
+      "durSec": 2.2,
+      "note": "ch3 Dirac Sea hole annihilation [sub boom]"
+    },
+    {
+      "t": 507.124,
+      "file": "electric-zap.flac",
+      "gainDb": -10,
+      "durSec": 0.22,
+      "note": "ch3 Dirac Sea hole annihilation [snap]"
+    },
+    {
+      "t": 507.126,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -10,
+      "durSec": 1.05,
+      "note": "ch3 Dirac Sea hole annihilation [energy crackle]"
+    },
+    {
+      "t": 524.37,
+      "file": "tile-clicks.flac",
+      "gainDb": -11.5,
+      "durSec": 1.5,
+      "note": "ch3 bosons cramming"
+    },
+    {
+      "t": 535.841,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch4 axes open"
+    },
+    {
+      "t": 555.811,
+      "file": "blade-slice.flac",
+      "gainDb": -10.5,
+      "durSec": 0.48,
+      "note": "ch4 time arrow flip"
+    },
+    {
+      "t": 583.041,
+      "file": "electric-zap.flac",
+      "gainDb": -10.5,
+      "durSec": 0.22,
+      "note": "ch4 pair creation"
+    },
+    {
+      "t": 594.561,
+      "file": "impact-deep.flac",
+      "gainDb": -6.2,
+      "durSec": 2.2,
+      "note": "ch4 spacetime annihilation vertex [sub boom]"
+    },
+    {
+      "t": 594.565,
+      "file": "electric-zap.flac",
+      "gainDb": -10.5,
+      "durSec": 0.22,
+      "note": "ch4 spacetime annihilation vertex [snap]"
+    },
+    {
+      "t": 594.567,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -10.5,
+      "durSec": 1.05,
+      "note": "ch4 spacetime annihilation vertex [energy crackle]"
+    },
+    {
+      "t": 600.601,
+      "file": "clock-tick.flac",
+      "gainDb": -9,
+      "durSec": 3.1,
+      "note": "ch4 time slice scanner ticks"
+    },
+    {
+      "t": 616.301,
+      "file": "whoosh-fast.flac",
+      "gainDb": -12,
+      "durSec": 0.38,
+      "note": "ch4 backward trace turn"
+    },
+    {
+      "t": 639.451,
+      "file": "phone-vibrate-wood.flac",
+      "gainDb": -17.5,
+      "durSec": 1.25,
+      "note": "ch4 Wheeler 1940 call"
+    },
+    {
+      "t": 655.781,
+      "file": "tile-clicks.flac",
+      "gainDb": -12,
+      "durSec": 1.6,
+      "note": "ch4 zigzag cosmos web"
+    },
+    {
+      "t": 666.911,
+      "file": "impact-deep.flac",
+      "gainDb": -8,
+      "durSec": 1.6,
+      "note": "ch4 50/50 catch"
+    },
+    {
+      "t": 698.469,
+      "file": "blade-slice.flac",
+      "gainDb": -11,
+      "durSec": 0.48,
+      "note": "ch5 sci-fi myth strike"
+    },
+    {
+      "t": 715.109,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13,
+      "durSec": 1.6,
+      "note": "ch5 positronium orbit"
+    },
+    {
+      "t": 739.989,
+      "file": "impact-deep.flac",
+      "gainDb": -4.8,
+      "durSec": 2.2,
+      "note": "ch5 100% E=mc2 annihilation [sub boom]"
+    },
+    {
+      "t": 739.993,
+      "file": "electric-zap.flac",
+      "gainDb": -9.1,
+      "durSec": 0.22,
+      "note": "ch5 100% E=mc2 annihilation [snap]"
+    },
+    {
+      "t": 739.995,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -9.1,
+      "durSec": 1.05,
+      "note": "ch5 100% E=mc2 annihilation [energy crackle]"
+    },
+    {
+      "t": 750.381,
+      "file": "glass-ting.flac",
+      "gainDb": -7,
+      "durSec": 1.3,
+      "note": "ch5 511 keV readout"
+    },
+    {
+      "t": 776.419,
+      "file": "padlock-close.flac",
+      "gainDb": -10.5,
+      "durSec": 0.3,
+      "note": "ch5 forbidden single photon"
+    },
+    {
+      "t": 789.409,
+      "file": "electric-zap.flac",
+      "gainDb": -10.5,
+      "durSec": 0.22,
+      "note": "ch5 photon left"
+    },
+    {
+      "t": 789.549,
+      "file": "electric-zap.flac",
+      "gainDb": -10.5,
+      "durSec": 0.22,
+      "note": "ch5 photon right"
+    },
+    {
+      "t": 795.959,
+      "file": "glass-ting.flac",
+      "gainDb": -7,
+      "durSec": 1.35,
+      "note": "ch5 momentum zero chime"
+    },
+    {
+      "t": 803.589,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13,
+      "durSec": 0.38,
+      "note": "ch5 nucleon collision"
+    },
+    {
+      "t": 815.859,
+      "file": "impact-deep.flac",
+      "gainDb": -5,
+      "durSec": 2.2,
+      "note": "ch5 proton-antiproton quark shatter [sub boom]"
+    },
+    {
+      "t": 815.863,
+      "file": "electric-zap.flac",
+      "gainDb": -9.3,
+      "durSec": 0.22,
+      "note": "ch5 proton-antiproton quark shatter [snap]"
+    },
+    {
+      "t": 815.865,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -9.3,
+      "durSec": 1.05,
+      "note": "ch5 proton-antiproton quark shatter [energy crackle]"
+    },
+    {
+      "t": 821.079,
+      "file": "wing-flutter.flac",
+      "gainDb": -9,
+      "durSec": 1.55,
+      "note": "ch5 neutrino scatter"
+    },
+    {
+      "t": 845.888,
+      "file": "relay-click.flac",
+      "gainDb": -11.5,
+      "durSec": 0.28,
+      "note": "ch6 PET ring lock"
+    },
+    {
+      "t": 867.158,
+      "file": "pop-soft.flac",
+      "gainDb": -11.5,
+      "durSec": 0.06,
+      "note": "ch6 positron emit"
+    },
+    {
+      "t": 878.518,
+      "file": "electric-zap.flac",
+      "gainDb": -11,
+      "durSec": 0.22,
+      "note": "ch6 PET 2gamma emission"
+    },
+    {
+      "t": 895.828,
+      "file": "sonar-ping.flac",
+      "gainDb": -10.5,
+      "durSec": 1.65,
+      "note": "ch6 tumor pinpointed"
+    },
+    {
+      "t": 903.218,
+      "file": "whoosh-fast.flac",
+      "gainDb": -12.5,
+      "durSec": 0.38,
+      "note": "ch6 orb moves down"
+    },
+    {
+      "t": 906.368,
+      "file": "whoosh-fast.flac",
+      "gainDb": -12.5,
+      "durSec": 0.38,
+      "note": "ch6 orb moves up"
+    },
+    {
+      "t": 909.008,
+      "file": "vault-clank.flac",
+      "gainDb": -12.5,
+      "durSec": 0.35,
+      "note": "ch6 chamber lock"
+    },
+    {
+      "t": 911.135,
+      "file": "impact-deep.flac",
+      "gainDb": -4.4,
+      "durSec": 2.2,
+      "note": "ch6 CERN wall-contact antimatter explosion [sub boom]"
+    },
+    {
+      "t": 911.135,
+      "file": "vault-clank.flac",
+      "gainDb": -10.5,
+      "durSec": 0.45,
+      "note": "ch6 wall impact metallic thud"
+    },
+    {
+      "t": 911.139,
+      "file": "electric-zap.flac",
+      "gainDb": -8.7,
+      "durSec": 0.22,
+      "note": "ch6 CERN wall-contact antimatter explosion [snap]"
+    },
+    {
+      "t": 911.141,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -8.7,
+      "durSec": 1.05,
+      "note": "ch6 CERN wall-contact antimatter explosion [energy crackle]"
+    },
+    {
+      "t": 916.638,
+      "file": "rubber-stamp.flac",
+      "gainDb": -9,
+      "durSec": 0.42,
+      "note": "ch6 ALPHA-g 2023"
+    },
+    {
+      "t": 926.608,
+      "file": "relay-click.flac",
+      "gainDb": -11.5,
+      "durSec": 0.3,
+      "note": "ch6 coils lowered"
+    },
+    {
+      "t": 936.588,
+      "file": "glass-ting.flac",
+      "gainDb": -6,
+      "durSec": 1.5,
+      "note": "ch6 verdict +1g chime"
+    },
+    {
+      "t": 970.961,
+      "file": "clock-tick.flac",
+      "gainDb": -9,
+      "durSec": 3.1,
+      "note": "ch7 13.8B-year rewind"
+    },
+    {
+      "t": 978.091,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12,
+      "durSec": 1.8,
+      "note": "ch7 Big Bang bloom"
+    },
+    {
+      "t": 978.291,
+      "file": "impact-deep.flac",
+      "gainDb": -7,
+      "durSec": 1.9,
+      "note": "ch7 primordial weight"
+    },
+    {
+      "t": 997.141,
+      "file": "impact-deep.flac",
+      "gainDb": -5.4,
+      "durSec": 2.2,
+      "note": "ch7 50/50 early-universe annihilation [sub boom]"
+    },
+    {
+      "t": 997.145,
+      "file": "electric-zap.flac",
+      "gainDb": -9.7,
+      "durSec": 0.22,
+      "note": "ch7 50/50 early-universe annihilation [snap]"
+    },
+    {
+      "t": 997.147,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -9.7,
+      "durSec": 1.05,
+      "note": "ch7 50/50 early-universe annihilation [energy crackle]"
+    },
+    {
+      "t": 1013.571,
+      "file": "glass-ting.flac",
+      "gainDb": -6.5,
+      "durSec": 1.6,
+      "note": "ch7 YET HERE WE ARE"
+    },
+    {
+      "t": 1017.863,
+      "file": "rubber-stamp.flac",
+      "gainDb": -9,
+      "durSec": 0.42,
+      "note": "ch7 1967 Sakharov"
+    },
+    {
+      "t": 1048.161,
+      "file": "padlock-close.flac",
+      "gainDb": -10.5,
+      "durSec": 0.3,
+      "note": "ch7 CP deficit lock"
+    },
+    {
+      "t": 1055.681,
+      "file": "sonar-ping.flac",
+      "gainDb": -10.5,
+      "durSec": 1.7,
+      "note": "ch7 Planck CMB probe"
+    },
+    {
+      "t": 1056.081,
+      "file": "radio-static.flac",
+      "gainDb": -32,
+      "durSec": 15,
+      "note": "ch7 subtle CMB echo bed"
+    },
+    {
+      "t": 1084.231,
+      "file": "tile-clicks.flac",
+      "gainDb": -11.5,
+      "durSec": 1.6,
+      "note": "ch7 1B+1 vs 1B tally"
+    },
+    {
+      "t": 1087.591,
+      "file": "impact-deep.flac",
+      "gainDb": -4.7,
+      "durSec": 2.2,
+      "note": "ch7 greatest flash of fire in cosmic history [sub boom]"
+    },
+    {
+      "t": 1087.595,
+      "file": "electric-zap.flac",
+      "gainDb": -9,
+      "durSec": 0.22,
+      "note": "ch7 greatest flash of fire in cosmic history [snap]"
+    },
+    {
+      "t": 1087.597,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -9,
+      "durSec": 1.05,
+      "note": "ch7 greatest flash of fire in cosmic history [energy crackle]"
+    },
+    {
+      "t": 1092.571,
+      "file": "glass-ting.flac",
+      "gainDb": -6,
+      "durSec": 1.8,
+      "note": "ch7 galaxy bloom shimmer"
+    },
+    {
+      "t": 1108.601,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch7 subscribe card"
+    },
+    {
+      "t": 1108.851,
+      "file": "glass-ting.flac",
+      "gainDb": -7,
+      "durSec": 1.6,
+      "note": "ch7 outro chime"
+    }
+  ]
+}

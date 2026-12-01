@@ -47,6 +47,7 @@ export const AntimatterExplained: React.FC = () => {
         );
       })}
       <Audio src={staticFile("antimatter/voiceover.wav")} />
+      <Audio src={staticFile("antimatter/sfx.flac")} />
     </AbsoluteFill>
   );
 };
