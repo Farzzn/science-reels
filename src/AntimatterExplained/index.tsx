@@ -25,7 +25,7 @@ const SCENES: Record<string, React.FC> = {
   ch7: Chapter7CosmicMystery,
 };
 
-export const AntimatterExplained: React.FC = () => {
+const AntimatterBase: React.FC<{ withSfx: boolean }> = ({ withSfx }) => {
   return (
     <AbsoluteFill>
       <SpaceBackground starSeed={79} />
@@ -47,7 +47,15 @@ export const AntimatterExplained: React.FC = () => {
         );
       })}
       <Audio src={staticFile("antimatter/voiceover.wav")} />
-      <Audio src={staticFile("antimatter/sfx.flac")} />
+      {withSfx && <Audio src={staticFile("antimatter/sfx.flac")} />}
     </AbsoluteFill>
   );
 };
+
+export const AntimatterExplained: React.FC = () => (
+  <AntimatterBase withSfx={false} />
+);
+
+export const AntimatterExplainedSFX: React.FC = () => (
+  <AntimatterBase withSfx />
+);
