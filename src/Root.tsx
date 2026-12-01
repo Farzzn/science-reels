@@ -91,6 +91,7 @@ import {
   AntimatterExplained,
   AntimatterExplainedSFX,
 } from "./AntimatterExplained";
+import { ANTIMATTER_SHORT_FRAMES, AntimatterShort } from "./AntimatterExplained/Short";
 import { AntimatterThumbnail } from "./AntimatterExplained/Thumbnail";
 
 // Each <Composition> is an entry in the sidebar!
@@ -98,6 +99,14 @@ import { AntimatterThumbnail } from "./AntimatterExplained/Thumbnail";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="AntimatterShort"
+        component={AntimatterShort}
+        durationInFrames={ANTIMATTER_SHORT_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="AntimatterExplained"
         component={AntimatterExplained}

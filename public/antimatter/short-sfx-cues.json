@@ -1,0 +1,145 @@
+{
+  "duration": 91.529,
+  "cues": [
+    {
+      "t": 2.36,
+      "file": "impact-deep.flac",
+      "gainDb": -6.8,
+      "durSec": 1.9,
+      "note": "beat0 hook annihilation [sub boom]"
+    },
+    {
+      "t": 2.364,
+      "file": "electric-zap.flac",
+      "gainDb": -10.8,
+      "durSec": 0.22,
+      "note": "beat0 hook annihilation [snap]"
+    },
+    {
+      "t": 2.366,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -10.8,
+      "durSec": 0.95,
+      "note": "beat0 hook annihilation [crackle]"
+    },
+    {
+      "t": 11.23,
+      "file": "relay-click.flac",
+      "gainDb": -12,
+      "durSec": 0.28,
+      "note": "beat0 PET scanner"
+    },
+    {
+      "t": 19.07,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "beat1 glucose inject"
+    },
+    {
+      "t": 26.08,
+      "file": "bubbles-burst.flac",
+      "gainDb": -13,
+      "durSec": 1.1,
+      "note": "beat1 tumor metabolizing"
+    },
+    {
+      "t": 35.67,
+      "file": "electric-zap.flac",
+      "gainDb": -11,
+      "durSec": 0.22,
+      "note": "beat2 positron emitted"
+    },
+    {
+      "t": 46.4,
+      "file": "impact-deep.flac",
+      "gainDb": -5.3999999999999995,
+      "durSec": 1.9,
+      "note": "beat2 cellular annihilation [sub boom]"
+    },
+    {
+      "t": 46.404,
+      "file": "electric-zap.flac",
+      "gainDb": -9.4,
+      "durSec": 0.22,
+      "note": "beat2 cellular annihilation [snap]"
+    },
+    {
+      "t": 46.406,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -9.4,
+      "durSec": 0.95,
+      "note": "beat2 cellular annihilation [crackle]"
+    },
+    {
+      "t": 52.39,
+      "file": "electric-zap.flac",
+      "gainDb": -11,
+      "durSec": 0.22,
+      "note": "beat3 gamma left"
+    },
+    {
+      "t": 52.52,
+      "file": "electric-zap.flac",
+      "gainDb": -11,
+      "durSec": 0.22,
+      "note": "beat3 gamma right"
+    },
+    {
+      "t": 52.55,
+      "file": "glass-ting.flac",
+      "gainDb": -7.5,
+      "durSec": 1.25,
+      "note": "beat3 E=mc2 chime"
+    },
+    {
+      "t": 57.69,
+      "file": "whoosh-fast.flac",
+      "gainDb": -12.5,
+      "durSec": 0.38,
+      "note": "beat3 photons exit body"
+    },
+    {
+      "t": 62.36,
+      "file": "relay-click.flac",
+      "gainDb": -12,
+      "durSec": 0.28,
+      "note": "beat4 detector ring lock"
+    },
+    {
+      "t": 69.96,
+      "file": "tile-clicks.flac",
+      "gainDb": -12,
+      "durSec": 1.35,
+      "note": "beat4 reconstruction lines"
+    },
+    {
+      "t": 74.12,
+      "file": "sonar-ping.flac",
+      "gainDb": -10.5,
+      "durSec": 1.6,
+      "note": "beat4 tumor pinpointed"
+    },
+    {
+      "t": 79.12,
+      "file": "whoosh-fast.flac",
+      "gainDb": -12.5,
+      "durSec": 0.38,
+      "note": "beat5 CTA whoosh"
+    },
+    {
+      "t": 87.16,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "beat5 card focus"
+    },
+    {
+      "t": 88.4,
+      "file": "glass-ting.flac",
+      "gainDb": -7.5,
+      "durSec": 1.45,
+      "note": "beat5 channel CTA shimmer"
+    }
+  ]
+}
