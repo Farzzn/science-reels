@@ -1,0 +1,1487 @@
+1
+00:00:00,400 --> 00:00:03,710
+If you ever learned about antimatter in school,
+
+2
+00:00:03,560 --> 00:00:07,640
+you were probably handed a neat, one-sentence summary:
+
+3
+00:00:07,520 --> 00:00:11,260
+an antielectron is just a positive electron, and
+
+4
+00:00:11,110 --> 00:00:14,455
+an antiproton is just a negative proton.
+
+5
+00:00:14,480 --> 00:00:17,470
+Flip the electric charge, and you're done.
+
+6
+00:00:17,320 --> 00:00:18,910
+It sounds clean.
+
+7
+00:00:18,810 --> 00:00:20,850
+It sounds tidy.
+
+8
+00:00:20,720 --> 00:00:24,670
+And it misses the real mystery completely.
+
+9
+00:00:24,520 --> 00:00:28,070
+Because if antimatter were really just about flipping
+
+10
+00:00:27,920 --> 00:00:31,080
+electric charge, then look at a neutron.
+
+11
+00:00:30,960 --> 00:00:33,810
+A neutron has an electric charge of zero.
+
+12
+00:00:33,680 --> 00:00:36,390
+Flip zero, and you still get zero.
+
+13
+00:00:36,240 --> 00:00:39,020
+By the textbook rule, a neutron shouldn't have
+
+14
+00:00:38,870 --> 00:00:41,290
+an antiparticle at all.
+
+15
+00:00:41,160 --> 00:00:45,500
+Yet in nineteen fifty-six, physicists at Berkeley discovered
+
+16
+00:00:45,350 --> 00:00:49,330
+the antineutron a completely neutral particle that will
+
+17
+00:00:49,180 --> 00:00:53,580
+still violently annihilate an ordinary neutron the instant
+
+18
+00:00:53,430 --> 00:00:55,140
+the two touch.
+
+19
+00:00:55,020 --> 00:00:57,510
+How can two particles with the exact same
+
+20
+00:00:57,360 --> 00:01:01,220
+zero electric charge be mortal opposites?
+
+21
+00:01:01,680 --> 00:01:05,030
+Because inside a neutron sit three smaller building
+
+22
+00:01:04,880 --> 00:01:08,390
+blocks called quarks one up quark and two
+
+23
+00:01:08,240 --> 00:01:12,350
+down quarks whose fractional charges happen to cancel
+
+24
+00:01:12,200 --> 00:01:13,380
+out to zero.
+
+25
+00:01:13,240 --> 00:01:17,780
+Inside an antineutron sit three antiquarks, with every
+
+26
+00:01:17,630 --> 00:01:21,690
+hidden quantum property flipped upside down: reversed baryon
+
+27
+00:01:21,540 --> 00:01:25,530
+number, reversed internal charges, and a magnetic field
+
+28
+00:01:25,380 --> 00:01:28,050
+pointing opposite to its spin.
+
+29
+00:01:27,920 --> 00:01:30,570
+Which brings us to the question almost nobody
+
+30
+00:01:30,420 --> 00:01:33,890
+ever answers: why is the universe forced to
+
+31
+00:01:33,740 --> 00:01:37,540
+manufacture an exact mirror twin for every single
+
+32
+00:01:37,390 --> 00:01:40,480
+matter particle in existence?
+
+33
+00:01:40,360 --> 00:01:42,790
+The real answer didn't come from a telescope
+
+34
+00:01:42,640 --> 00:01:43,850
+or a particle collider.
+
+35
+00:01:44,280 --> 00:01:47,170
+It fell out of an ordinary square root
+
+36
+00:01:47,020 --> 00:01:47,734
+in nineteen twenty-eight.
+
+37
+00:01:48,494 --> 00:01:52,654
+Everyone recognizes Albert Einstein's most famous equation: E
+
+38
+00:01:52,504 --> 00:01:54,624
+equals m c squared.
+
+39
+00:01:54,474 --> 00:01:57,124
+What most people forget is that this famous
+
+40
+00:01:56,974 --> 00:01:59,264
+version is only a shortcut.
+
+41
+00:01:59,114 --> 00:02:02,234
+It only works for an object sitting completely
+
+42
+00:02:02,084 --> 00:02:02,904
+still.
+
+43
+00:02:02,754 --> 00:02:05,854
+The moment a particle starts moving, you have
+
+44
+00:02:05,704 --> 00:02:10,394
+to use Einstein's full energy-momentum equation: E squared
+
+45
+00:02:10,244 --> 00:02:13,494
+equals p squared c squared, plus m squared
+
+46
+00:02:13,344 --> 00:02:14,984
+c to the fourth.
+
+47
+00:02:14,834 --> 00:02:16,934
+Now look closely at the left side of
+
+48
+00:02:16,784 --> 00:02:18,024
+that equation.
+
+49
+00:02:17,924 --> 00:02:20,734
+Energy isn't sitting there by itself it is
+
+50
+00:02:20,584 --> 00:02:21,744
+squared.
+
+51
+00:02:21,594 --> 00:02:24,704
+And anyone who remembers high-school algebra knows what
+
+52
+00:02:24,554 --> 00:02:26,904
+happens the moment you take a square root
+
+53
+00:02:26,754 --> 00:02:28,504
+to solve for energy.
+
+54
+00:02:28,354 --> 00:02:30,264
+You don't get one answer.
+
+55
+00:02:30,114 --> 00:02:33,894
+You get two: plus E, and minus E.
+
+56
+00:02:33,754 --> 00:02:36,894
+For more than twenty years, physicists treated that
+
+57
+00:02:36,744 --> 00:02:39,704
+minus sign like a harmless math nuisance.
+
+58
+00:02:39,554 --> 00:02:41,864
+After all, what could a particle with negative
+
+59
+00:02:41,714 --> 00:02:43,544
+energy even mean?
+
+60
+00:02:43,394 --> 00:02:46,474
+In everyday physics, energy only goes up from
+
+61
+00:02:46,324 --> 00:02:48,924
+zero a slow ball has a little energy,
+
+62
+00:02:49,034 --> 00:02:51,634
+a fast ball has more, and a resting
+
+63
+00:02:51,484 --> 00:02:53,464
+ball has none left to lose.
+
+64
+00:02:53,314 --> 00:02:56,304
+So physicists simply crossed out the negative root,
+
+65
+00:02:56,154 --> 00:02:58,984
+threw it in the trash, and moved on.
+
+66
+00:02:58,834 --> 00:03:02,764
+Until nineteen twenty-eight, when a famously quiet twenty-five-year-old
+
+67
+00:03:02,614 --> 00:03:05,934
+British physicist named Paul Dirac sat down to
+
+68
+00:03:05,784 --> 00:03:08,954
+solve the biggest puzzle of his era: merging
+
+69
+00:03:08,804 --> 00:03:12,904
+quantum mechanics with Einstein's special relativity.
+
+70
+00:03:12,754 --> 00:03:16,174
+Quantum mechanics described how tiny electrons behaved as
+
+71
+00:03:16,024 --> 00:03:19,734
+waves, while relativity described how things moved near
+
+72
+00:03:19,584 --> 00:03:22,544
+light speed yet the two theories refused to
+
+73
+00:03:22,394 --> 00:03:23,544
+fit together cleanly.
+
+74
+00:03:23,919 --> 00:03:27,684
+Dirac engineered a breathtaking new equation for the
+
+75
+00:03:27,534 --> 00:03:29,314
+relativistic electron.
+
+76
+00:03:29,194 --> 00:03:32,944
+It worked so miraculously well that out popped
+
+77
+00:03:32,794 --> 00:03:37,214
+electron spin and magnetism completely by accident, without
+
+78
+00:03:37,259 --> 00:03:39,684
+Dirac ever putting them in by hand.
+
+79
+00:03:39,554 --> 00:03:41,924
+There was just one terrifying catch.
+
+80
+00:03:41,794 --> 00:03:45,784
+Unlike classical physics, Dirac's quantum equation refused to
+
+81
+00:03:45,634 --> 00:03:48,904
+let him throw away the negative energy solutions.
+
+82
+00:03:48,754 --> 00:03:52,204
+Because in quantum mechanics, particles can jump between
+
+83
+00:03:52,054 --> 00:03:53,904
+allowed energy levels.
+
+84
+00:03:53,754 --> 00:03:58,004
+If negative energy states really existed below zero,
+
+85
+00:03:57,874 --> 00:04:01,424
+every electron in every atom in the universe
+
+86
+00:04:01,274 --> 00:04:04,424
+should immediately radiate away a burst of light,
+
+87
+00:04:04,274 --> 00:04:08,404
+plunge downward into negative energy, and keep falling
+
+88
+00:04:08,254 --> 00:04:11,744
+forever collapsing all of matter in less than
+
+89
+00:04:11,594 --> 00:04:12,874
+a billionth of a second!
+
+90
+00:04:13,615 --> 00:04:16,895
+Obviously, the universe hasn't collapsed.
+
+91
+00:04:16,805 --> 00:04:21,105
+So Dirac's equation handed him a crisis: either
+
+92
+00:04:20,955 --> 00:04:23,875
+his gorgeous new theory was dead wrong, or
+
+93
+00:04:23,955 --> 00:04:28,795
+those strange negative-energy solutions were pointing to something
+
+94
+00:04:28,645 --> 00:04:30,995
+real hiding inside nature.
+
+95
+00:04:30,935 --> 00:04:32,945
+At first, even Dirac flinched.
+
+96
+00:04:32,795 --> 00:04:36,165
+Because the only positively charged particle known in
+
+97
+00:04:36,373 --> 00:04:40,525
+nineteen twenty-nine was the proton, Dirac tried guessing
+
+98
+00:04:40,375 --> 00:04:44,305
+that these mysterious opposite states were actually protons.
+
+99
+00:04:44,950 --> 00:04:49,145
+Mathematician Hermann Weyl and physicist Robert Oppenheimer quickly
+
+100
+00:04:48,995 --> 00:04:51,285
+tore that idea apart.
+
+101
+00:04:51,175 --> 00:04:55,075
+The symmetry baked straight into Dirac's own equation
+
+102
+00:04:54,925 --> 00:04:58,505
+was airtight: whatever this mirror particle was, it
+
+103
+00:04:58,355 --> 00:05:01,295
+could not be nearly two thousand times heavier
+
+104
+00:05:01,145 --> 00:05:02,575
+like a proton.
+
+105
+00:05:02,775 --> 00:05:05,045
+It had to have the exact same mass
+
+106
+00:05:04,895 --> 00:05:07,835
+as an electron down to the last decimal
+
+107
+00:05:07,685 --> 00:05:10,405
+place with opposite charge.
+
+108
+00:05:10,375 --> 00:05:13,205
+So in May of nineteen thirty-one, Dirac stopped
+
+109
+00:05:13,325 --> 00:05:16,365
+hedging and made one of the boldest predictions
+
+110
+00:05:16,215 --> 00:05:18,365
+in scientific history.
+
+111
+00:05:18,255 --> 00:05:21,995
+He wrote that nature must contain a brand-new,
+
+112
+00:05:22,075 --> 00:05:26,915
+unseen particle an "anti-electron" identical in mass to
+
+113
+00:05:26,765 --> 00:05:30,265
+an electron, yet opposite in charge, destined to
+
+114
+00:05:30,115 --> 00:05:33,775
+annihilate any ordinary electron it touched.
+
+115
+00:05:33,958 --> 00:05:37,542
+Just fifteen months later, on August second, nineteen
+
+116
+00:05:37,557 --> 00:05:41,205
+thirty-two, an American physicist named Carl Anderson was
+
+117
+00:05:41,055 --> 00:05:45,435
+photographing cosmic rays raining down through a magnetic
+
+118
+00:05:45,285 --> 00:05:47,320
+cloud chamber at Caltech.
+
+119
+00:05:47,375 --> 00:05:50,915
+Inside the chamber, Anderson had mounted a thin
+
+120
+00:05:50,902 --> 00:05:53,935
+six-millimeter lead plate right across the middle.
+
+121
+00:05:53,895 --> 00:05:57,025
+When a charged particle pierced that lead plate,
+
+122
+00:05:57,015 --> 00:05:59,895
+it lost energy making its path curve more
+
+123
+00:05:59,745 --> 00:06:03,895
+tightly afterward, which told Anderson unmistakably which way
+
+124
+00:06:03,745 --> 00:06:06,375
+the particle was traveling.
+
+125
+00:06:06,415 --> 00:06:10,175
+And there, frozen on a single glass photographic
+
+126
+00:06:10,025 --> 00:06:13,025
+plate, was a crisp curved track of an
+
+127
+00:06:12,875 --> 00:06:17,185
+electron-mass particle bending the wrong way.
+
+128
+00:06:17,095 --> 00:06:19,055
+Anderson named it the positron.
+
+129
+00:06:19,615 --> 00:06:22,645
+For the first time in history, pure mathematics
+
+130
+00:06:22,495 --> 00:06:25,715
+hadn't just described a known particle it had
+
+131
+00:06:25,565 --> 00:06:29,215
+predicted an entire mirror half of reality four
+
+132
+00:06:29,065 --> 00:06:31,435
+years before anyone ever saw it!
+
+133
+00:06:32,660 --> 00:06:36,640
+So if Dirac's equation didn't invent antimatter just
+
+134
+00:06:36,490 --> 00:06:38,730
+to flip a plus sign into a minus
+
+135
+00:06:38,580 --> 00:06:42,920
+sign, what is an antiparticle actually?
+
+136
+00:06:42,770 --> 00:06:47,190
+Over the decades, physicists developed two radically different
+
+137
+00:06:47,110 --> 00:06:51,390
+and genuinely mind-bending ways to picture what antimatter
+
+138
+00:06:51,730 --> 00:06:52,970
+really is.
+
+139
+00:06:52,850 --> 00:06:56,290
+The first was Dirac's own brilliant rescue of
+
+140
+00:06:56,140 --> 00:07:01,370
+his collapsing-universe crisis, known as the Dirac Sea.
+
+141
+00:07:01,250 --> 00:07:04,280
+Remember why atoms were supposed to collapse?
+
+142
+00:07:04,170 --> 00:07:08,780
+Electrons would fall endlessly into empty negative-energy states
+
+143
+00:07:08,630 --> 00:07:09,750
+below zero.
+
+144
+00:07:09,830 --> 00:07:13,720
+Dirac flipped the whole premise upside down: what
+
+145
+00:07:13,570 --> 00:07:17,480
+if those negative-energy states aren't empty at all?
+
+146
+00:07:17,370 --> 00:07:20,640
+Imagine what we call "empty vacuum" is actually
+
+147
+00:07:20,490 --> 00:07:24,490
+a completely packed, bottomless ocean filled to the
+
+148
+00:07:24,340 --> 00:07:28,210
+brim with invisible negative-energy electrons.
+
+149
+00:07:28,090 --> 00:07:31,450
+Because electrons obey the Pauli exclusion principle no
+
+150
+00:07:31,300 --> 00:07:34,230
+two electrons can ever cram into the exact
+
+151
+00:07:34,080 --> 00:07:39,050
+same quantum state ordinary electrons floating above zero
+
+152
+00:07:38,900 --> 00:07:40,420
+cannot fall down.
+
+153
+00:07:40,490 --> 00:07:44,260
+Every single seat below zero is already taken!
+
+154
+00:07:44,210 --> 00:07:47,000
+Now watch what happens when a high-energy gamma
+
+155
+00:07:46,850 --> 00:07:50,360
+ray strikes that invisible ocean and knocks one
+
+156
+00:07:50,210 --> 00:07:54,250
+hidden negative-energy electron upward above zero.
+
+157
+00:07:54,130 --> 00:07:55,980
+Two things appear at once.
+
+158
+00:07:56,050 --> 00:07:59,040
+Above the surface, you now have a brand-new
+
+159
+00:07:58,890 --> 00:08:00,390
+ordinary electron.
+
+160
+00:08:00,370 --> 00:08:03,470
+And down inside the packed negative sea, you
+
+161
+00:08:03,320 --> 00:08:06,250
+have left behind an empty hole like an
+
+162
+00:08:06,100 --> 00:08:09,100
+air bubble rising inside a full tank of
+
+163
+00:08:08,950 --> 00:08:09,650
+water.
+
+164
+00:08:09,810 --> 00:08:12,270
+Track that missing bubble carefully!
+
+165
+00:08:12,370 --> 00:08:14,750
+Because the ocean lost a bit of negative
+
+166
+00:08:14,600 --> 00:08:18,110
+charge and negative energy, the empty hole behaves
+
+167
+00:08:17,960 --> 00:08:21,280
+like a particle with positive charge and positive
+
+168
+00:08:21,130 --> 00:08:23,220
+energy a positron!
+
+169
+00:08:23,750 --> 00:08:26,470
+And if a regular electron wanders over and
+
+170
+00:08:26,320 --> 00:08:29,220
+drops back down to fill that empty bubble,
+
+171
+00:08:29,130 --> 00:08:32,280
+the electron disappears back into the invisible sea,
+
+172
+00:08:32,170 --> 00:08:35,500
+the hole vanishes, and the excess energy bursts
+
+173
+00:08:35,350 --> 00:08:37,790
+out as pure gamma rays.
+
+174
+00:08:37,875 --> 00:08:41,850
+It's an astonishing picture though decades later, quantum
+
+175
+00:08:41,700 --> 00:08:46,157
+field theory revealed one limitation: particles called bosons
+
+176
+00:08:46,098 --> 00:08:48,880
+don't obey Pauli exclusion, yet they still have
+
+177
+00:08:48,730 --> 00:08:50,580
+antiparticles too.
+
+178
+00:08:50,625 --> 00:08:54,270
+That pushed physics toward an even wilder second
+
+179
+00:08:54,120 --> 00:08:54,840
+picture.
+
+180
+00:08:55,601 --> 00:08:58,411
+Take a step back and draw a simple
+
+181
+00:08:58,261 --> 00:08:59,731
+spacetime map space running sideways, and time running
+
+182
+00:08:59,581 --> 00:08:59,731
+upward.
+
+183
+00:08:59,581 --> 00:09:01,811
+In the nineteen forties, Ernst Stueckelberg and Richard
+
+184
+00:09:01,961 --> 00:09:05,751
+Feynman noticed something startling hidden inside the exact
+
+185
+00:09:05,601 --> 00:09:07,211
+same equations.
+
+186
+00:09:07,061 --> 00:09:11,011
+Take an ordinary negatively charged electron traveling forward
+
+187
+00:09:10,861 --> 00:09:13,161
+in time, and write down the math of
+
+188
+00:09:13,011 --> 00:09:15,651
+how it bends in an electric field.
+
+189
+00:09:15,501 --> 00:09:18,511
+Now flip the flow of time run the
+
+190
+00:09:18,361 --> 00:09:22,531
+exact same equation backward from future to past.
+
+191
+00:09:22,981 --> 00:09:26,881
+Mathematically, a negatively charged electron moving backward in
+
+192
+00:09:26,731 --> 00:09:29,891
+time is one hundred percent indistinguishable from a
+
+193
+00:09:29,741 --> 00:09:34,171
+positively charged positron moving forward in time!
+
+194
+00:09:34,021 --> 00:09:36,091
+Watch what that does to the story of
+
+195
+00:09:35,941 --> 00:09:38,571
+antimatter on a spacetime map.
+
+196
+00:09:38,421 --> 00:09:41,261
+Suppose we see an electron flying along from
+
+197
+00:09:41,111 --> 00:09:45,121
+the left, while nearby a high-energy photon suddenly
+
+198
+00:09:44,971 --> 00:09:48,251
+splits into an electron and a positron pair
+
+199
+00:09:48,101 --> 00:09:48,981
+creation.
+
+200
+00:09:49,101 --> 00:09:52,601
+Moments later, that positron slams into our original
+
+201
+00:09:52,451 --> 00:09:55,641
+electron and both vanish in a flash of
+
+202
+00:09:55,491 --> 00:09:57,131
+light annihilation.
+
+203
+00:09:56,981 --> 00:09:59,881
+Moving strictly forward in time, we swear we
+
+204
+00:09:59,731 --> 00:10:03,731
+just watched three separate particles live and die.
+
+205
+00:10:03,581 --> 00:10:07,461
+Now stop slicing time frame by frame and
+
+206
+00:10:07,311 --> 00:10:10,421
+trace the line as one single path through
+
+207
+00:10:10,271 --> 00:10:10,861
+spacetime!
+
+208
+00:10:11,301 --> 00:10:14,911
+One lone electron flies forward in time, emits
+
+209
+00:10:14,761 --> 00:10:17,931
+a flash of gamma light, bounces backward in
+
+210
+00:10:17,781 --> 00:10:20,571
+time where we perceive it as a positron
+
+211
+00:10:20,451 --> 00:10:24,081
+absorbs a photon, and bounces forward in time
+
+212
+00:10:23,931 --> 00:10:24,791
+again!
+
+213
+00:10:24,661 --> 00:10:28,321
+Pair creation and annihilation aren't magical births and
+
+214
+00:10:28,171 --> 00:10:29,971
+deaths out of thin air.
+
+215
+00:10:29,821 --> 00:10:32,831
+On the geometry of spacetime, they look like
+
+216
+00:10:32,681 --> 00:10:37,171
+one unbroken zigzag worldline turning corners!
+
+217
+00:10:37,021 --> 00:10:40,051
+This idea sparked one of the wildest late-night
+
+218
+00:10:39,901 --> 00:10:41,931
+phone calls in physics history.
+
+219
+00:10:41,781 --> 00:10:44,581
+In the spring of nineteen forty, Feynman's advisor
+
+220
+00:10:44,511 --> 00:10:46,741
+John Wheeler rang him up at Princeton and
+
+221
+00:10:46,591 --> 00:10:49,931
+declared: "Feynman, I know why every single electron
+
+222
+00:10:49,781 --> 00:10:52,221
+in the universe has the exact same mass
+
+223
+00:10:52,071 --> 00:10:55,391
+and the exact same charge because they are
+
+224
+00:10:55,241 --> 00:10:58,491
+all the same electron, zigzagging back and forth
+
+225
+00:10:58,341 --> 00:11:00,711
+through time trillions of times!"
+
+226
+00:11:00,961 --> 00:11:04,881
+Feynman laughed and spotted the instant catch: if
+
+227
+00:11:04,731 --> 00:11:07,191
+that were true, there should be just as
+
+228
+00:11:07,041 --> 00:11:10,821
+many positrons in the universe as electrons which,
+
+229
+00:11:10,821 --> 00:11:13,411
+as we're about to see, is the greatest
+
+230
+00:11:13,261 --> 00:11:15,336
+mystery in cosmology.
+
+231
+00:11:15,941 --> 00:11:18,691
+If watching a single electron turn around in
+
+232
+00:11:18,541 --> 00:11:22,001
+time just rewired how you picture antimatter, hit
+
+233
+00:11:21,851 --> 00:11:25,121
+the like button because what actually happens when
+
+234
+00:11:24,971 --> 00:11:28,921
+matter and antimatter collide is just as misunderstood.
+
+235
+00:11:29,849 --> 00:11:33,229
+Science fiction loves to show matter and antimatter
+
+236
+00:11:33,469 --> 00:11:37,019
+touching and simply vanishing into a blinding flash
+
+237
+00:11:36,869 --> 00:11:38,019
+of nothingness.
+
+238
+00:11:38,469 --> 00:11:41,979
+Real physics is far more intricate and far
+
+239
+00:11:41,829 --> 00:11:42,919
+more rule-bound.
+
+240
+00:11:43,029 --> 00:11:48,529
+Follow an ordinary slow electron and a positron
+
+241
+00:11:48,429 --> 00:11:50,659
+drifting toward each other.
+
+242
+00:11:50,509 --> 00:11:54,059
+Before they even annihilate, their opposite electrical charges
+
+243
+00:11:53,909 --> 00:11:57,509
+pull them into a fleeting miniature orbit an
+
+244
+00:11:57,359 --> 00:12:01,979
+exotic, ghostly atom called positronium, with no heavy
+
+245
+00:12:01,829 --> 00:12:05,139
+nucleus at all, just two equal twins dancing
+
+246
+00:12:04,989 --> 00:12:06,579
+around empty space.
+
+247
+00:12:06,749 --> 00:12:12,419
+That dance lasts barely one hundred twenty-five picoseconds
+
+248
+00:12:12,269 --> 00:12:14,969
+about an eighth of a billionth of a
+
+249
+00:12:14,819 --> 00:12:18,612
+second before their wave functions overlap and one
+
+250
+00:12:18,591 --> 00:12:21,549
+hundred percent of their rest mass converts straight
+
+251
+00:12:21,399 --> 00:12:25,069
+into pure light energy: Einstein's E equals m
+
+252
+00:12:24,919 --> 00:12:27,059
+c squared in its purest form.
+
+253
+00:12:27,469 --> 00:12:30,781
+Each electron carries a rest energy of five
+
+254
+00:12:30,950 --> 00:12:32,459
+hundred eleven kiloelectron-volts.
+
+255
+00:12:32,669 --> 00:12:37,007
+So together, the pair releases one thousand twenty-two
+
+256
+00:12:36,883 --> 00:12:38,609
+kiloelectron-volts of gamma radiation.
+
+257
+00:12:38,669 --> 00:12:42,569
+Now pause and ask a subtle question: why
+
+258
+00:12:42,419 --> 00:12:45,239
+doesn't all that energy blast out as one
+
+259
+00:12:45,089 --> 00:12:47,139
+giant gamma-ray photon?
+
+260
+00:12:47,309 --> 00:12:51,659
+Because of conservation of momentum!
+
+261
+00:12:51,509 --> 00:12:55,209
+Before the pair annihilates, their combined momentum sitting
+
+262
+00:12:55,059 --> 00:12:56,499
+at rest is zero.
+
+263
+00:12:56,349 --> 00:12:58,539
+A single photon racing away at the speed
+
+264
+00:12:58,389 --> 00:13:01,939
+of light always carries momentum forward which would
+
+265
+00:13:01,789 --> 00:13:04,689
+violate one of the deepest laws in physics.
+
+266
+00:13:04,549 --> 00:13:07,429
+To keep total momentum locked at zero, the
+
+267
+00:13:07,279 --> 00:13:13,739
+universe must fire at least two identical five-hundred-eleven-kiloelectron-volt
+
+268
+00:13:13,589 --> 00:13:18,249
+gamma photons screaming out in dead-opposite directions, canceling
+
+269
+00:13:18,349 --> 00:13:20,179
+each other's kick to perfection!
+
+270
+00:13:20,269 --> 00:13:24,079
+And when heavier particles like a proton and
+
+271
+00:13:23,929 --> 00:13:27,139
+an antiproton collide, it isn't a neat pair
+
+272
+00:13:26,989 --> 00:13:28,379
+of photons at all.
+
+273
+00:13:28,229 --> 00:13:31,739
+Because protons are messy, boiling bags of quarks
+
+274
+00:13:31,589 --> 00:13:35,279
+and gluons, they shatter into a violent fireworks
+
+275
+00:13:35,129 --> 00:13:39,419
+shower of unstable particles called pions, which rapidly
+
+276
+00:13:39,269 --> 00:13:42,899
+decay into gamma rays, muons, and ghostly neutrinos
+
+277
+00:13:43,309 --> 00:13:46,889
+that escape straight through solid rock carrying nearly
+
+278
+00:13:46,739 --> 00:13:49,259
+half the collision energy silently away!
+
+279
+00:13:49,978 --> 00:13:52,798
+All of this might sound like exotic blackboard
+
+280
+00:13:53,038 --> 00:13:56,138
+theory locked inside giant particle colliders.
+
+281
+00:13:56,688 --> 00:14:00,998
+Yet that exact back-to-back two-photon rule saves human
+
+282
+00:14:00,848 --> 00:14:04,338
+lives inside hospitals every single day.
+
+283
+00:14:04,368 --> 00:14:07,468
+It's the secret behind a PET scan short
+
+284
+00:14:07,318 --> 00:14:09,933
+for Positron Emission Tomography.
+
+285
+00:14:10,148 --> 00:14:14,088
+Doctors inject a tiny, safe trace of slightly
+
+286
+00:14:13,938 --> 00:14:17,168
+radioactive glucose into a patient's bloodstream.
+
+287
+00:14:17,388 --> 00:14:21,488
+Hunger-driven cells like tumors absorb that sugar faster
+
+288
+00:14:21,338 --> 00:14:23,428
+than surrounding tissue.
+
+289
+00:14:23,328 --> 00:14:26,958
+As those trace atoms decay inside the body,
+
+290
+00:14:26,808 --> 00:14:31,558
+they release real positrons literal antimatter right inside
+
+291
+00:14:31,408 --> 00:14:32,368
+you.
+
+292
+00:14:32,248 --> 00:14:35,748
+Within a millimeter, each positron meets an ordinary
+
+293
+00:14:35,598 --> 00:14:38,908
+electron in your body and annihilates into two
+
+294
+00:14:38,758 --> 00:14:43,608
+back-to-back five-hundred-eleven-kiloelectron-volt gamma rays.
+
+295
+00:14:43,488 --> 00:14:47,128
+A ring of detectors surrounding the patient catches
+
+296
+00:14:46,978 --> 00:14:49,718
+both photons hitting opposite sides of the ring
+
+297
+00:14:49,568 --> 00:14:53,878
+at the exact same instant drawing a razor-sharp
+
+298
+00:14:53,728 --> 00:14:56,968
+straight line right through the hidden tumor!
+
+299
+00:14:56,848 --> 00:14:59,848
+Meanwhile, physicists at CERN have been chasing an
+
+300
+00:14:59,698 --> 00:15:03,368
+even older sci-fi question about antimatter: does it
+
+301
+00:15:03,218 --> 00:15:06,518
+fall down in gravity, or could antimatter have
+
+302
+00:15:06,368 --> 00:15:08,668
+antigravity and fall up?
+
+303
+00:15:08,568 --> 00:15:11,998
+Because antimatter explodes the instant it touches container
+
+304
+00:15:11,848 --> 00:15:14,718
+walls, nobody could drop it cleanly for nearly
+
+305
+00:15:14,568 --> 00:15:15,288
+a century.
+
+306
+00:15:15,868 --> 00:15:20,008
+Finally, in September of twenty twenty-three, CERN's ALPHA-g
+
+307
+00:15:19,858 --> 00:15:24,468
+collaboration trapped hundreds of neutral antihydrogen atoms inside
+
+308
+00:15:24,318 --> 00:15:27,758
+a vertical magnetic bottle, gently lowered the magnetic
+
+309
+00:15:27,608 --> 00:15:30,378
+fields at the top and bottom, and watched
+
+310
+00:15:30,228 --> 00:15:33,358
+which end the antiatoms escaped through.
+
+311
+00:15:33,248 --> 00:15:38,168
+The verdict was unmistakable: antihydrogen fell straight downward,
+
+312
+00:15:38,218 --> 00:15:41,198
+obeying Einstein's gravity just like normal matter.
+
+313
+00:15:41,431 --> 00:15:45,508
+Antimatter isn't mystical antigravity it is nature's exact
+
+314
+00:15:45,358 --> 00:15:46,888
+relativistic mirror.
+
+315
+00:15:47,781 --> 00:15:51,091
+Which leaves us staring at the single biggest
+
+316
+00:15:50,941 --> 00:15:54,791
+unsolved murder mystery in the entire universe.
+
+317
+00:15:54,771 --> 00:15:57,571
+Look back at everything we just uncovered.
+
+318
+00:15:57,786 --> 00:15:59,851
+Dirac's equation is perfectly symmetrical.
+
+319
+00:16:00,431 --> 00:16:04,381
+Pair creation always forges matter and antimatter in
+
+320
+00:16:04,231 --> 00:16:08,281
+dead-even pairs one electron for every positron, one
+
+321
+00:16:08,366 --> 00:16:09,901
+quark for every antiquark.
+
+322
+00:16:10,611 --> 00:16:13,771
+So rewind the clock thirteen-point-eight billion years to
+
+323
+00:16:13,621 --> 00:16:16,141
+the first fraction of a second after the
+
+324
+00:16:15,991 --> 00:16:17,301
+Big Bang.
+
+325
+00:16:17,211 --> 00:16:21,951
+Inside that scorching primordial plasma, high-energy light should
+
+326
+00:16:21,801 --> 00:16:25,021
+have created matter and antimatter in an exact
+
+327
+00:16:25,304 --> 00:16:27,091
+fifty-fifty split.
+
+328
+00:16:27,011 --> 00:16:30,771
+As the infant universe expanded and cooled below
+
+329
+00:16:30,621 --> 00:16:33,781
+the threshold to make new pairs, every matter
+
+330
+00:16:33,631 --> 00:16:36,841
+particle should have found a twin antiparticle and
+
+331
+00:16:36,691 --> 00:16:39,811
+annihilated completely back into light.
+
+332
+00:16:39,671 --> 00:16:42,061
+By the end of the very first second,
+
+333
+00:16:42,161 --> 00:16:44,691
+there should have been no atoms, no stars,
+
+334
+00:16:44,801 --> 00:16:48,361
+no planets, and nobody here to ask why.
+
+335
+00:16:48,371 --> 00:16:51,921
+Just a cold, empty cosmos bathed in fading
+
+336
+00:16:51,771 --> 00:16:52,781
+radiation.
+
+337
+00:16:52,971 --> 00:16:55,141
+Yet here we are.
+
+338
+00:16:55,091 --> 00:16:57,451
+How did anything survive?
+
+339
+00:16:57,371 --> 00:17:01,421
+In nineteen sixty-seven, physicist Andrei Sakharov proved that
+
+340
+00:17:01,271 --> 00:17:04,831
+tipping the scales required nature to subtly break
+
+341
+00:17:04,681 --> 00:17:07,841
+symmetry between matter and antimatter in the scorching
+
+342
+00:17:08,041 --> 00:17:12,081
+chaos of the early universe a phenomenon called
+
+343
+00:17:11,931 --> 00:17:13,161
+CP violation.
+
+344
+00:17:13,366 --> 00:17:16,421
+Physicists have spotted tiny cracks of CP violation
+
+345
+00:17:16,271 --> 00:17:20,451
+inside particle accelerators subtle differences in how exotic
+
+346
+00:17:20,486 --> 00:17:22,991
+quarks decay compared to their antiquark twins.
+
+347
+00:17:23,171 --> 00:17:26,021
+Yet when you plug those known cracks into
+
+348
+00:17:25,871 --> 00:17:28,721
+the math, the effect is roughly a billion
+
+349
+00:17:28,571 --> 00:17:32,411
+times too weak to explain why our universe
+
+350
+00:17:32,261 --> 00:17:32,741
+survived!
+
+351
+00:17:32,851 --> 00:17:35,671
+Precision measurements of the Cosmic Microwave Background from
+
+352
+00:17:35,521 --> 00:17:39,671
+the Planck satellite reveal the exact crime-scene ratio:
+
+353
+00:17:39,571 --> 00:17:42,681
+for every single proton left standing today, there
+
+354
+00:17:42,531 --> 00:17:46,671
+are roughly one-point-six billion leftover photons still echoing
+
+355
+00:17:46,521 --> 00:17:49,451
+through space over four hundred of those primordial
+
+356
+00:17:49,671 --> 00:17:53,351
+annihilation photons filling every single cubic centimeter of
+
+357
+00:17:53,201 --> 00:17:55,401
+the room around you right now.
+
+358
+00:17:55,411 --> 00:17:59,641
+Somehow, in the first instant of creation, for
+
+359
+00:17:59,491 --> 00:18:04,491
+every one billion antimatter particles, nature forged one
+
+360
+00:18:04,341 --> 00:18:07,281
+billion and one matter particles.
+
+361
+00:18:07,211 --> 00:18:10,791
+The billion pairs annihilated in the greatest flash
+
+362
+00:18:10,641 --> 00:18:12,471
+of fire in cosmic history.
+
+363
+00:18:12,571 --> 00:18:16,231
+Every galaxy, every star, every atom in your
+
+364
+00:18:16,081 --> 00:18:21,021
+hand is simply that tiny, one-in-a-billion leftover ash
+
+365
+00:18:21,011 --> 00:18:23,211
+and we still don't know what tipped the
+
+366
+00:18:23,061 --> 00:18:23,891
+scale.
+
+367
+00:18:23,851 --> 00:18:26,311
+If you love seeing the deep hidden rules
+
+368
+00:18:26,161 --> 00:18:29,851
+behind the universe brought to life, hit subscribe
+
+369
+00:18:29,851 --> 00:18:32,091
+and tell me in the comments which picture
+
+370
+00:18:31,941 --> 00:18:34,981
+of antimatter broke your brain more: bubbles in
+
+371
+00:18:34,831 --> 00:18:38,221
+an infinite ocean, or electrons flying backward in
+
+372
+00:18:38,071 --> 00:18:38,481
+time.

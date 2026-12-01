@@ -86,12 +86,28 @@ import { OneWayLightThumbnail } from "./OneWayLight/Thumbnail";
 import { SAND_TO_THINK_FRAMES, SandToThink } from "./SandToThink";
 import { SAND_TO_THINK_SHORT_FRAMES, SandToThinkShort } from "./SandToThink/Short";
 import { SandToThinkThumbnail } from "./SandToThink/Thumbnail";
+import { ANTIMATTER_FRAMES, AntimatterExplained } from "./AntimatterExplained";
+import { AntimatterThumbnail } from "./AntimatterExplained/Thumbnail";
 
 // Each <Composition> is an entry in the sidebar!
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="AntimatterExplained"
+        component={AntimatterExplained}
+        durationInFrames={ANTIMATTER_FRAMES}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="AntimatterThumbnail"
+        component={AntimatterThumbnail}
+        width={1920}
+        height={1080}
+      />
       <Composition
         id="SandToThinkShort"
         component={SandToThinkShort}

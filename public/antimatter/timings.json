@@ -1,0 +1,53 @@
+{
+  "total": 1119.895,
+  "chapters": [
+    {
+      "id": "ch0",
+      "title": "The Textbook Lie",
+      "start": 0.4,
+      "end": 107.584
+    },
+    {
+      "id": "ch1",
+      "title": "The 1928 Square-Root Accident",
+      "start": 108.434,
+      "end": 252.725
+    },
+    {
+      "id": "ch2",
+      "title": "Dirac's Gamble and the 1932 Catch",
+      "start": 253.575,
+      "end": 391.76
+    },
+    {
+      "id": "ch3",
+      "title": "Picture 1: The Dirac Sea",
+      "start": 392.61,
+      "end": 534.691
+    },
+    {
+      "id": "ch4",
+      "title": "Picture 2: Moving Backward in Time",
+      "start": 535.541,
+      "end": 688.979
+    },
+    {
+      "id": "ch5",
+      "title": "What Really Happens in Annihilation",
+      "start": 689.829,
+      "end": 829.118
+    },
+    {
+      "id": "ch6",
+      "title": "PET Scans and CERN's 2023 Gravity Drop",
+      "start": 829.968,
+      "end": 946.921
+    },
+    {
+      "id": "ch7",
+      "title": "The Unsolved Cosmic Murder Mystery",
+      "start": 947.771,
+      "end": 1118.495
+    }
+  ]
+}
