@@ -93,12 +93,21 @@ import {
 } from "./AntimatterExplained";
 import { ANTIMATTER_SHORT_FRAMES, AntimatterShort } from "./AntimatterExplained/Short";
 import { AntimatterThumbnail } from "./AntimatterExplained/Thumbnail";
+import { EARTH_TUNNEL_SHORT_FRAMES, EarthTunnelShort } from "./EarthTunnel/Short";
 
 // Each <Composition> is an entry in the sidebar!
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="EarthTunnelShort"
+        component={EarthTunnelShort}
+        durationInFrames={EARTH_TUNNEL_SHORT_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="AntimatterShort"
         component={AntimatterShort}
