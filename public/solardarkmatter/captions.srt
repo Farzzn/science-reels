@@ -1,0 +1,1963 @@
+1
+00:00:00,480 --> 00:00:04,290
+For forty years, almost everyone hunting dark matter
+
+2
+00:00:04,140 --> 00:00:07,100
+has followed the exact same playbook: dig a
+
+3
+00:00:06,950 --> 00:00:10,150
+cavern a mile beneath a mountain, fill a
+
+4
+00:00:10,000 --> 00:00:14,270
+titanium vat with tons of ultra-pure liquid xenon,
+
+5
+00:00:14,140 --> 00:00:16,850
+and sit quietly in the dark waiting for
+
+6
+00:00:16,700 --> 00:00:20,460
+one single invisible particle to bump into an
+
+7
+00:00:20,310 --> 00:00:21,310
+atom.
+
+8
+00:00:21,160 --> 00:00:23,410
+It is some of the most sensitive engineering
+
+9
+00:00:23,260 --> 00:00:25,030
+humans have ever built.
+
+10
+00:00:24,880 --> 00:00:27,410
+Yet connected to the story of the twenty
+
+11
+00:00:27,377 --> 00:00:29,990
+twenty-six Nobel Prize in Physics is a wildly
+
+12
+00:00:29,840 --> 00:00:34,520
+different idea one that sounds almost backwards when
+
+13
+00:00:34,370 --> 00:00:35,820
+you first hear it.
+
+14
+00:00:35,700 --> 00:00:38,860
+Here is what is established fact: in October
+
+15
+00:00:38,710 --> 00:00:41,210
+of twenty twenty-six, the Nobel Prize in Physics
+
+16
+00:00:41,060 --> 00:00:44,600
+was awarded solely to physicist Francis Halzen for
+
+17
+00:00:44,450 --> 00:00:48,400
+leading the construction of IceCube a giant telescope
+
+18
+00:00:48,250 --> 00:00:51,730
+buried inside a full cubic kilometer of solid
+
+19
+00:00:51,580 --> 00:00:55,300
+Antarctic ice at the South Pole that discovered
+
+20
+00:00:55,150 --> 00:00:59,940
+high-energy ghost particles called neutrinos arriving from deep
+
+21
+00:00:59,790 --> 00:01:00,730
+space.
+
+22
+00:01:00,580 --> 00:01:03,770
+But IceCube isn't only staring out at distant
+
+23
+00:01:03,620 --> 00:01:04,590
+galaxies.
+
+24
+00:01:04,440 --> 00:01:07,280
+Physicists realized they could point it at the
+
+25
+00:01:07,130 --> 00:01:10,600
+biggest object in our own neighborhood the Sun
+
+26
+00:01:10,450 --> 00:01:13,230
+and test whether our star has been acting
+
+27
+00:01:13,080 --> 00:01:15,840
+like a giant dark matter trap for billions
+
+28
+00:01:15,690 --> 00:01:17,290
+of years.
+
+29
+00:01:17,140 --> 00:01:20,010
+Now, pause right there, because that immediately sounds
+
+30
+00:01:19,860 --> 00:01:21,930
+like a terrible mistake.
+
+31
+00:01:21,780 --> 00:01:23,880
+We know from real experiments on Earth that
+
+32
+00:01:23,730 --> 00:01:27,240
+the Sun already blasts roughly sixty-five billion neutrinos
+
+33
+00:01:27,460 --> 00:01:30,840
+through every square centimeter of your body every
+
+34
+00:01:30,690 --> 00:01:32,010
+single second.
+
+35
+00:01:31,860 --> 00:01:35,130
+Pointing a neutrino telescope straight at the Sun
+
+36
+00:01:34,980 --> 00:01:38,600
+sounds like staring into a stadium floodlight to
+
+37
+00:01:38,450 --> 00:01:40,300
+look for a single firefly.
+
+38
+00:01:40,740 --> 00:01:46,070
+Yet to IceCube's buried Antarctic eyes, the blazing
+
+39
+00:01:45,920 --> 00:01:49,850
+midday Sun turns completely pitch-black.
+
+40
+00:01:49,700 --> 00:01:52,090
+To understand how that works and what this
+
+41
+00:01:51,940 --> 00:01:54,690
+strange test actually proved we're going to walk
+
+42
+00:01:54,540 --> 00:01:57,740
+through four clear steps: First, how a giant
+
+43
+00:01:57,590 --> 00:02:00,330
+ball of hot gas could possibly trap an
+
+44
+00:02:00,180 --> 00:02:04,040
+invisible particle that glides straight through solid lead.
+
+45
+00:02:03,900 --> 00:02:08,250
+Second, why sixty-five billion solar neutrinos vanish completely
+
+46
+00:02:08,100 --> 00:02:09,870
+from IceCube's vision.
+
+47
+00:02:09,860 --> 00:02:14,130
+Third, how physicists use the entire planet Earth
+
+48
+00:02:13,980 --> 00:02:17,250
+as a filter beneath the South Pole.
+
+49
+00:02:17,100 --> 00:02:20,620
+And fourth, why finding nothing at all inside
+
+50
+00:02:20,470 --> 00:02:22,720
+the Sun just ruled out one of the
+
+51
+00:02:22,570 --> 00:02:26,010
+most famous dark matter theories in modern physics
+
+52
+00:02:25,860 --> 00:02:29,010
+and put a brand-new twenty twenty-six candidate on
+
+53
+00:02:28,860 --> 00:02:29,510
+trial.
+
+54
+00:02:30,232 --> 00:02:33,282
+Before we look at the Sun, let's separate
+
+55
+00:02:33,132 --> 00:02:36,492
+established fact from theoretical model.
+
+56
+00:02:36,532 --> 00:02:41,302
+Here is the established astronomical fact: when astronomers
+
+57
+00:02:41,152 --> 00:02:43,942
+measure how fast stars orbit the Milky Way,
+
+58
+00:02:43,812 --> 00:02:46,432
+the galaxy is spinning far too fast for
+
+59
+00:02:46,282 --> 00:02:49,672
+its visible stars and gas to hold it
+
+60
+00:02:49,522 --> 00:02:49,772
+together.
+
+61
+00:02:49,892 --> 00:02:53,682
+Something invisible exerting real gravity outweighs all the
+
+62
+00:02:53,532 --> 00:02:56,732
+ordinary atoms in our galaxy by roughly five
+
+63
+00:02:56,582 --> 00:02:57,552
+to one.
+
+64
+00:02:57,492 --> 00:02:59,742
+We call it dark matter.
+
+65
+00:02:59,732 --> 00:03:02,532
+Here is the open question: we still don't
+
+66
+00:03:02,382 --> 00:03:04,952
+know what dark matter is actually made of.
+
+67
+00:03:05,072 --> 00:03:08,452
+One leading theoretical model pictures it as a
+
+68
+00:03:08,302 --> 00:03:12,432
+swarm of heavy, invisible particles called WIMPs Weakly
+
+69
+00:03:12,402 --> 00:03:15,242
+Interacting Massive Particles.
+
+70
+00:03:15,172 --> 00:03:18,382
+Remember, a WIMP is a hypothesis, not a
+
+71
+00:03:18,232 --> 00:03:19,842
+proven particle.
+
+72
+00:03:19,812 --> 00:03:22,222
+What we're about to see is how the
+
+73
+00:03:22,072 --> 00:03:24,582
+Sun lets us put that hypothesis to a
+
+74
+00:03:24,432 --> 00:03:25,452
+brutal test.
+
+75
+00:03:25,702 --> 00:03:29,452
+Right now, our entire Solar System is orbiting
+
+76
+00:03:29,302 --> 00:03:32,442
+the Milky Way at roughly two hundred twenty
+
+77
+00:03:32,352 --> 00:03:34,042
+kilometers per second fast enough to cross the
+
+78
+00:03:33,892 --> 00:03:36,502
+entire United States from coast to coast in
+
+79
+00:03:36,352 --> 00:03:38,012
+under twenty seconds.
+
+80
+00:03:37,912 --> 00:03:41,132
+As we race forward, we plow headfirst through
+
+81
+00:03:40,982 --> 00:03:45,422
+that vast invisible halo, like running through steady
+
+82
+00:03:45,272 --> 00:03:45,462
+rain.
+
+83
+00:03:45,752 --> 00:03:49,322
+Millions of dark matter particles stream silently through
+
+84
+00:03:49,172 --> 00:03:51,992
+your room every second and most fly straight
+
+85
+00:03:51,842 --> 00:03:54,792
+through the Sun without touching a thing.
+
+86
+00:03:54,712 --> 00:03:57,742
+Now, here is the obvious objection: if dark
+
+87
+00:03:57,592 --> 00:04:00,862
+matter ignores light and glides effortlessly through solid
+
+88
+00:04:00,712 --> 00:04:02,822
+lead walls, how could a ball of gas
+
+89
+00:04:02,672 --> 00:04:05,112
+like the Sun ever catch it?
+
+90
+00:04:05,032 --> 00:04:08,192
+Forget particle physics for a second and picture
+
+91
+00:04:08,042 --> 00:04:10,862
+rolling a glass marble into a smooth, deep
+
+92
+00:04:10,712 --> 00:04:12,062
+mixing bowl.
+
+93
+00:04:12,032 --> 00:04:13,892
+If nothing sits at the bottom of that
+
+94
+00:04:13,742 --> 00:04:16,342
+bowl, gravity pulls the marble down faster and
+
+95
+00:04:16,192 --> 00:04:18,962
+faster, whips it across the floor, and sends
+
+96
+00:04:18,812 --> 00:04:21,342
+it climbing straight back up the opposite rim.
+
+97
+00:04:21,272 --> 00:04:23,312
+It flies out the other side at the
+
+98
+00:04:23,162 --> 00:04:24,712
+exact speed it came in.
+
+99
+00:04:24,672 --> 00:04:25,822
+No trap.
+
+100
+00:04:25,672 --> 00:04:29,082
+Now drop a single rubber pinball bumper right
+
+101
+00:04:28,932 --> 00:04:31,212
+into the bottom of that bowl.
+
+102
+00:04:31,152 --> 00:04:33,962
+In the WIMP model, even though dark matter
+
+103
+00:04:33,812 --> 00:04:37,362
+ignores electricity and light, it is still allowed
+
+104
+00:04:37,212 --> 00:04:41,052
+to interact very rarely through the weak nuclear
+
+105
+00:04:40,902 --> 00:04:43,802
+force meaning once in a huge while, a
+
+106
+00:04:43,652 --> 00:04:47,372
+passing dark matter particle clips an ordinary atomic
+
+107
+00:04:47,222 --> 00:04:51,902
+nucleus head-on, like our marble grazing that bumper.
+
+108
+00:04:51,997 --> 00:04:55,232
+That single bump changes everything.
+
+109
+00:04:55,192 --> 00:04:57,712
+As a dark matter particle falls into the
+
+110
+00:04:57,737 --> 00:04:59,752
+Sun's immense gravity, it accelerates.
+
+111
+00:05:00,312 --> 00:05:02,852
+To climb back out into deep space, it
+
+112
+00:05:02,702 --> 00:05:05,737
+has to outrun the Sun's escape speed six
+
+113
+00:05:05,679 --> 00:05:08,672
+hundred eighteen kilometers per second at the surface,
+
+114
+00:05:08,692 --> 00:05:11,722
+and over one thousand three hundred kilometers per
+
+115
+00:05:11,572 --> 00:05:13,702
+second down near the core.
+
+116
+00:05:13,672 --> 00:05:16,702
+If it grazes just one hydrogen nucleus and
+
+117
+00:05:16,552 --> 00:05:19,322
+loses a tiny fraction of its speed, it
+
+118
+00:05:19,172 --> 00:05:21,982
+suddenly falls below escape speed.
+
+119
+00:05:21,912 --> 00:05:25,492
+In that instant, the bowl snaps shut into
+
+120
+00:05:25,342 --> 00:05:25,932
+a trap.
+
+121
+00:05:26,072 --> 00:05:28,622
+Just like the slowed marble inside the mixing
+
+122
+00:05:28,472 --> 00:05:31,022
+bowl, the particle can no longer climb back
+
+123
+00:05:30,872 --> 00:05:32,382
+over the rim.
+
+124
+00:05:32,352 --> 00:05:34,532
+It swings out on a wide loop, falls
+
+125
+00:05:34,382 --> 00:05:37,742
+back through the Sun, clips another nucleus, loses
+
+126
+00:05:37,592 --> 00:05:41,312
+more energy, and gradually settles right at the
+
+127
+00:05:41,162 --> 00:05:42,342
+dead center.
+
+128
+00:05:42,432 --> 00:05:44,802
+One stray bounce means nothing in a human
+
+129
+00:05:44,652 --> 00:05:45,272
+lifetime.
+
+130
+00:05:45,522 --> 00:05:47,912
+But the Sun has been sweeping through the
+
+131
+00:05:47,762 --> 00:05:51,502
+Milky Way for four-point-six billion years.
+
+132
+00:05:51,552 --> 00:05:53,522
+If the WIMP model is right, that tiny
+
+133
+00:05:53,372 --> 00:05:56,262
+trickle would have spent billions of years packing
+
+134
+00:05:56,112 --> 00:05:59,432
+a dense, invisible cloud of trapped dark matter
+
+135
+00:05:59,282 --> 00:06:01,692
+straight into the heart of our star.
+
+136
+00:06:02,630 --> 00:06:05,970
+Now follow what that same theoretical model predicts
+
+137
+00:06:05,820 --> 00:06:09,100
+once billions of years of trapping crowd dark
+
+138
+00:06:08,950 --> 00:06:12,170
+matter tightly inside the Sun's center.
+
+139
+00:06:12,060 --> 00:06:14,600
+Out in empty space between the stars, dark
+
+140
+00:06:14,450 --> 00:06:17,320
+matter particles are spread far too thinly to
+
+141
+00:06:17,170 --> 00:06:19,490
+bump into each other very often.
+
+142
+00:06:19,340 --> 00:06:23,080
+Inside the Sun's core, however, gravity squeezes them
+
+143
+00:06:22,930 --> 00:06:24,770
+into a tiny bull's-eye.
+
+144
+00:06:24,620 --> 00:06:27,920
+In most WIMP theories, dark matter particles are
+
+145
+00:06:27,770 --> 00:06:32,190
+their own antiparticles or come in matching matter-and-antimatter
+
+146
+00:06:32,420 --> 00:06:33,210
+pairs.
+
+147
+00:06:33,100 --> 00:06:35,940
+The tighter they crowd together, the more often
+
+148
+00:06:35,880 --> 00:06:40,170
+two dark matter particles collide head-on and annihilate,
+
+149
+00:06:40,020 --> 00:06:42,610
+turning their mass into a burst of familiar
+
+150
+00:06:42,460 --> 00:06:46,860
+Standard Model particles: flashes of light, electrons, and
+
+151
+00:06:46,710 --> 00:06:50,560
+unstable heavy particles that rapidly decay.
+
+152
+00:06:50,460 --> 00:06:53,610
+Eventually, the Sun hits a natural balance called
+
+153
+00:06:53,460 --> 00:06:56,790
+equilibrium: the rate at which trapped pairs destroy
+
+154
+00:06:56,640 --> 00:06:59,020
+each other in the center matches the rate
+
+155
+00:06:58,870 --> 00:07:01,560
+at which the Sun captures new particles from
+
+156
+00:07:01,410 --> 00:07:02,160
+space.
+
+157
+00:07:02,040 --> 00:07:04,810
+Every new pair caught effectively fuels a pair
+
+158
+00:07:04,660 --> 00:07:05,570
+destroyed.
+
+159
+00:07:05,420 --> 00:07:08,900
+Wait here is the natural question to ask
+
+160
+00:07:08,750 --> 00:07:12,110
+right away: if dark matter is exploding inside
+
+161
+00:07:11,960 --> 00:07:14,430
+the Sun's core right now, wouldn't we just
+
+162
+00:07:14,280 --> 00:07:16,400
+point a telescope at the Sun and see
+
+163
+00:07:16,250 --> 00:07:18,410
+that extra light or heat?
+
+164
+00:07:18,300 --> 00:07:20,470
+No and here is why.
+
+165
+00:07:20,340 --> 00:07:23,700
+Picture standing inside a room packed wall-to-wall with
+
+166
+00:07:23,550 --> 00:07:26,710
+solid steel pinball bumpers, leaving barely a millimeter
+
+167
+00:07:26,950 --> 00:07:28,580
+of empty space anywhere.
+
+168
+00:07:28,460 --> 00:07:31,190
+Now fire a glowing ball into the middle.
+
+169
+00:07:31,040 --> 00:07:33,650
+It travels a fraction of a millimeter, smacks
+
+170
+00:07:33,780 --> 00:07:37,590
+a bumper, ricochets sideways, hits another bumper, and
+
+171
+00:07:37,440 --> 00:07:39,940
+repeats billions of times.
+
+172
+00:07:39,800 --> 00:07:42,520
+That is the core of the Sun: crushing
+
+173
+00:07:42,450 --> 00:07:45,100
+plasma squeezed to one hundred fifty times the
+
+174
+00:07:44,950 --> 00:07:48,500
+density of liquid water, at fifteen million degrees
+
+175
+00:07:48,350 --> 00:07:49,440
+Celsius.
+
+176
+00:07:49,300 --> 00:07:52,000
+Any flash of light or charged particle born
+
+177
+00:07:51,850 --> 00:07:55,110
+from a dark matter collision is swallowed instantly
+
+178
+00:07:54,990 --> 00:07:57,380
+and scrambled into ordinary heat.
+
+179
+00:07:57,240 --> 00:08:00,110
+Even ordinary sunlight born in the Sun's core
+
+180
+00:07:59,960 --> 00:08:03,160
+takes roughly a hundred thousand years to stagger
+
+181
+00:08:03,010 --> 00:08:05,600
+out to the surface erasing every trace of
+
+182
+00:08:05,450 --> 00:08:06,700
+where it began.
+
+183
+00:08:06,560 --> 00:08:09,950
+Everything created in that dark matter explosion is
+
+184
+00:08:09,800 --> 00:08:12,790
+trapped behind the walls of the star with
+
+185
+00:08:12,640 --> 00:08:15,540
+one extraordinary exception.
+
+186
+00:08:15,600 --> 00:08:16,190
+Neutrinos.
+
+187
+00:08:16,960 --> 00:08:21,280
+When those unstable annihilation products decay, they release
+
+188
+00:08:21,130 --> 00:08:22,430
+high-energy neutrinos.
+
+189
+00:08:22,780 --> 00:08:26,050
+And because neutrinos carry zero electric charge and
+
+190
+00:08:25,900 --> 00:08:29,410
+ignore the strong nuclear force, they are like
+
+191
+00:08:29,260 --> 00:08:32,630
+ghosts walking straight through every wall in that
+
+192
+00:08:32,480 --> 00:08:35,690
+crowded room without noticing anyone is there.
+
+193
+00:08:35,560 --> 00:08:40,680
+To a neutrino, the entire one-point-four-million-kilometer thickness of
+
+194
+00:08:40,530 --> 00:08:42,940
+the Sun might as well be empty glass.
+
+195
+00:08:42,800 --> 00:08:45,270
+It slices straight out of the solar core
+
+196
+00:08:45,120 --> 00:08:47,830
+at nearly light speed, clears the Sun's surface
+
+197
+00:08:47,680 --> 00:08:50,630
+in about two seconds, and reaches Earth eight
+
+198
+00:08:50,480 --> 00:08:53,950
+minutes and twenty seconds later pointing straight back
+
+199
+00:08:53,800 --> 00:08:55,640
+to the dead center of the Sun like
+
+200
+00:08:55,490 --> 00:08:56,360
+a laser beam.
+
+201
+00:08:57,187 --> 00:08:58,337
+Hold on.
+
+202
+00:08:58,207 --> 00:09:00,907
+This brings us straight back to the giant
+
+203
+00:09:00,757 --> 00:09:03,327
+paradox we started with.
+
+204
+00:09:03,267 --> 00:09:05,867
+You don't need dark matter to produce neutrinos
+
+205
+00:09:06,057 --> 00:09:06,987
+in the Sun.
+
+206
+00:09:06,907 --> 00:09:10,747
+From decades of real, confirmed experiments on Earth,
+
+207
+00:09:10,667 --> 00:09:14,657
+we know that ordinary nuclear fusion crushing hydrogen
+
+208
+00:09:14,507 --> 00:09:17,347
+into helium to keep the Sun shining floods
+
+209
+00:09:17,197 --> 00:09:21,077
+our planet with solar neutrinos every instant.
+
+210
+00:09:21,147 --> 00:09:22,987
+Hold up your thumbnail right now.
+
+211
+00:09:23,144 --> 00:09:26,777
+Roughly sixty-five billion fusion neutrinos from the Sun
+
+212
+00:09:26,627 --> 00:09:29,767
+just passed straight through it in the last
+
+213
+00:09:29,617 --> 00:09:30,637
+second.
+
+214
+00:09:30,587 --> 00:09:33,847
+So voice the skepticism out loud: if the
+
+215
+00:09:33,697 --> 00:09:37,597
+Sun is screaming with sixty-five billion ordinary neutrinos
+
+216
+00:09:37,877 --> 00:09:42,297
+per square centimeter every second, how could any
+
+217
+00:09:42,147 --> 00:09:44,857
+detector ever pick out a tiny dark matter
+
+218
+00:09:44,707 --> 00:09:47,177
+signal hiding inside that roar?
+
+219
+00:09:47,107 --> 00:09:49,297
+The answer is one of the cleanest natural
+
+220
+00:09:49,147 --> 00:09:51,417
+filters in physics and you don't need a
+
+221
+00:09:51,267 --> 00:09:54,507
+single equation to picture it.
+
+222
+00:09:54,587 --> 00:09:57,837
+Imagine hanging a massive, thick bronze alarm bell
+
+223
+00:09:57,687 --> 00:10:00,177
+outdoors in the middle of a heavy snowstorm.
+
+224
+00:10:00,530 --> 00:10:05,137
+Sixty-five billion tiny snowflakes strike that bronze bell
+
+225
+00:10:04,987 --> 00:10:06,797
+every single second.
+
+226
+00:10:06,747 --> 00:10:08,867
+How loud does the bell ring?
+
+227
+00:10:08,907 --> 00:10:09,987
+Dead silent.
+
+228
+00:10:09,907 --> 00:10:11,877
+It doesn't ring at all.
+
+229
+00:10:12,027 --> 00:10:15,327
+Even billions of snowflakes at once simply don't
+
+230
+00:10:15,177 --> 00:10:17,757
+have the punch to move solid bronze.
+
+231
+00:10:17,707 --> 00:10:20,687
+Now drop a single heavy bowling ball onto
+
+232
+00:10:20,537 --> 00:10:22,397
+that exact same bell.
+
+233
+00:10:22,267 --> 00:10:25,907
+Instantly, it rings loud enough to hear across
+
+234
+00:10:25,757 --> 00:10:26,727
+the valley.
+
+235
+00:10:26,907 --> 00:10:30,937
+Inside the Sun, nuclear fusion neutrinos are the
+
+236
+00:10:30,787 --> 00:10:31,017
+snowflakes.
+
+237
+00:10:31,707 --> 00:10:34,697
+Nuclear fusion operates on the energy scale of
+
+238
+00:10:34,547 --> 00:10:39,777
+atomic binding forces, measured in mega-electron-volts or MeV.
+
+239
+00:10:39,867 --> 00:10:43,177
+Almost all solar fusion neutrinos carry less than
+
+240
+00:10:43,235 --> 00:10:46,737
+zero-point-four-two MeV, and even the rarest, most energetic
+
+241
+00:10:46,617 --> 00:10:50,734
+ones hit a hard ceiling right below twenty
+
+242
+00:10:50,925 --> 00:10:51,325
+MeV.
+
+243
+00:10:51,267 --> 00:10:55,477
+Normal solar fusion simply cannot throw a heavier
+
+244
+00:10:55,327 --> 00:10:55,527
+punch.
+
+245
+00:10:55,627 --> 00:10:59,137
+Dark matter neutrinos if heavy WIMPs exist would
+
+246
+00:10:58,987 --> 00:11:00,697
+be the bowling balls.
+
+247
+00:11:00,547 --> 00:11:03,907
+A typical WIMP candidate weighs tens to thousands
+
+248
+00:11:03,757 --> 00:11:05,762
+of times more than a proton.
+
+249
+00:11:05,747 --> 00:11:09,397
+When two of those heavyweights annihilate, Einstein's E
+
+250
+00:11:09,299 --> 00:11:11,217
+equals m c squared pours all of that
+
+251
+00:11:11,067 --> 00:11:14,307
+enormous rest mass into their decay products.
+
+252
+00:11:14,267 --> 00:11:18,407
+The resulting neutrinos carry tens to hundreds of
+
+253
+00:11:18,442 --> 00:11:23,647
+giga-electron-volts GeV thousands to roughly a million times
+
+254
+00:11:23,497 --> 00:11:27,577
+more energy than the neutrinos from solar fusion!
+
+255
+00:11:27,547 --> 00:11:30,887
+And IceCube is engineered just like that bronze
+
+256
+00:11:30,737 --> 00:11:31,397
+bell.
+
+257
+00:11:31,347 --> 00:11:34,347
+Its light sensors sit spaced so far apart
+
+258
+00:11:34,197 --> 00:11:37,817
+inside the ice that the faint microscopic spark
+
+259
+00:11:37,707 --> 00:11:41,627
+from a low-energy fusion neutrino dies out unseen
+
+260
+00:11:41,477 --> 00:11:45,007
+before it can ever trigger the array.
+
+261
+00:11:45,027 --> 00:11:49,037
+All sixty-five billion fusion neutrinos per square centimeter
+
+262
+00:11:49,417 --> 00:11:53,157
+vanish completely from IceCube's eyes.
+
+263
+00:11:53,067 --> 00:11:57,147
+Through its high-energy lenses, the roaring midday Sun
+
+264
+00:11:56,997 --> 00:12:01,247
+fades to complete, pitch-black darkness leaving a spotless,
+
+265
+00:12:01,657 --> 00:12:04,307
+silent window straight into the solar core.
+
+266
+00:12:05,499 --> 00:12:08,469
+So how do you actually build a telescope
+
+267
+00:12:08,319 --> 00:12:11,569
+that catches a bowling-ball neutrino from the heart
+
+268
+00:12:11,419 --> 00:12:12,409
+of the Sun?
+
+269
+00:12:12,439 --> 00:12:15,589
+You go to the bottom of the world
+
+270
+00:12:15,439 --> 00:12:19,079
+the Amundsen-Scott South Pole Station in Antarctica where
+
+271
+00:12:18,929 --> 00:12:23,039
+nearly three kilometers of ancient glacial ice sit
+
+272
+00:12:22,889 --> 00:12:25,559
+frozen in pitch darkness.
+
+273
+00:12:25,439 --> 00:12:28,389
+Starting with a pilot project called AMANDA in
+
+274
+00:12:28,239 --> 00:12:31,469
+the nineteen nineties, and completing the full observatory
+
+275
+00:12:31,659 --> 00:12:35,589
+in December of twenty ten, Francis Halzen's international
+
+276
+00:12:35,439 --> 00:12:38,629
+team used giant hot-water drills to melt eighty-six
+
+277
+00:12:38,479 --> 00:12:42,289
+vertical shafts deep into the Antarctic ice sheet.
+
+278
+00:12:42,439 --> 00:12:46,489
+To picture the depth, imagine stacking four Empire
+
+279
+00:12:46,339 --> 00:12:50,459
+State Buildings end-to-end straight down beneath the snow
+
+280
+00:12:50,439 --> 00:12:52,589
+just to reach the roof of the telescope.
+
+281
+00:12:52,439 --> 00:12:57,719
+Between one-point-five and two-point-five kilometers underground, they lowered
+
+282
+00:12:57,807 --> 00:13:01,809
+five thousand one hundred sixty basketball-sized glass light
+
+283
+00:13:01,659 --> 00:13:06,119
+sensors freezing them permanently inside a solid cubic
+
+284
+00:13:05,969 --> 00:13:07,269
+kilometer of ice.
+
+285
+00:13:07,439 --> 00:13:09,389
+Why go that deep?
+
+286
+00:13:09,439 --> 00:13:12,559
+Because under a mile of crushing frozen weight,
+
+287
+00:13:12,439 --> 00:13:15,769
+every microscopic air bubble has been squeezed out
+
+288
+00:13:15,619 --> 00:13:16,329
+of the ice.
+
+289
+00:13:16,439 --> 00:13:20,189
+It is clearer than laboratory glass a single
+
+290
+00:13:20,039 --> 00:13:22,589
+flash of blue light can travel more than
+
+291
+00:13:22,636 --> 00:13:26,009
+a hundred meters through the dark without scattering
+
+292
+00:13:25,859 --> 00:13:26,329
+away.
+
+293
+00:13:26,439 --> 00:13:29,779
+And right in the lower center, engineers packed
+
+294
+00:13:29,629 --> 00:13:34,604
+an extra-dense inner cluster called DeepCore, dropping IceCube's
+
+295
+00:13:34,479 --> 00:13:37,889
+energy threshold from around one hundred GeV down
+
+296
+00:13:37,739 --> 00:13:40,339
+to roughly ten GeV so it can spot
+
+297
+00:13:40,189 --> 00:13:42,339
+lighter dark matter candidates too.
+
+298
+00:13:42,439 --> 00:13:45,579
+Now watch what happens on the rare instant
+
+299
+00:13:45,429 --> 00:13:48,169
+a high-energy neutrino strikes an atom in that
+
+300
+00:13:48,019 --> 00:13:48,339
+ice.
+
+301
+00:13:48,439 --> 00:13:52,129
+The collision converts the ghost neutrino into a
+
+302
+00:13:51,979 --> 00:13:55,929
+fast, electrically charged particle called a muon, rocketing
+
+303
+00:13:55,909 --> 00:13:57,589
+straight ahead along the exact same line.
+
+304
+00:13:57,439 --> 00:14:00,529
+And here is a wild piece of verified
+
+305
+00:14:00,379 --> 00:14:03,429
+physics: while nothing ever beats the speed of
+
+306
+00:14:03,279 --> 00:14:06,569
+light in empty space, light actually slows down
+
+307
+00:14:06,419 --> 00:14:09,269
+by nearly a quarter inside solid ice.
+
+308
+00:14:09,439 --> 00:14:12,879
+Picture a speedboat racing across a lake faster
+
+309
+00:14:12,729 --> 00:14:15,429
+than the ripples on the water can spread
+
+310
+00:14:15,279 --> 00:14:16,529
+out of its way.
+
+311
+00:14:16,439 --> 00:14:19,939
+Those piled-up ripples form a sharp V-shaped wake
+
+312
+00:14:19,789 --> 00:14:21,169
+behind the boat.
+
+313
+00:14:21,439 --> 00:14:25,969
+Inside Antarctic ice, that fast muon outruns light
+
+314
+00:14:25,819 --> 00:14:30,589
+itself unleashing an eerie blue optical sonic boom
+
+315
+00:14:30,439 --> 00:14:34,749
+called Cherenkov radiation, flaring out in a razor-sharp
+
+316
+00:14:34,809 --> 00:14:37,269
+forty-one-degree cone of blue light.
+
+317
+00:14:37,439 --> 00:14:40,389
+As that glowing blue cone sweeps past IceCube's
+
+318
+00:14:40,309 --> 00:14:44,699
+frozen sensors, nanosecond clocks trace an arrow in
+
+319
+00:14:44,549 --> 00:14:47,359
+three dimensions straight back toward the Sun.
+
+320
+00:14:47,439 --> 00:14:50,779
+Wait here is the next big catch, and
+
+321
+00:14:50,629 --> 00:14:51,839
+it sounds like a dealbreaker.
+
+322
+00:14:52,449 --> 00:14:56,279
+Earth's upper atmosphere is constantly slammed by cosmic
+
+323
+00:14:56,129 --> 00:15:00,089
+rays, raining billions of noisy muons downward into
+
+324
+00:14:59,939 --> 00:15:02,229
+the Antarctic ice from above.
+
+325
+00:15:02,439 --> 00:15:05,279
+How do you fish one single solar neutrino
+
+326
+00:15:05,649 --> 00:15:07,869
+out of a blizzard of a billion fake
+
+327
+00:15:07,719 --> 00:15:08,369
+signals?
+
+328
+00:15:08,439 --> 00:15:12,189
+Imagine standing inside a roaring stadium trying to
+
+329
+00:15:12,039 --> 00:15:14,369
+listen for someone whispering outside.
+
+330
+00:15:14,509 --> 00:15:16,779
+You'll never hear a thing looking up at
+
+331
+00:15:16,629 --> 00:15:17,319
+the crowd.
+
+332
+00:15:17,629 --> 00:15:20,909
+So instead, you walk over and press your
+
+333
+00:15:20,759 --> 00:15:25,099
+ear flat against a twelve-thousand-kilometer-thick stone wall.
+
+334
+00:15:25,439 --> 00:15:27,429
+All the stadium noise dies on the outside
+
+335
+00:15:27,439 --> 00:15:31,019
+only a ghost sound that can walk through
+
+336
+00:15:30,869 --> 00:15:32,389
+solid rock reaches your ear.
+
+337
+00:15:32,439 --> 00:15:36,589
+That is literally IceCube's Antarctic winter trick.
+
+338
+00:15:36,439 --> 00:15:38,749
+For six full months every year from March
+
+339
+00:15:38,599 --> 00:15:41,249
+to September the Sun never rises above the
+
+340
+00:15:41,099 --> 00:15:42,299
+South Pole horizon.
+
+341
+00:15:42,439 --> 00:15:46,329
+It sits permanently underneath IceCube.
+
+342
+00:15:46,529 --> 00:15:49,739
+So physicists flip their telescope upside down and
+
+343
+00:15:49,589 --> 00:15:51,979
+look straight down through twelve thousand seven hundred
+
+344
+00:15:51,829 --> 00:15:55,379
+kilometers of solid rock and molten iron!
+
+345
+00:15:55,439 --> 00:15:58,999
+Every noisy cosmic-ray muon stops dead in the
+
+346
+00:15:58,849 --> 00:16:01,069
+crust on the far side of Earth.
+
+347
+00:16:01,439 --> 00:16:05,159
+Only genuine neutrinos pass effortlessly through the entire
+
+348
+00:16:05,009 --> 00:16:08,109
+planet and burst upward into the Antarctic ice
+
+349
+00:16:07,959 --> 00:16:10,319
+from the exact direction of the Sun.
+
+350
+00:16:10,469 --> 00:16:13,469
+Pause and appreciate that setup: the Sun is
+
+351
+00:16:13,319 --> 00:16:16,639
+the trap, the entire planet Earth is the
+
+352
+00:16:16,489 --> 00:16:19,419
+noise shield, and a cubic kilometer of Antarctic
+
+353
+00:16:19,269 --> 00:16:20,339
+ice is the camera.
+
+354
+00:16:21,727 --> 00:16:23,997
+So after more than a decade of peering
+
+355
+00:16:23,847 --> 00:16:26,767
+straight through planet Earth into the core of
+
+356
+00:16:26,617 --> 00:16:29,687
+our star, what did IceCube actually measure?
+
+357
+00:16:29,817 --> 00:16:31,407
+Zero.
+
+358
+00:16:31,257 --> 00:16:36,507
+Not a single statistically significant excess of high-energy
+
+359
+00:16:36,357 --> 00:16:38,977
+neutrinos has ever emerged from the Sun's core.
+
+360
+00:16:39,027 --> 00:16:43,057
+Now, let's voice the obvious reaction: wait if
+
+361
+00:16:42,907 --> 00:16:46,477
+they searched for ten years and found zero,
+
+362
+00:16:46,757 --> 00:16:49,527
+isn't that just a failed experiment?
+
+363
+00:16:49,617 --> 00:16:52,607
+Why does physics treat silence as a major
+
+364
+00:16:52,457 --> 00:16:53,027
+discovery?
+
+365
+00:16:53,017 --> 00:16:56,597
+Imagine someone hands you a treasure map swearing
+
+366
+00:16:56,447 --> 00:16:59,167
+there is a fifty-pound chest of gold buried
+
+367
+00:16:59,017 --> 00:17:01,367
+two feet underneath your backyard.
+
+368
+00:17:01,297 --> 00:17:03,487
+You sweep every square inch of the lawn
+
+369
+00:17:03,337 --> 00:17:06,337
+with a calibrated metal detector, and you hear
+
+370
+00:17:06,187 --> 00:17:08,077
+nothing but dead silence.
+
+371
+00:17:08,177 --> 00:17:10,067
+Did your experiment fail?
+
+372
+00:17:10,217 --> 00:17:11,277
+Not at all.
+
+373
+00:17:11,497 --> 00:17:16,127
+That silence is hard experimental proof that the
+
+374
+00:17:15,977 --> 00:17:17,497
+treasure map is wrong.
+
+375
+00:17:17,657 --> 00:17:20,967
+For decades, the most famous treasure map in
+
+376
+00:17:20,817 --> 00:17:25,507
+dark matter physics was an extraordinary mathematical coincidence
+
+377
+00:17:25,357 --> 00:17:26,657
+called the WIMP Miracle.
+
+378
+00:17:26,777 --> 00:17:29,857
+If you calculate how much dark matter should
+
+379
+00:17:29,707 --> 00:17:33,397
+survive the scorching early universe, and you plug
+
+380
+00:17:33,247 --> 00:17:36,974
+in a simple hypothetical particle weighing around one
+
+381
+00:17:36,969 --> 00:17:40,197
+hundred GeV interacting through the weak nuclear force,
+
+382
+00:17:40,487 --> 00:17:43,657
+the math automatically spits out the exact density
+
+383
+00:17:43,507 --> 00:17:46,317
+of dark matter astronomers observe today.
+
+384
+00:17:46,537 --> 00:17:48,537
+It looked almost too tidy to be an
+
+385
+00:17:48,387 --> 00:17:49,127
+accident.
+
+386
+00:17:49,247 --> 00:17:52,987
+And here is why IceCube's solar search became
+
+387
+00:17:52,837 --> 00:17:56,557
+uniquely lethal to huge families of those WIMPs
+
+388
+00:17:56,567 --> 00:17:59,547
+beating even giant underground xenon tanks at one
+
+389
+00:17:59,397 --> 00:18:01,187
+crucial piece of the puzzle.
+
+390
+00:18:01,557 --> 00:18:04,147
+Think of quantum spin like a tiny bar
+
+391
+00:18:03,997 --> 00:18:06,657
+magnet built into every proton.
+
+392
+00:18:06,797 --> 00:18:10,127
+Inside a heavy underground xenon atom packed with
+
+393
+00:18:09,977 --> 00:18:12,617
+more than one hundred thirty protons and neutrons
+
+394
+00:18:12,977 --> 00:18:16,187
+almost all of those particles pair up with
+
+395
+00:18:16,037 --> 00:18:20,377
+opposite spins, like bar magnets snapped together north-to-south
+
+396
+00:18:20,517 --> 00:18:23,027
+so their magnetic pulls cancel out.
+
+397
+00:18:23,157 --> 00:18:26,537
+That makes xenon fantastic for measuring total mass
+
+398
+00:18:26,387 --> 00:18:30,927
+hits, called spin-independent scattering, but largely blind to
+
+399
+00:18:30,777 --> 00:18:31,377
+spin.
+
+400
+00:18:31,767 --> 00:18:35,857
+The Sun, by contrast, is roughly seventy-three percent
+
+401
+00:18:35,707 --> 00:18:40,997
+pure hydrogen bare, single, unpaired protons spinning all
+
+402
+00:18:40,847 --> 00:18:43,407
+by themselves with no partner to cancel them!
+
+403
+00:18:43,487 --> 00:18:46,727
+That turns the Sun into the most powerful
+
+404
+00:18:46,577 --> 00:18:49,557
+spin-dependent dark matter trap in the Solar System.
+
+405
+00:18:49,657 --> 00:18:53,407
+Even back in two thousand seven before the
+
+406
+00:18:53,257 --> 00:18:56,747
+full telescope was finished, running with just twenty-two
+
+407
+00:18:56,597 --> 00:19:00,742
+prototype strings across a single Antarctic winter IceCube
+
+408
+00:19:00,837 --> 00:19:04,517
+published a landmark paper in Physical Review Letters
+
+409
+00:19:04,367 --> 00:19:07,487
+in two thousand nine that began slicing straight
+
+410
+00:19:07,337 --> 00:19:10,127
+through classic WIMP predictions.
+
+411
+00:19:10,267 --> 00:19:12,947
+Once all five thousand one hundred sixty sensors
+
+412
+00:19:12,797 --> 00:19:17,167
+and DeepCore came online, that cosmic silence crushed
+
+413
+00:19:17,017 --> 00:19:21,847
+the allowed spin-dependent interaction strength down by orders
+
+414
+00:19:21,697 --> 00:19:22,757
+of magnitude.
+
+415
+00:19:23,097 --> 00:19:27,537
+The simplest, textbook version of the classic one-hundred-GeV
+
+416
+00:19:27,387 --> 00:19:30,927
+WIMP miracle the particle many physicists assumed we
+
+417
+00:19:30,777 --> 00:19:34,857
+would find within years has been systematically ruled
+
+418
+00:19:34,707 --> 00:19:35,127
+out.
+
+419
+00:19:36,021 --> 00:19:38,281
+Which brings us right up to the live
+
+420
+00:19:38,131 --> 00:19:42,231
+frontier of physics today, in late twenty twenty-six.
+
+421
+00:19:42,081 --> 00:19:46,331
+Remember our rule: always separate what experiments have
+
+422
+00:19:46,181 --> 00:19:49,871
+ruled out from what theorists are still exploring.
+
+423
+00:19:49,721 --> 00:19:53,171
+With the simplest WIMPs ruled out, theorists turned
+
+424
+00:19:53,021 --> 00:19:56,721
+to subtler surviving models like the higgsino, a
+
+425
+00:19:56,571 --> 00:20:01,571
+heavy particle predicted by supersymmetry weighing around one-point-one
+
+426
+00:20:01,421 --> 00:20:05,051
+tera-electron-volts, more than a thousand times heavier than
+
+427
+00:20:04,901 --> 00:20:05,821
+a proton.
+
+428
+00:20:05,851 --> 00:20:10,951
+Whenever sensitive underground detectors like LUX-ZEPLIN spot intriguing,
+
+429
+00:20:10,801 --> 00:20:14,591
+unusual recoil hints and physicists wonder if they
+
+430
+00:20:14,441 --> 00:20:17,601
+might be glimpsing a higgsino, the very first
+
+431
+00:20:17,451 --> 00:20:21,076
+reality check runs straight back to Francis Halzen's
+
+432
+00:20:20,991 --> 00:20:22,411
+South Pole ice.
+
+433
+00:20:22,261 --> 00:20:25,251
+If a thermal higgsino interacted strongly enough to
+
+434
+00:20:25,101 --> 00:20:27,891
+produce those hints on Earth, the Sun should
+
+435
+00:20:27,741 --> 00:20:30,651
+have been trapping and annihilating them for billions
+
+436
+00:20:30,501 --> 00:20:32,641
+of years lighting up IceCube.
+
+437
+00:20:32,591 --> 00:20:36,751
+Because IceCube still sees silence, classic thermal higgsino
+
+438
+00:20:36,621 --> 00:20:40,251
+explanations are pinned tightly against the wall.
+
+439
+00:20:40,101 --> 00:20:43,211
+And the South Pole trap just got sharper
+
+440
+00:20:43,061 --> 00:20:43,211
+eyes.
+
+441
+00:20:43,061 --> 00:20:46,141
+During the twenty twenty-five to twenty twenty-six Antarctic
+
+442
+00:20:45,991 --> 00:20:50,691
+summer, field engineers completed the long-awaited IceCube Upgrade
+
+443
+00:20:50,541 --> 00:20:54,031
+drilling new densely packed strings straight into DeepCore
+
+444
+00:20:54,221 --> 00:20:58,091
+loaded with next-generation multi-sensor optical modules.
+
+445
+00:20:57,971 --> 00:21:02,311
+That upgrade drops IceCube's energy threshold down to
+
+446
+00:21:02,161 --> 00:21:05,031
+just a few GeV and sharpens our calibration
+
+447
+00:21:04,881 --> 00:21:07,581
+of the deep ice, laying the foundation for
+
+448
+00:21:07,431 --> 00:21:10,291
+the massive future IceCube-Gen2 observatory.
+
+449
+00:21:10,901 --> 00:21:13,691
+Now, let's be completely honest about two real
+
+450
+00:21:13,541 --> 00:21:15,561
+limits of this experiment.
+
+451
+00:21:15,421 --> 00:21:18,691
+First: IceCube's silence does not prove dark matter
+
+452
+00:21:18,541 --> 00:21:20,811
+doesn't exist far from it.
+
+453
+00:21:20,691 --> 00:21:24,131
+The gravitational evidence in galaxies is rock-solid.
+
+454
+00:21:23,981 --> 00:21:26,551
+A solar neutrino search can only test heavy
+
+455
+00:21:26,401 --> 00:21:29,571
+dark matter particles that bounce off protons and
+
+456
+00:21:29,421 --> 00:21:30,851
+annihilate into neutrinos.
+
+457
+00:21:31,341 --> 00:21:33,831
+If dark matter is made of ultralight waves
+
+458
+00:21:33,881 --> 00:21:37,771
+called axions, hidden dark sectors that barely speak
+
+459
+00:21:37,621 --> 00:21:41,651
+to ordinary matter, or ancient primordial black holes,
+
+460
+00:21:41,501 --> 00:21:44,571
+the Sun's trap wouldn't catch a single one.
+
+461
+00:21:44,421 --> 00:21:48,671
+Second, even this ingenious solar trap faces an
+
+462
+00:21:48,521 --> 00:21:51,251
+unavoidable natural ceiling.
+
+463
+00:21:51,101 --> 00:21:55,251
+High-energy cosmic rays from across the galaxy occasionally
+
+464
+00:21:55,101 --> 00:21:58,131
+smack into the Sun's outer atmosphere, creating a
+
+465
+00:21:57,981 --> 00:22:02,471
+real, natural background haze of high-energy neutrinos called
+
+466
+00:22:02,321 --> 00:22:04,931
+the solar neutrino fog.
+
+467
+00:22:04,781 --> 00:22:07,201
+Over the next few years, as the upgraded
+
+468
+00:22:07,331 --> 00:22:10,401
+IceCube pushes straight toward that fog line, we
+
+469
+00:22:10,251 --> 00:22:12,961
+face one of the cleanest forks in modern
+
+470
+00:22:12,811 --> 00:22:13,771
+physics.
+
+471
+00:22:13,621 --> 00:22:17,271
+Either high-energy neutrinos will finally blaze out of
+
+472
+00:22:17,121 --> 00:22:20,121
+the Sun's core revealing the true identity of
+
+473
+00:22:19,971 --> 00:22:22,841
+dark matter after nearly a century or that
+
+474
+00:22:22,691 --> 00:22:26,221
+silence will push physics away from heavy WIMPs
+
+475
+00:22:26,071 --> 00:22:29,481
+forever, toward stranger hidden worlds.
+
+476
+00:22:29,341 --> 00:22:33,251
+Sometimes the universe speaks loudest through what refuses
+
+477
+00:22:33,101 --> 00:22:34,211
+to show up.
+
+478
+00:22:34,061 --> 00:22:35,771
+So here is my question for you in
+
+479
+00:22:35,621 --> 00:22:39,611
+the comments pick A or B: A: Dark
+
+480
+00:22:39,461 --> 00:22:42,041
+matter really is hiding inside the Sun, and
+
+481
+00:22:41,891 --> 00:22:45,101
+the newly upgraded IceCube is finally about to
+
+482
+00:22:44,951 --> 00:22:45,891
+catch it.
+
+483
+00:22:45,741 --> 00:22:49,071
+Or B: The Sun will stay silent, because
+
+484
+00:22:48,921 --> 00:22:51,211
+dark matter isn't a heavy WIMP at all
+
+485
+00:22:51,141 --> 00:22:53,931
+it's something completely different like axions or a
+
+486
+00:22:53,781 --> 00:22:55,691
+hidden dark sector.
+
+487
+00:22:55,561 --> 00:22:57,701
+Drop A or B below and tell me
+
+488
+00:22:57,551 --> 00:23:00,061
+why and if seeing how a Nobel Prize-winning
+
+489
+00:22:59,911 --> 00:23:02,251
+ice cube turned the Sun into a trap
+
+490
+00:23:02,101 --> 00:23:04,781
+changed how you picture dark matter, hit subscribe
+
+491
+00:23:04,631 --> 00:23:05,681
+for the next deep dive.

@@ -1,14 +1,22 @@
 import { loadFont as loadInter } from "@remotion/google-fonts/Inter";
 import { loadFont as loadMono } from "@remotion/google-fonts/JetBrainsMono";
+import { loadFont as loadSymbols } from "@remotion/google-fonts/NotoSansSymbols2";
 
-export const { fontFamily: INTER } = loadInter("normal", {
+const interFont = loadInter("normal", {
   weights: ["400", "600", "800", "900"],
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext", "greek"],
 });
-export const { fontFamily: MONO } = loadMono("normal", {
+const monoFont = loadMono("normal", {
   weights: ["400", "700"],
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext", "greek"],
 });
+const symbolsFont = loadSymbols("normal", {
+  weights: ["400"],
+  subsets: ["math", "symbols"],
+});
+
+export const INTER = `${interFont.fontFamily}, ${symbolsFont.fontFamily}, sans-serif`;
+export const MONO = `${monoFont.fontFamily}, ${symbolsFont.fontFamily}, monospace`;
 
 export const FPS = 30;
 export const W = 1920;

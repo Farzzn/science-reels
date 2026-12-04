@@ -1,0 +1,47 @@
+{
+  "total": 1387.265,
+  "chapters": [
+    {
+      "id": "ch0",
+      "title": "The Paradox & Our Four-Step Roadmap",
+      "start": 0.4,
+      "end": 149.362
+    },
+    {
+      "id": "ch1",
+      "title": "The Marble in a Glass Bowl: How the Sun Traps Invisible Matter",
+      "start": 150.212,
+      "end": 361.77
+    },
+    {
+      "id": "ch2",
+      "title": "The Wall-to-Wall Pinball Machine and the Ghost That Escapes",
+      "start": 362.62,
+      "end": 536.337
+    },
+    {
+      "id": "ch3",
+      "title": "Snowflakes vs. a Bowling Ball: Why the Sun Goes Pitch-Black",
+      "start": 537.187,
+      "end": 724.589
+    },
+    {
+      "id": "ch4",
+      "title": "Buried Under Four Skyscrapers, and Using Planet Earth as a Shield",
+      "start": 725.439,
+      "end": 980.727
+    },
+    {
+      "id": "ch5",
+      "title": "The Empty Metal Detector: Why Silence Killed the WIMP Miracle",
+      "start": 981.577,
+      "end": 1175.171
+    },
+    {
+      "id": "ch6",
+      "title": "The 2026 Frontier, Honest Limits, and What Comes Next",
+      "start": 1176.021,
+      "end": 1385.865
+    }
+  ]
+}

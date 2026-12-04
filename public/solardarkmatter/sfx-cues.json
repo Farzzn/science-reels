@@ -1,0 +1,818 @@
+{
+  "totalSec": 1387.265,
+  "cueCount": 112,
+  "peakBeforeLimiterDb": -7.75,
+  "peakAfterLimiterDb": -7.76,
+  "usageCounts": {
+    "whoosh-fast.flac": 10,
+    "whoosh-deep.flac": 8,
+    "glass-ting.flac": 13,
+    "rubber-stamp.flac": 4,
+    "sonar-ping.flac": 7,
+    "relay-click.flac": 9,
+    "tile-clicks.flac": 5,
+    "pop-soft.flac": 11,
+    "electric-zap.flac": 9,
+    "padlock-close.flac": 6,
+    "clock-tick.flac": 2,
+    "impact-deep.flac": 6,
+    "electric-spark-crackle.flac": 3,
+    "vault-clank.flac": 4,
+    "underwater-deep.flac": 1,
+    "rope-or-cable-winch.flac": 3,
+    "bubbles-burst.flac": 1,
+    "water-plunge.flac": 1,
+    "card-riffle.flac": 2,
+    "blade-slice.flac": 3,
+    "dslr-shutter.flac": 1,
+    "servo-arm.flac": 1,
+    "wing-flutter.flac": 1,
+    "radio-static.flac": 1
+  },
+  "cues": [
+    {
+      "t": 0.75,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch0 40yr mountain sweep"
+    },
+    {
+      "t": 6.6,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12,
+      "durSec": 1.4,
+      "note": "ch0 1-mile rock plunge"
+    },
+    {
+      "t": 19.1,
+      "file": "glass-ting.flac",
+      "gainDb": -7,
+      "durSec": 1.25,
+      "note": "ch0 xenon atom recoil"
+    },
+    {
+      "t": 27.01,
+      "file": "rubber-stamp.flac",
+      "gainDb": -8.5,
+      "durSec": 0.42,
+      "note": "ch0 Oct 2026 Nobel stamp"
+    },
+    {
+      "t": 46.69,
+      "file": "sonar-ping.flac",
+      "gainDb": -11,
+      "durSec": 1.6,
+      "note": "ch0 IceCube ping"
+    },
+    {
+      "t": 66.24,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12.5,
+      "durSec": 1.4,
+      "note": "ch0 Sun reveal"
+    },
+    {
+      "t": 77.33,
+      "file": "relay-click.flac",
+      "gainDb": -10,
+      "durSec": 0.3,
+      "note": "ch0 PAUSE freeze click"
+    },
+    {
+      "t": 85.923,
+      "file": "tile-clicks.flac",
+      "gainDb": -12.5,
+      "durSec": 1.5,
+      "note": "ch0 65B fingertip stream"
+    },
+    {
+      "t": 96.74,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12,
+      "durSec": 1.4,
+      "note": "ch0 floodlight glare"
+    },
+    {
+      "t": 106.91,
+      "file": "relay-click.flac",
+      "gainDb": -10.5,
+      "durSec": 0.32,
+      "note": "ch0 pitch-black filter"
+    },
+    {
+      "t": 116.1,
+      "file": "pop-soft.flac",
+      "gainDb": -11.5,
+      "durSec": 0.06,
+      "note": "ch0 roadmap step 1"
+    },
+    {
+      "t": 123.9,
+      "file": "pop-soft.flac",
+      "gainDb": -11.5,
+      "durSec": 0.06,
+      "note": "ch0 roadmap step 2"
+    },
+    {
+      "t": 129.86,
+      "file": "pop-soft.flac",
+      "gainDb": -11.5,
+      "durSec": 0.06,
+      "note": "ch0 roadmap step 3"
+    },
+    {
+      "t": 137.1,
+      "file": "pop-soft.flac",
+      "gainDb": -11.5,
+      "durSec": 0.06,
+      "note": "ch0 roadmap step 4"
+    },
+    {
+      "t": 176.427,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13,
+      "durSec": 1.5,
+      "note": "ch1 Milky Way 5x halo"
+    },
+    {
+      "t": 211.246,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13,
+      "durSec": 0.38,
+      "note": "ch1 220 km/s USA sprint"
+    },
+    {
+      "t": 228.662,
+      "file": "tile-clicks.flac",
+      "gainDb": -16,
+      "durSec": 1.15,
+      "note": "ch1 room dark-matter rain"
+    },
+    {
+      "t": 248.602,
+      "file": "glass-ting.flac",
+      "gainDb": -7.5,
+      "durSec": 1.3,
+      "note": "ch1 empty glass bowl reveal"
+    },
+    {
+      "t": 266.972,
+      "file": "pop-soft.flac",
+      "gainDb": -10.5,
+      "durSec": 0.06,
+      "note": "ch1 bumper drop"
+    },
+    {
+      "t": 289.902,
+      "file": "glass-ting.flac",
+      "gainDb": -7,
+      "durSec": 1.25,
+      "note": "ch1 bumper deflection hit"
+    },
+    {
+      "t": 313.992,
+      "file": "electric-zap.flac",
+      "gainDb": -11.5,
+      "durSec": 0.22,
+      "note": "ch1 hydrogen nucleus graze"
+    },
+    {
+      "t": 324.012,
+      "file": "padlock-close.flac",
+      "gainDb": -9.5,
+      "durSec": 0.32,
+      "note": "ch1 trap lock"
+    },
+    {
+      "t": 349.139,
+      "file": "clock-tick.flac",
+      "gainDb": -9,
+      "durSec": 3.1,
+      "note": "ch1 4.6B yr epoch sweep"
+    },
+    {
+      "t": 383.33,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12.5,
+      "durSec": 1.3,
+      "note": "ch2 core bullseye squeeze"
+    },
+    {
+      "t": 397.18,
+      "file": "impact-deep.flac",
+      "gainDb": -5.1000000000000005,
+      "durSec": 2.2,
+      "note": "ch2 WIMP core annihilation [sub boom]"
+    },
+    {
+      "t": 397.184,
+      "file": "electric-zap.flac",
+      "gainDb": -9.2,
+      "durSec": 0.22,
+      "note": "ch2 WIMP core annihilation [snap]"
+    },
+    {
+      "t": 397.186,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -9.2,
+      "durSec": 1.05,
+      "note": "ch2 WIMP core annihilation [energy crackle]"
+    },
+    {
+      "t": 412.5,
+      "file": "glass-ting.flac",
+      "gainDb": -7.5,
+      "durSec": 1.4,
+      "note": "ch2 equilibrium chime"
+    },
+    {
+      "t": 438.3,
+      "file": "relay-click.flac",
+      "gainDb": -10,
+      "durSec": 0.3,
+      "note": "ch2 telescope objection rejected"
+    },
+    {
+      "t": 443.55,
+      "file": "vault-clank.flac",
+      "gainDb": -11.5,
+      "durSec": 0.55,
+      "note": "ch2 steel pinball chamber"
+    },
+    {
+      "t": 453.25,
+      "file": "tile-clicks.flac",
+      "gainDb": -10.5,
+      "durSec": 2.1,
+      "note": "ch2 pinball bumper ricochets"
+    },
+    {
+      "t": 464.95,
+      "file": "impact-deep.flac",
+      "gainDb": -8.5,
+      "durSec": 1.6,
+      "note": "ch2 plasma crush"
+    },
+    {
+      "t": 480.88,
+      "file": "clock-tick.flac",
+      "gainDb": -11,
+      "durSec": 2.8,
+      "note": "ch2 100k yr sunlight stagger"
+    },
+    {
+      "t": 489.8,
+      "file": "padlock-close.flac",
+      "gainDb": -10,
+      "durSec": 0.32,
+      "note": "ch2 stellar wall lock"
+    },
+    {
+      "t": 495.6,
+      "file": "electric-zap.flac",
+      "gainDb": -10.5,
+      "durSec": 0.22,
+      "note": "ch2 neutrino reveal zap"
+    },
+    {
+      "t": 495.64,
+      "file": "whoosh-fast.flac",
+      "gainDb": -12.5,
+      "durSec": 0.38,
+      "note": "ch2 neutrino reveal whoosh"
+    },
+    {
+      "t": 521.87,
+      "file": "glass-ting.flac",
+      "gainDb": -8.5,
+      "durSec": 1.35,
+      "note": "ch2 empty glass sun chime"
+    },
+    {
+      "t": 527.82,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13,
+      "durSec": 0.38,
+      "note": "ch2 2s solar exit laser"
+    },
+    {
+      "t": 530.2,
+      "file": "sonar-ping.flac",
+      "gainDb": -11,
+      "durSec": 1.6,
+      "note": "ch2 Earth arrival ping"
+    },
+    {
+      "t": 540.187,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13,
+      "durSec": 0.38,
+      "note": "ch3 paradox rewind"
+    },
+    {
+      "t": 563.619,
+      "file": "tile-clicks.flac",
+      "gainDb": -12,
+      "durSec": 1.5,
+      "note": "ch3 thumbnail 65B torrent"
+    },
+    {
+      "t": 588.317,
+      "file": "pop-soft.flac",
+      "gainDb": -11,
+      "durSec": 0.06,
+      "note": "ch3 natural filter reveal"
+    },
+    {
+      "t": 596.587,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12.5,
+      "durSec": 1.4,
+      "note": "ch3 massive bell reveal"
+    },
+    {
+      "t": 608.907,
+      "file": "relay-click.flac",
+      "gainDb": -11,
+      "durSec": 0.3,
+      "note": "ch3 dead silent drop"
+    },
+    {
+      "t": 618.367,
+      "file": "impact-deep.flac",
+      "gainDb": -5.15,
+      "durSec": 2.2,
+      "note": "ch3 bowling ball rings bell [sub boom]"
+    },
+    {
+      "t": 618.371,
+      "file": "electric-zap.flac",
+      "gainDb": -9.25,
+      "durSec": 0.22,
+      "note": "ch3 bowling ball rings bell [snap]"
+    },
+    {
+      "t": 618.373,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -9.25,
+      "durSec": 1.05,
+      "note": "ch3 bowling ball rings bell [energy crackle]"
+    },
+    {
+      "t": 618.407,
+      "file": "glass-ting.flac",
+      "gainDb": -7.5,
+      "durSec": 2.2,
+      "note": "ch3 bronze bell ring"
+    },
+    {
+      "t": 649.297,
+      "file": "padlock-close.flac",
+      "gainDb": -10,
+      "durSec": 0.32,
+      "note": "ch3 20 MeV fusion ceiling lock"
+    },
+    {
+      "t": 669.177,
+      "file": "electric-zap.flac",
+      "gainDb": -10.5,
+      "durSec": 0.22,
+      "note": "ch3 E=mc2 jump"
+    },
+    {
+      "t": 682.427,
+      "file": "whoosh-fast.flac",
+      "gainDb": -12.5,
+      "durSec": 0.38,
+      "note": "ch3 million-x energy gap"
+    },
+    {
+      "t": 692.857,
+      "file": "sonar-ping.flac",
+      "gainDb": -11.5,
+      "durSec": 1.5,
+      "note": "ch3 IceCube wide spacing ping"
+    },
+    {
+      "t": 718.137,
+      "file": "relay-click.flac",
+      "gainDb": -11,
+      "durSec": 0.3,
+      "note": "ch3 optical filter blackout"
+    },
+    {
+      "t": 726.989,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13,
+      "durSec": 0.38,
+      "note": "ch4 opening telescope whoosh"
+    },
+    {
+      "t": 747.669,
+      "file": "underwater-deep.flac",
+      "gainDb": -31,
+      "durSec": 26,
+      "note": "ch4 deep Antarctic glacial bed"
+    },
+    {
+      "t": 752.915,
+      "file": "rubber-stamp.flac",
+      "gainDb": -9,
+      "durSec": 0.42,
+      "note": "ch4 Dec 2010 stamp"
+    },
+    {
+      "t": 756.379,
+      "file": "rope-or-cable-winch.flac",
+      "gainDb": -12.5,
+      "durSec": 1.2,
+      "note": "ch4 hot-water drill rig"
+    },
+    {
+      "t": 765.639,
+      "file": "pop-soft.flac",
+      "gainDb": -11,
+      "durSec": 0.06,
+      "note": "ch4 four skyscrapers depth"
+    },
+    {
+      "t": 777.129,
+      "file": "rope-or-cable-winch.flac",
+      "gainDb": -13,
+      "durSec": 1.1,
+      "note": "ch4 5,160 sensors lowered"
+    },
+    {
+      "t": 792.839,
+      "file": "bubbles-burst.flac",
+      "gainDb": -11.5,
+      "durSec": 0.85,
+      "note": "ch4 bubbles squeezed out"
+    },
+    {
+      "t": 811.899,
+      "file": "sonar-ping.flac",
+      "gainDb": -10.5,
+      "durSec": 1.65,
+      "note": "ch4 DeepCore infill"
+    },
+    {
+      "t": 833.439,
+      "file": "electric-zap.flac",
+      "gainDb": -11,
+      "durSec": 0.235,
+      "note": "ch4 collision spawns muon"
+    },
+    {
+      "t": 850.439,
+      "file": "water-plunge.flac",
+      "gainDb": -12.5,
+      "durSec": 1.35,
+      "note": "ch4 speedboat wake water"
+    },
+    {
+      "t": 871.324,
+      "file": "glass-ting.flac",
+      "gainDb": -6.5,
+      "durSec": 1.5,
+      "note": "ch4 41deg cone"
+    },
+    {
+      "t": 871.404,
+      "file": "electric-zap.flac",
+      "gainDb": -11.5,
+      "durSec": 0.22,
+      "note": "ch4 cone spark"
+    },
+    {
+      "t": 896.439,
+      "file": "tile-clicks.flac",
+      "gainDb": -12,
+      "durSec": 1.35,
+      "note": "ch4 downward muon shower"
+    },
+    {
+      "t": 923.589,
+      "file": "vault-clank.flac",
+      "gainDb": -10,
+      "durSec": 0.55,
+      "note": "ch4 12,000-km stone wall"
+    },
+    {
+      "t": 938.519,
+      "file": "padlock-close.flac",
+      "gainDb": -11,
+      "durSec": 0.32,
+      "note": "ch4 winter Earth-shield lock"
+    },
+    {
+      "t": 951.141,
+      "file": "impact-deep.flac",
+      "gainDb": -8,
+      "durSec": 1.6,
+      "note": "ch4 Earth rock barrier"
+    },
+    {
+      "t": 972.969,
+      "file": "glass-ting.flac",
+      "gainDb": -8.5,
+      "durSec": 1.4,
+      "note": "ch4 triptych summary shimmer"
+    },
+    {
+      "t": 982.147,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13,
+      "durSec": 1.3,
+      "note": "ch5 opening decade scan"
+    },
+    {
+      "t": 989.817,
+      "file": "glass-ting.flac",
+      "gainDb": -7,
+      "durSec": 1.4,
+      "note": "ch5 zero excess monitor"
+    },
+    {
+      "t": 1007.797,
+      "file": "relay-click.flac",
+      "gainDb": -11,
+      "durSec": 0.3,
+      "note": "ch5 skeptic reaction click"
+    },
+    {
+      "t": 1014.777,
+      "file": "card-riffle.flac",
+      "gainDb": -9.5,
+      "durSec": 0.85,
+      "note": "ch5 parchment map unroll"
+    },
+    {
+      "t": 1023.707,
+      "file": "sonar-ping.flac",
+      "gainDb": -11,
+      "durSec": 1.6,
+      "note": "ch5 metal detector sweep"
+    },
+    {
+      "t": 1027.117,
+      "file": "relay-click.flac",
+      "gainDb": -11.5,
+      "durSec": 0.28,
+      "note": "ch5 dead silence flatline"
+    },
+    {
+      "t": 1035.977,
+      "file": "blade-slice.flac",
+      "gainDb": -10.5,
+      "durSec": 0.48,
+      "note": "ch5 map crossed out"
+    },
+    {
+      "t": 1045.877,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13,
+      "durSec": 0.38,
+      "note": "ch5 WIMP Miracle curve"
+    },
+    {
+      "t": 1062.627,
+      "file": "glass-ting.flac",
+      "gainDb": -8.5,
+      "durSec": 1.2,
+      "note": "ch5 27pct relic density chime"
+    },
+    {
+      "t": 1083.207,
+      "file": "electric-zap.flac",
+      "gainDb": -11.5,
+      "durSec": 0.22,
+      "note": "ch5 proton magnet dipole"
+    },
+    {
+      "t": 1102.007,
+      "file": "padlock-close.flac",
+      "gainDb": -11,
+      "durSec": 0.32,
+      "note": "ch5 paired xenon spin cancel"
+    },
+    {
+      "t": 1115.01,
+      "file": "pop-soft.flac",
+      "gainDb": -11.5,
+      "durSec": 0.06,
+      "note": "ch5 solo proton magnet"
+    },
+    {
+      "t": 1136.324,
+      "file": "sonar-ping.flac",
+      "gainDb": -11.5,
+      "durSec": 1.4,
+      "note": "ch5 IC-22 prototype array"
+    },
+    {
+      "t": 1142.747,
+      "file": "card-riffle.flac",
+      "gainDb": -8,
+      "durSec": 1,
+      "note": "ch5 PRL paper flip"
+    },
+    {
+      "t": 1143.097,
+      "file": "rubber-stamp.flac",
+      "gainDb": -9.5,
+      "durSec": 0.4,
+      "note": "ch5 PRL 2009 stamp"
+    },
+    {
+      "t": 1161.287,
+      "file": "impact-deep.flac",
+      "gainDb": -8.5,
+      "durSec": 1.5,
+      "note": "ch5 full array drop impact"
+    },
+    {
+      "t": 1173.147,
+      "file": "blade-slice.flac",
+      "gainDb": -10,
+      "durSec": 0.48,
+      "note": "ch5 WIMP Miracle ruled out"
+    },
+    {
+      "t": 1173.327,
+      "file": "vault-clank.flac",
+      "gainDb": -11,
+      "durSec": 0.45,
+      "note": "ch5 WIMP zone locked out"
+    },
+    {
+      "t": 1177.771,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13,
+      "durSec": 1.3,
+      "note": "ch6 2026 timeline sweep"
+    },
+    {
+      "t": 1182.081,
+      "file": "relay-click.flac",
+      "gainDb": -11,
+      "durSec": 0.3,
+      "note": "ch6 rule split click"
+    },
+    {
+      "t": 1190.211,
+      "file": "blade-slice.flac",
+      "gainDb": -11,
+      "durSec": 0.45,
+      "note": "ch6 simplest WIMPs crossed"
+    },
+    {
+      "t": 1200.525,
+      "file": "impact-deep.flac",
+      "gainDb": -9.5,
+      "durSec": 1.3,
+      "note": "ch6 1.1 TeV seesaw drop"
+    },
+    {
+      "t": 1208.888,
+      "file": "sonar-ping.flac",
+      "gainDb": -11,
+      "durSec": 1.5,
+      "note": "ch6 LZ recoil hint"
+    },
+    {
+      "t": 1217.071,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13,
+      "durSec": 0.38,
+      "note": "ch6 South Pole reality wipe"
+    },
+    {
+      "t": 1230.981,
+      "file": "electric-zap.flac",
+      "gainDb": -11.5,
+      "durSec": 0.22,
+      "note": "ch6 thermal higgsino solar beam"
+    },
+    {
+      "t": 1237.681,
+      "file": "vault-clank.flac",
+      "gainDb": -10,
+      "durSec": 0.52,
+      "note": "ch6 higgsino pinned slam"
+    },
+    {
+      "t": 1242.171,
+      "file": "dslr-shutter.flac",
+      "gainDb": -10.5,
+      "durSec": 0.36,
+      "note": "ch6 aperture focus"
+    },
+    {
+      "t": 1249.701,
+      "file": "rubber-stamp.flac",
+      "gainDb": -9.5,
+      "durSec": 0.42,
+      "note": "ch6 Upgrade stamp"
+    },
+    {
+      "t": 1249.901,
+      "file": "glass-ting.flac",
+      "gainDb": -7.5,
+      "durSec": 1.4,
+      "note": "ch6 Upgrade shimmer"
+    },
+    {
+      "t": 1250.541,
+      "file": "rope-or-cable-winch.flac",
+      "gainDb": -13,
+      "durSec": 1.2,
+      "note": "ch6 DeepCore drill winch"
+    },
+    {
+      "t": 1258.951,
+      "file": "servo-arm.flac",
+      "gainDb": -11.5,
+      "durSec": 0.9,
+      "note": "ch6 energy threshold drop"
+    },
+    {
+      "t": 1272.241,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13,
+      "durSec": 0.38,
+      "note": "ch6 honest limits panel"
+    },
+    {
+      "t": 1283.111,
+      "file": "padlock-close.flac",
+      "gainDb": -11,
+      "durSec": 0.32,
+      "note": "ch6 galaxy gravity lock"
+    },
+    {
+      "t": 1293.011,
+      "file": "wing-flutter.flac",
+      "gainDb": -14,
+      "durSec": 1.1,
+      "note": "ch6 axions bypass Sun"
+    },
+    {
+      "t": 1322.651,
+      "file": "radio-static.flac",
+      "gainDb": -31,
+      "durSec": 14,
+      "note": "ch6 solar neutrino fog floor"
+    },
+    {
+      "t": 1331.141,
+      "file": "relay-click.flac",
+      "gainDb": -10.5,
+      "durSec": 0.3,
+      "note": "ch6 physics Y-fork switch"
+    },
+    {
+      "t": 1336.411,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -12,
+      "durSec": 0.95,
+      "note": "ch6 solar core neutrino blaze"
+    },
+    {
+      "t": 1350.151,
+      "file": "glass-ting.flac",
+      "gainDb": -8,
+      "durSec": 1.8,
+      "note": "ch6 silence reflection chime"
+    },
+    {
+      "t": 1356.501,
+      "file": "pop-soft.flac",
+      "gainDb": -11,
+      "durSec": 0.06,
+      "note": "ch6 A or B card"
+    },
+    {
+      "t": 1375.561,
+      "file": "pop-soft.flac",
+      "gainDb": -11.5,
+      "durSec": 0.06,
+      "note": "ch6 drop A or B strip"
+    },
+    {
+      "t": 1384.021,
+      "file": "pop-soft.flac",
+      "gainDb": -11.5,
+      "durSec": 0.06,
+      "note": "ch6 subscribe prompt"
+    },
+    {
+      "t": 1384.241,
+      "file": "glass-ting.flac",
+      "gainDb": -7,
+      "durSec": 1.6,
+      "note": "ch6 outro chime"
+    }
+  ]
+}

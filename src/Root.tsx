@@ -93,6 +93,12 @@ import {
 } from "./AntimatterExplained";
 import { ANTIMATTER_SHORT_FRAMES, AntimatterShort } from "./AntimatterExplained/Short";
 import { AntimatterThumbnail } from "./AntimatterExplained/Thumbnail";
+import {
+  SOLAR_DARK_MATTER_FRAMES,
+  SolarDarkMatter,
+  SolarDarkMatterSFX,
+} from "./SolarDarkMatter";
+import { SolarDarkMatterThumbnail } from "./SolarDarkMatter/Thumbnail";
 import { EARTH_TUNNEL_SHORT_FRAMES, EarthTunnelShort } from "./EarthTunnel/Short";
 
 // Each <Composition> is an entry in the sidebar!
@@ -100,6 +106,28 @@ import { EARTH_TUNNEL_SHORT_FRAMES, EarthTunnelShort } from "./EarthTunnel/Short
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="SolarDarkMatter"
+        component={SolarDarkMatter}
+        durationInFrames={SOLAR_DARK_MATTER_FRAMES}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="SolarDarkMatterSFX"
+        component={SolarDarkMatterSFX}
+        durationInFrames={SOLAR_DARK_MATTER_FRAMES}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="SolarDarkMatterThumbnail"
+        component={SolarDarkMatterThumbnail}
+        width={1920}
+        height={1080}
+      />
       <Composition
         id="EarthTunnelShort"
         component={EarthTunnelShort}
