@@ -100,12 +100,24 @@ import {
 } from "./SolarDarkMatter";
 import { SolarDarkMatterThumbnail } from "./SolarDarkMatter/Thumbnail";
 import { EARTH_TUNNEL_SHORT_FRAMES, EarthTunnelShort } from "./EarthTunnel/Short";
+import {
+  INGENUITY_MARS_SHORT_FRAMES,
+  IngenuityMarsShort,
+} from "./IngenuityMars/Short";
 
 // Each <Composition> is an entry in the sidebar!
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="IngenuityMarsShort"
+        component={IngenuityMarsShort}
+        durationInFrames={INGENUITY_MARS_SHORT_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="SolarDarkMatter"
         component={SolarDarkMatter}

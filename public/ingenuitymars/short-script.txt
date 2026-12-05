@@ -1,0 +1,9 @@
+Flying a helicopter on Mars should be impossible. Its air is one hundred times thinner than Earth's, like taking off thirty kilometers up, three times above Mount Everest.
+
+To catch enough air, NASA shrunk Ingenuity to one point eight kilograms, with four carbon-fiber blades spanning one point two meters. They spin opposite ways at twenty-five hundred RPM, five times faster than Earth choppers, pushing blade tips near seventy percent the speed of sound.
+
+Because radio signals take twenty minutes each way, nobody could steer it live. So Ingenuity flew autonomously on an off-the-shelf smartphone Snapdragon chip. Its belly camera scanned rocks thirty times a second, like an optical mouse.
+
+Designed for thirty days and five flights, it survived minus-ninety-degree nights, dust storms, and cosmic rays for seventy-two flights across one thousand and four days.
+
+Then on Flight seventy-two, smooth sand ripples hid every rock. Navigation lost lock, landing sideways and snapping all four blades. Grounded forever, it proved humanity can fly on other worlds.
