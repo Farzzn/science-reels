@@ -94,6 +94,10 @@ import {
 import { ANTIMATTER_SHORT_FRAMES, AntimatterShort } from "./AntimatterExplained/Short";
 import { AntimatterThumbnail } from "./AntimatterExplained/Thumbnail";
 import {
+  ORIGIN_OF_MASS_FRAMES,
+  OriginOfMassSFX,
+} from "./OriginOfMass";
+import {
   SOLAR_DARK_MATTER_FRAMES,
   SolarDarkMatter,
   SolarDarkMatterSFX,
@@ -110,6 +114,14 @@ import {
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="OriginOfMassSFX"
+        component={OriginOfMassSFX}
+        durationInFrames={ORIGIN_OF_MASS_FRAMES}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
       <Composition
         id="IngenuityMarsShort"
         component={IngenuityMarsShort}

@@ -1,0 +1,1871 @@
+1
+00:00:00,550 --> 00:00:03,410
+Step onto a bathroom scale tomorrow morning.
+
+2
+00:00:03,280 --> 00:00:06,800
+Say it reads seventy kilograms about one hundred
+
+3
+00:00:06,650 --> 00:00:08,430
+fifty-four pounds.
+
+4
+00:00:08,280 --> 00:00:12,440
+Now ask yourself a deceptively simple question: what
+
+5
+00:00:12,290 --> 00:00:15,040
+is that seventy kilograms actually made of?
+
+6
+00:00:15,100 --> 00:00:18,510
+If you have ever watched a pop-science video
+
+7
+00:00:18,360 --> 00:00:21,230
+about particle physics, you probably already have a
+
+8
+00:00:21,080 --> 00:00:24,930
+clean answer ready: the Higgs field gives everything
+
+9
+00:00:24,780 --> 00:00:25,630
+its mass.
+
+10
+00:00:25,480 --> 00:00:27,750
+Except here is a shock that catches almost
+
+11
+00:00:27,600 --> 00:00:31,380
+everyone off guard and it is confirmed, textbook
+
+12
+00:00:31,230 --> 00:00:32,760
+modern physics.
+
+13
+00:00:32,640 --> 00:00:35,160
+If you reached inside every single atom in
+
+14
+00:00:35,010 --> 00:00:38,060
+your body and added up the bare, Higgs-given
+
+15
+00:00:37,910 --> 00:00:41,170
+masses of all your quarks and electrons, they
+
+16
+00:00:41,020 --> 00:00:43,230
+would total barely one percent of what that
+
+17
+00:00:43,080 --> 00:00:45,080
+bathroom scale reads.
+
+18
+00:00:44,960 --> 00:00:48,330
+Out of a seventy-kilogram person, the bare particle
+
+19
+00:00:48,180 --> 00:00:50,400
+masses from the Higgs field add up to
+
+20
+00:00:50,250 --> 00:00:52,830
+less than a single bottle of water.
+
+21
+00:00:52,680 --> 00:00:55,740
+The other ninety-nine percent of your weight isn't
+
+22
+00:00:55,590 --> 00:00:57,570
+solid "stuff" at all.
+
+23
+00:00:57,440 --> 00:01:01,190
+It is pure trapped energy generated mostly by
+
+24
+00:01:01,040 --> 00:01:04,230
+particles that individually weigh strictly zero.
+
+25
+00:01:04,080 --> 00:01:07,750
+Now, pause right there, because that immediately sounds
+
+26
+00:01:07,600 --> 00:01:08,870
+impossible.
+
+27
+00:01:08,720 --> 00:01:11,010
+How can zero plus zero add up to
+
+28
+00:01:10,860 --> 00:01:12,590
+seventy kilograms?
+
+29
+00:01:12,480 --> 00:01:15,000
+And if the Higgs field directly contributes barely
+
+30
+00:01:14,850 --> 00:01:17,460
+one percent of our weight, why did physicists
+
+31
+00:01:17,310 --> 00:01:19,980
+spend decades and billions of dollars hunting the
+
+32
+00:01:19,830 --> 00:01:20,520
+Higgs boson?
+
+33
+00:01:20,600 --> 00:01:24,470
+To unpack the true quantum origin of mass
+
+34
+00:01:24,320 --> 00:01:27,910
+separating established experiment from open mystery we are
+
+35
+00:01:27,760 --> 00:01:31,390
+going to walk through four clear steps: First,
+
+36
+00:01:31,350 --> 00:01:34,430
+what mass actually is, and why Albert Einstein
+
+37
+00:01:34,280 --> 00:01:37,250
+originally wrote his most famous equation backwards from
+
+38
+00:01:37,100 --> 00:01:39,710
+the version printed on coffee mugs.
+
+39
+00:01:39,560 --> 00:01:43,000
+Second, zooming inside a single proton to see
+
+40
+00:01:42,850 --> 00:01:46,050
+the violent storm of massless glue that creates
+
+41
+00:01:45,900 --> 00:01:47,710
+almost all of your weight.
+
+42
+00:01:47,840 --> 00:01:52,470
+Third, throwing away the broken "cosmic molasses" analogy
+
+43
+00:01:52,320 --> 00:01:53,990
+to see what the Higgs field and the
+
+44
+00:01:53,840 --> 00:01:57,310
+Higgs boson really do and the astonishing disaster
+
+45
+00:01:57,160 --> 00:01:59,790
+that unfolds if you switch them off.
+
+46
+00:01:59,640 --> 00:02:04,330
+And fourth, the live frontier: what supercomputers and
+
+47
+00:02:04,180 --> 00:02:07,470
+CERN have confirmed, and the deep mysteries of
+
+48
+00:02:07,320 --> 00:02:09,550
+mass physics still cannot explain.
+
+49
+00:02:10,436 --> 00:02:13,736
+Before we dive into quarks or the Higgs
+
+50
+00:02:13,801 --> 00:02:17,276
+boson, we have to erase one stubborn childhood
+
+51
+00:02:17,126 --> 00:02:20,606
+habit: thinking of mass as "how much solid
+
+52
+00:02:20,456 --> 00:02:22,886
+stuff is inside an object."
+
+53
+00:02:22,736 --> 00:02:26,406
+In physics, mass is something much more active.
+
+54
+00:02:26,256 --> 00:02:30,366
+Mass is stubbornness what physicists call inertia.
+
+55
+00:02:30,216 --> 00:02:32,996
+Push an empty shopping cart across a smooth
+
+56
+00:02:32,846 --> 00:02:35,276
+floor, and it glides forward with a flick
+
+57
+00:02:35,126 --> 00:02:36,286
+of your wrist.
+
+58
+00:02:36,136 --> 00:02:38,646
+Load that exact same cart with heavy bricks,
+
+59
+00:02:38,566 --> 00:02:41,246
+and it fights back against your hand.
+
+60
+00:02:41,096 --> 00:02:43,366
+Mass is simply a measure of how hard
+
+61
+00:02:43,216 --> 00:02:46,326
+an object resists being accelerated.
+
+62
+00:02:46,176 --> 00:02:49,856
+In November of nineteen oh-five, Albert Einstein published
+
+63
+00:02:49,706 --> 00:02:53,116
+a brief three-page paper asking a radical question:
+
+64
+00:02:53,496 --> 00:02:56,496
+"Does the inertia of a body depend upon
+
+65
+00:02:56,346 --> 00:02:58,086
+its energy-content?"
+
+66
+00:02:58,056 --> 00:03:01,556
+Notice something crucial: Einstein did not write E
+
+67
+00:03:01,406 --> 00:03:03,756
+equals m c squared the way we see
+
+68
+00:03:03,606 --> 00:03:04,126
+it today.
+
+69
+00:03:04,456 --> 00:03:06,976
+He wrote it the other way around m
+
+70
+00:03:06,826 --> 00:03:10,686
+equals E divided by c squared.
+
+71
+00:03:10,536 --> 00:03:13,526
+That single rearrangement flips the whole meaning.
+
+72
+00:03:13,816 --> 00:03:16,286
+Most people think E equals m c squared
+
+73
+00:03:16,136 --> 00:03:18,086
+just means you can blow up matter to
+
+74
+00:03:17,936 --> 00:03:20,666
+make energy, like in a nuclear bomb.
+
+75
+00:03:20,576 --> 00:03:24,566
+Einstein's original version says something far deeper: mass
+
+76
+00:03:24,416 --> 00:03:27,606
+is not a separate ingredient from energy.
+
+77
+00:03:27,456 --> 00:03:31,026
+Confined energy literally has mass.
+
+78
+00:03:30,896 --> 00:03:33,716
+Forget equations for a moment and picture one
+
+79
+00:03:33,566 --> 00:03:35,486
+clean thought experiment.
+
+80
+00:03:35,436 --> 00:03:38,996
+Imagine a completely weightless hollow box whose inside
+
+81
+00:03:38,846 --> 00:03:40,846
+walls are flawless mirrors.
+
+82
+00:03:40,696 --> 00:03:43,396
+Now shine a bright beam of light inside
+
+83
+00:03:43,246 --> 00:03:44,696
+and slam the lid shut.
+
+84
+00:03:44,976 --> 00:03:47,216
+Light is made of photons and as an
+
+85
+00:03:47,066 --> 00:03:50,906
+established fact of physics, every photon has strictly
+
+86
+00:03:50,756 --> 00:03:51,566
+zero mass.
+
+87
+00:03:51,776 --> 00:03:54,476
+So voice the obvious objection right away: if
+
+88
+00:03:54,326 --> 00:03:56,966
+the box weighs zero, and every photon inside
+
+89
+00:03:56,816 --> 00:04:00,376
+weighs zero, surely the sealed box still weighs
+
+90
+00:04:00,226 --> 00:04:00,966
+nothing?
+
+91
+00:04:01,096 --> 00:04:03,676
+Watch what happens the instant you push that
+
+92
+00:04:03,526 --> 00:04:05,006
+box to the right.
+
+93
+00:04:04,966 --> 00:04:08,126
+As the walls accelerate, photons striking the back
+
+94
+00:04:07,976 --> 00:04:11,476
+wall push forward slightly less forcefully than photons
+
+95
+00:04:11,326 --> 00:04:14,156
+slamming head-on into the advancing front wall.
+
+96
+00:04:14,456 --> 00:04:18,046
+The trapped light pushes back against your hand!
+
+97
+00:04:17,896 --> 00:04:20,876
+That resistance is genuine inertia.
+
+98
+00:04:20,936 --> 00:04:23,936
+Set that sealed box of massless light on
+
+99
+00:04:23,786 --> 00:04:27,016
+a scale, and the scale tips downward by
+
+100
+00:04:26,866 --> 00:04:30,066
+an exact amount: the trapped energy divided by
+
+101
+00:04:29,916 --> 00:04:32,126
+the speed of light squared.
+
+102
+00:04:32,516 --> 00:04:34,826
+Even ordinary heat works this way.
+
+103
+00:04:34,976 --> 00:04:38,046
+A hot cup of coffee literally weighs slightly
+
+104
+00:04:37,896 --> 00:04:40,766
+more than an identical cold cup and a
+
+105
+00:04:40,616 --> 00:04:43,376
+stretched rubber band weighs more than a relaxed
+
+106
+00:04:43,226 --> 00:04:43,576
+one.
+
+107
+00:04:43,696 --> 00:04:46,206
+You never notice it because dividing by the
+
+108
+00:04:46,056 --> 00:04:49,546
+speed of light squared shrinks ordinary energy by
+
+109
+00:04:49,396 --> 00:04:52,026
+a factor of ninety quadrillion.
+
+110
+00:04:52,616 --> 00:04:56,556
+To build everyday kilograms out of trapped massless
+
+111
+00:04:56,406 --> 00:05:00,246
+energy, nature needs a cage unimaginably stronger than
+
+112
+00:05:00,096 --> 00:05:00,846
+a mirror box.
+
+113
+00:05:01,941 --> 00:05:05,521
+Nature built that cage inside every atom of
+
+114
+00:05:05,371 --> 00:05:06,671
+your body.
+
+115
+00:05:06,561 --> 00:05:09,231
+First, let's get the scale straight.
+
+116
+00:05:09,101 --> 00:05:11,621
+Every atom is made of a tiny central
+
+117
+00:05:11,471 --> 00:05:14,301
+nucleus surrounded by electrons.
+
+118
+00:05:14,181 --> 00:05:19,261
+Electrons are extreme featherweights roughly one thousand eight
+
+119
+00:05:19,111 --> 00:05:22,281
+hundred thirty-six times lighter than a single proton.
+
+120
+00:05:22,301 --> 00:05:25,231
+Add up every electron in your body, and
+
+121
+00:05:25,081 --> 00:05:29,011
+they account for barely three-hundredths of a percent
+
+122
+00:05:28,861 --> 00:05:29,541
+of your weight.
+
+123
+00:05:30,021 --> 00:05:33,571
+Almost every gram of you lives inside protons
+
+124
+00:05:33,421 --> 00:05:35,171
+and neutrons.
+
+125
+00:05:35,021 --> 00:05:37,601
+So let's zoom into a single proton.
+
+126
+00:05:37,461 --> 00:05:42,631
+Its radius is roughly zero-point-eight-four femtometers less than
+
+127
+00:05:42,481 --> 00:05:45,061
+a trillionth of a millimeter.
+
+128
+00:05:44,941 --> 00:05:46,781
+If you blew up a single atom to
+
+129
+00:05:46,631 --> 00:05:49,461
+the size of a giant sports stadium, the
+
+130
+00:05:49,311 --> 00:05:51,701
+proton at its heart would be smaller than
+
+131
+00:05:51,551 --> 00:05:54,901
+one glass marble resting on the fifty-yard line.
+
+132
+00:05:54,781 --> 00:05:59,491
+High-energy scattering experiments established decades ago that inside
+
+133
+00:05:59,341 --> 00:06:03,261
+that marble sit three fundamental building blocks called
+
+134
+00:06:03,111 --> 00:06:06,841
+valence quarks: two up quarks and one down
+
+135
+00:06:06,691 --> 00:06:10,141
+quark, each point-like and at least two thousand
+
+136
+00:06:09,991 --> 00:06:13,121
+times smaller than the proton itself.
+
+137
+00:06:13,001 --> 00:06:16,611
+Now look at the mass ledger and prepare
+
+138
+00:06:16,461 --> 00:06:17,471
+for a shock.
+
+139
+00:06:17,321 --> 00:06:22,281
+Measured in particle physics' standard energy units, mega-electron-volts
+
+140
+00:06:22,131 --> 00:06:25,801
+or MeV a whole proton weighs nine hundred
+
+141
+00:06:25,651 --> 00:06:27,891
+thirty-eight point three MeV.
+
+142
+00:06:27,741 --> 00:06:30,161
+What about the three quarks inside it?
+
+143
+00:06:30,021 --> 00:06:32,731
+Their bare masses the piece handed to them
+
+144
+00:06:32,581 --> 00:06:36,191
+by the Higgs field are roughly two-point-two MeV
+
+145
+00:06:36,041 --> 00:06:39,281
+for each up quark, and four-point-seven MeV for
+
+146
+00:06:39,131 --> 00:06:40,601
+the down quark.
+
+147
+00:06:40,461 --> 00:06:43,611
+Add two ups and one down together: two-point-two,
+
+148
+00:06:43,461 --> 00:06:46,331
+plus two-point-two, plus four-point-seven.
+
+149
+00:06:46,181 --> 00:06:49,901
+You get roughly nine-point-one MeV.
+
+150
+00:06:49,781 --> 00:06:52,011
+Wait read that again.
+
+151
+00:06:51,871 --> 00:06:54,511
+The three quarks inside a proton add up
+
+152
+00:06:54,361 --> 00:06:57,381
+to barely nine MeV out of nine hundred
+
+153
+00:06:57,231 --> 00:06:58,521
+thirty-eight!
+
+154
+00:06:58,381 --> 00:07:00,831
+That is just one percent.
+
+155
+00:07:00,681 --> 00:07:03,341
+Where on Earth is the missing nine hundred
+
+156
+00:07:03,191 --> 00:07:04,721
+twenty-nine MeV hiding?
+
+157
+00:07:04,921 --> 00:07:09,591
+Welcome to the strong nuclear force described by
+
+158
+00:07:09,441 --> 00:07:11,911
+Quantum Chromodynamics, or QCD.
+
+159
+00:07:12,061 --> 00:07:16,901
+The strong force binds quarks together by exchanging
+
+160
+00:07:16,751 --> 00:07:18,791
+particles called gluons.
+
+161
+00:07:18,641 --> 00:07:22,021
+And just like photons of light, gluons have
+
+162
+00:07:21,871 --> 00:07:24,171
+strictly zero rest mass.
+
+163
+00:07:24,021 --> 00:07:28,041
+Yet gluons behave nothing like gravity or electricity.
+
+164
+00:07:27,901 --> 00:07:30,521
+Pull two magnets apart, and the pull gets
+
+165
+00:07:30,371 --> 00:07:31,231
+weaker.
+
+166
+00:07:31,101 --> 00:07:34,211
+Pull two quarks apart, and the gluon field
+
+167
+00:07:34,061 --> 00:07:37,561
+between them stretches into a tight cosmic bungee
+
+168
+00:07:37,411 --> 00:07:41,311
+cord that refuses to weaken tugging back with
+
+169
+00:07:41,161 --> 00:07:44,951
+roughly fifteen metric tons of force, like hanging
+
+170
+00:07:44,801 --> 00:07:49,141
+two full-grown elephants off a single subatomic speck.
+
+171
+00:07:49,071 --> 00:07:51,681
+Pull hard enough to break that cord, and
+
+172
+00:07:51,531 --> 00:07:54,351
+the energy you pumped in simply snaps into
+
+173
+00:07:54,201 --> 00:07:57,231
+a brand-new quark-and-antiquark pair.
+
+174
+00:07:57,101 --> 00:08:00,131
+No quark can ever escape alone.
+
+175
+00:08:00,021 --> 00:08:03,371
+Now trap three tiny quarks inside a marble
+
+176
+00:08:03,221 --> 00:08:06,441
+less than a trillionth of a millimeter wide.
+
+177
+00:08:06,301 --> 00:08:09,991
+Quantum mechanics' uncertainty principle forbids them from sitting
+
+178
+00:08:09,841 --> 00:08:12,331
+still in such a cramped cage: they whip
+
+179
+00:08:12,181 --> 00:08:14,921
+around near the speed of light, churning up
+
+180
+00:08:14,771 --> 00:08:18,441
+a boiling storm of massless gluons and flickering
+
+181
+00:08:18,291 --> 00:08:20,651
+virtual quark-antiquark pairs.
+
+182
+00:08:20,501 --> 00:08:23,331
+Just like Einstein's mirror box of trapped light,
+
+183
+00:08:23,181 --> 00:08:26,461
+the strong force locks that colossal storm of
+
+184
+00:08:26,311 --> 00:08:30,841
+light-speed energy inside every single proton and neutron.
+
+185
+00:08:30,701 --> 00:08:33,911
+And this isn't hand-waving theory it is verified
+
+186
+00:08:33,761 --> 00:08:35,971
+by massive computation.
+
+187
+00:08:35,821 --> 00:08:38,651
+In two thousand eight, the BMW collaboration used
+
+188
+00:08:38,501 --> 00:08:42,251
+supercomputers to solve the equations of QCD from
+
+189
+00:08:42,101 --> 00:08:46,351
+scratch on a four-dimensional spacetime grid a technique
+
+190
+00:08:46,201 --> 00:08:50,211
+called Lattice QCD and out popped the exact
+
+191
+00:08:50,061 --> 00:08:53,011
+nine-hundred-thirty-eight MeV proton mass.
+
+192
+00:08:52,861 --> 00:08:55,961
+Ten years later, in two thousand eighteen, another
+
+193
+00:08:55,811 --> 00:09:00,571
+landmark Lattice QCD breakdown itemized the proton's receipt:
+
+194
+00:09:00,421 --> 00:09:04,271
+roughly thirty-two percent from quark motion, thirty-seven percent
+
+195
+00:09:04,121 --> 00:09:08,111
+from the massless gluon field energy, twenty-three percent
+
+196
+00:09:07,961 --> 00:09:12,751
+from the quantum vacuum's scale-breaking trace anomaly, and
+
+197
+00:09:12,601 --> 00:09:16,051
+only about nine percent linked to quark masses
+
+198
+00:09:15,901 --> 00:09:18,481
+even after counting the entire boiling sea of
+
+199
+00:09:18,331 --> 00:09:19,641
+virtual pairs!
+
+200
+00:09:19,501 --> 00:09:22,871
+Even when physicists run those supercomputers with bare
+
+201
+00:09:22,721 --> 00:09:26,041
+quark masses dialed strictly to zero, the proton
+
+202
+00:09:25,891 --> 00:09:28,901
+stubbornly keeps over ninety percent of its weight.
+
+203
+00:09:28,981 --> 00:09:31,531
+Pause for a second and let that sink
+
+204
+00:09:31,381 --> 00:09:34,981
+in: almost every kilogram of the chair beneath
+
+205
+00:09:34,831 --> 00:09:37,551
+you, the ground beneath your feet, and your
+
+206
+00:09:37,401 --> 00:09:42,231
+own beating heart is frozen motion massless energy
+
+207
+00:09:42,081 --> 00:09:45,291
+locked inside subatomic cages.
+
+208
+00:09:45,141 --> 00:09:48,641
+If that single realization just rewired how you
+
+209
+00:09:48,491 --> 00:09:51,631
+picture solid matter, take one second right now
+
+210
+00:09:51,481 --> 00:09:54,031
+to hit the like button it genuinely helps
+
+211
+00:09:53,881 --> 00:09:57,001
+deep physics videos like this reach more curious
+
+212
+00:09:56,851 --> 00:09:57,481
+minds.
+
+213
+00:09:58,191 --> 00:10:01,621
+Now let's voice the giant question hanging in
+
+214
+00:10:01,471 --> 00:10:02,571
+the room.
+
+215
+00:10:02,421 --> 00:10:05,941
+If trapped gluon energy builds almost all of
+
+216
+00:10:05,791 --> 00:10:09,051
+our weight, why did physicists celebrate like they
+
+217
+00:10:08,901 --> 00:10:11,221
+had won the World Cup in July of
+
+218
+00:10:11,071 --> 00:10:14,011
+two thousand twelve when CERN announced the discovery
+
+219
+00:10:13,861 --> 00:10:15,571
+of the Higgs boson?
+
+220
+00:10:15,421 --> 00:10:18,021
+What is the Higgs boson and how does
+
+221
+00:10:17,871 --> 00:10:21,041
+the Higgs field actually make mass?
+
+222
+00:10:20,901 --> 00:10:23,101
+First, we need to throw out the most
+
+223
+00:10:22,951 --> 00:10:27,991
+famous pop-science analogy in modern physics: cosmic molasses.
+
+224
+00:10:28,231 --> 00:10:30,891
+You have probably heard it: space is filled
+
+225
+00:10:30,741 --> 00:10:34,021
+with invisible syrup, and particles get heavy because
+
+226
+00:10:33,871 --> 00:10:36,121
+they drag through the sticky goo.
+
+227
+00:10:36,461 --> 00:10:39,488
+Here is the catch and why physicists wince
+
+228
+00:10:39,369 --> 00:10:40,431
+at that picture.
+
+229
+00:10:40,541 --> 00:10:42,851
+Syrup creates friction!
+
+230
+00:10:42,701 --> 00:10:44,951
+Slide a hockey puck through molasses, and it
+
+231
+00:10:44,801 --> 00:10:46,531
+slows down and stops.
+
+232
+00:10:46,381 --> 00:10:50,131
+In real empty space, however, massive objects obey
+
+233
+00:10:49,981 --> 00:10:53,071
+Newton's first law: give an asteroid or an
+
+234
+00:10:52,921 --> 00:10:55,751
+electron a push, and it coasts forever at
+
+235
+00:10:55,601 --> 00:10:59,411
+constant speed without slowing down one millimeter.
+
+236
+00:10:59,261 --> 00:11:02,181
+Whatever the Higgs field is doing, it cannot
+
+237
+00:11:02,031 --> 00:11:03,651
+be sticky drag.
+
+238
+00:11:03,501 --> 00:11:06,451
+To see what it really is, separate two
+
+239
+00:11:06,301 --> 00:11:09,651
+things that get mixed up constantly: the Higgs
+
+240
+00:11:09,501 --> 00:11:12,011
+field, and the Higgs boson.
+
+241
+00:11:11,861 --> 00:11:15,431
+In quantum field theory, every particle is simply
+
+242
+00:11:15,281 --> 00:11:18,771
+a localized ripple in an invisible field filling
+
+243
+00:11:18,621 --> 00:11:20,171
+the entire universe.
+
+244
+00:11:20,021 --> 00:11:23,411
+Empty space normally keeps electric fields, quark fields,
+
+245
+00:11:23,261 --> 00:11:26,691
+and electron fields relaxed at strictly zero.
+
+246
+00:11:26,541 --> 00:11:30,211
+The Higgs field is the lone cosmic rebel.
+
+247
+00:11:30,061 --> 00:11:32,471
+Less than a trillionth of a second after
+
+248
+00:11:32,321 --> 00:11:35,201
+the Big Bang, as the hot infant universe
+
+249
+00:11:35,051 --> 00:11:38,721
+cooled, the Higgs field snapped into a permanent,
+
+250
+00:11:38,571 --> 00:11:42,721
+non-zero value everywhere in space roughly two hundred
+
+251
+00:11:42,571 --> 00:11:45,811
+forty-six giga-electron-volts, or GeV.
+
+252
+00:11:46,101 --> 00:11:50,451
+Picture an invisible, perfectly calm ocean filling every
+
+253
+00:11:50,301 --> 00:11:53,871
+cubic millimeter of the cosmos right through distant
+
+254
+00:11:53,721 --> 00:11:57,111
+galaxies, right through this room, right inside your
+
+255
+00:11:56,961 --> 00:11:57,811
+atoms.
+
+256
+00:11:57,661 --> 00:12:01,051
+That permanent background ocean is the Higgs field.
+
+257
+00:12:00,901 --> 00:12:03,211
+What, then, is the Higgs boson?
+
+258
+00:12:03,061 --> 00:12:05,801
+It is not a microscopic marble handing out
+
+259
+00:12:05,651 --> 00:12:07,691
+weights to passing particles.
+
+260
+00:12:07,541 --> 00:12:10,971
+The Higgs boson is a brief, violent splash
+
+261
+00:12:10,821 --> 00:12:13,611
+kicked up out of that ocean!
+
+262
+00:12:13,461 --> 00:12:18,051
+Proposed independently in nineteen sixty-four by Robert Brout,
+
+263
+00:12:17,901 --> 00:12:22,451
+François Englert, Peter Higgs, and three other theorists,
+
+264
+00:12:22,341 --> 00:12:26,451
+that splash takes colossal energy to create.
+
+265
+00:12:26,301 --> 00:12:31,551
+Inside CERN's twenty-seven-kilometer Large Hadron Collider beneath Switzerland
+
+266
+00:12:31,401 --> 00:12:37,291
+and France, protons smash head-on at ninety-nine-point-nine-nine-nine-nine-nine-one percent
+
+267
+00:12:37,141 --> 00:12:40,721
+of light speed hitting the Higgs ocean hard
+
+268
+00:12:40,571 --> 00:12:43,931
+enough to knock a ripple loose.
+
+269
+00:12:43,781 --> 00:12:46,951
+On July fourth, two thousand twelve, both the
+
+270
+00:12:46,801 --> 00:12:50,771
+ATLAS and CMS detectors confirmed that splash at
+
+271
+00:12:50,621 --> 00:12:53,291
+a mass of one hundred twenty-five point two-five
+
+272
+00:12:53,141 --> 00:12:57,721
+GeV earning Englert and Higgs the twenty thirteen
+
+273
+00:12:57,571 --> 00:12:59,161
+Nobel Prize.
+
+274
+00:12:59,021 --> 00:13:01,551
+That ripple dissolves back into other particles in
+
+275
+00:13:01,401 --> 00:13:04,391
+roughly a tenth of a sextillionth of a
+
+276
+00:13:04,241 --> 00:13:05,291
+second.
+
+277
+00:13:05,141 --> 00:13:09,171
+Seeing the splash was our hard experimental proof
+
+278
+00:13:09,021 --> 00:13:11,661
+that the invisible ocean really exists.
+
+279
+00:13:12,571 --> 00:13:16,461
+So if the Higgs ocean isn't sticky molasses,
+
+280
+00:13:16,311 --> 00:13:19,411
+how does it actually create mass for fundamental
+
+281
+00:13:19,261 --> 00:13:23,151
+particles like electrons, quarks, and the carriers of
+
+282
+00:13:23,001 --> 00:13:25,021
+the weak nuclear force?
+
+283
+00:13:24,911 --> 00:13:29,221
+Prepare to see how deeply unified physics really
+
+284
+00:13:29,071 --> 00:13:31,811
+is because once again, mass turns out to
+
+285
+00:13:31,661 --> 00:13:34,421
+be trapped light-speed motion!
+
+286
+00:13:34,271 --> 00:13:38,331
+In Einstein's relativity, any truly massless particle has
+
+287
+00:13:38,181 --> 00:13:40,911
+no rest frame at all: it is forced
+
+288
+00:13:40,761 --> 00:13:44,071
+to sprint straight ahead at the speed of
+
+289
+00:13:43,921 --> 00:13:45,101
+light forever.
+
+290
+00:13:44,951 --> 00:13:48,681
+Meanwhile, in quantum mechanics, fundamental matter particles like
+
+291
+00:13:48,531 --> 00:13:52,981
+electrons and quarks carry an intrinsic property called
+
+292
+00:13:52,831 --> 00:13:57,111
+chirality a built-in quantum handedness, like a left-handed
+
+293
+00:13:56,961 --> 00:13:59,701
+screw versus a right-handed screw.
+
+294
+00:13:59,551 --> 00:14:02,531
+Here is the weird established fact about our
+
+295
+00:14:02,381 --> 00:14:05,901
+universe: the weak nuclear force is picky.
+
+296
+00:14:05,751 --> 00:14:09,461
+It only talks to left-handed electrons, and completely
+
+297
+00:14:09,311 --> 00:14:11,261
+ignores right-handed ones.
+
+298
+00:14:11,111 --> 00:14:14,341
+That means a left-handed electron carries weak charge,
+
+299
+00:14:14,191 --> 00:14:17,461
+while a right-handed electron carries none!
+
+300
+00:14:17,311 --> 00:14:20,341
+Without the Higgs field, a left-handed electron could
+
+301
+00:14:20,191 --> 00:14:23,691
+never switch into a right-handed electron because weak
+
+302
+00:14:23,541 --> 00:14:26,341
+charge has to be conserved, and there would
+
+303
+00:14:26,191 --> 00:14:27,581
+be nowhere to put it.
+
+304
+00:14:27,431 --> 00:14:29,921
+Unable to flip, the electron would have to
+
+305
+00:14:29,771 --> 00:14:33,261
+race straight ahead at light speed forever: zero
+
+306
+00:14:33,111 --> 00:14:34,341
+mass.
+
+307
+00:14:34,191 --> 00:14:37,661
+Now switch on the calm, permanent Higgs ocean
+
+308
+00:14:37,551 --> 00:14:40,981
+which itself carries weak charge everywhere in space.
+
+309
+00:14:40,831 --> 00:14:44,201
+Suddenly, a light-speed left-handed electron can dump its
+
+310
+00:14:44,051 --> 00:14:46,731
+weak charge straight into the Higgs ocean and
+
+311
+00:14:46,581 --> 00:14:49,821
+flip instantly into a right-handed electron.
+
+312
+00:14:49,671 --> 00:14:52,581
+Moments later, it borrows weak charge right back
+
+313
+00:14:52,431 --> 00:14:55,061
+from the ocean and flips left again!
+
+314
+00:14:54,911 --> 00:14:57,771
+Picture a sprinter running at full speed down
+
+315
+00:14:57,621 --> 00:15:01,341
+a narrow hallway lined with frictionless spring bumpers.
+
+316
+00:15:01,191 --> 00:15:04,741
+Every instant, the runner bounces zig-zagging from left
+
+317
+00:15:04,591 --> 00:15:07,101
+wall to right wall, back and forth, back
+
+318
+00:15:06,951 --> 00:15:08,061
+and forth.
+
+319
+00:15:07,911 --> 00:15:10,571
+Even though every microscopic zig and zag moves
+
+320
+00:15:10,421 --> 00:15:13,941
+at full light speed, the runner's overall forward
+
+321
+00:15:13,791 --> 00:15:17,111
+progress slows down in fact, if they bounce
+
+322
+00:15:16,961 --> 00:15:19,801
+equally left and right, they can sit completely
+
+323
+00:15:19,651 --> 00:15:21,261
+still right in front of you!
+
+324
+00:15:21,111 --> 00:15:24,831
+Notice there is zero friction if you shove
+
+325
+00:15:24,681 --> 00:15:28,611
+that zig-zagging bundle forward, it coasts forever at
+
+326
+00:15:28,461 --> 00:15:31,941
+constant speed, obeying Newton's first law!
+
+327
+00:15:31,821 --> 00:15:35,511
+Yet trapping that light-speed electron in a perpetual
+
+328
+00:15:35,361 --> 00:15:39,921
+left-right dance locks up energy inside a resting
+
+329
+00:15:39,771 --> 00:15:40,501
+frame.
+
+330
+00:15:40,351 --> 00:15:42,901
+And by Einstein's m equals E over c
+
+331
+00:15:42,751 --> 00:15:46,981
+squared, that trapped flipping energy is the electron's
+
+332
+00:15:46,831 --> 00:15:47,661
+rest mass!
+
+333
+00:15:47,791 --> 00:15:52,201
+Different fundamental particles simply couple to the Higgs
+
+334
+00:15:52,051 --> 00:15:55,881
+ocean with different strengths: Photons and gluons ignore
+
+335
+00:15:55,731 --> 00:15:59,961
+the Higgs completely zero flips, zero mass, trapped
+
+336
+00:15:59,811 --> 00:16:01,821
+at light speed forever.
+
+337
+00:16:01,681 --> 00:16:05,571
+Electrons whisper weakly to the Higgs flipping gently
+
+338
+00:16:05,421 --> 00:16:09,011
+for a tiny mass of zero-point-five-one-one MeV.
+
+339
+00:16:09,271 --> 00:16:12,561
+Up and down quarks couple slightly harder, at
+
+340
+00:16:12,411 --> 00:16:15,581
+two-point-two and four-point-seven MeV.
+
+341
+00:16:15,431 --> 00:16:18,601
+And the colossal top quark grips the Higgs
+
+342
+00:16:18,451 --> 00:16:23,511
+almost maximally flipping so furiously that a single
+
+343
+00:16:23,361 --> 00:16:27,991
+point-like quark weighs one hundred seventy-two point six
+
+344
+00:16:27,841 --> 00:16:29,441
+GeV, nearly as heavy as an entire gold
+
+345
+00:16:29,291 --> 00:16:29,481
+atom!
+
+346
+00:16:29,391 --> 00:16:32,671
+Meanwhile, the W and Z bosons the heavy
+
+347
+00:16:32,521 --> 00:16:35,711
+messengers of the weak force, weighing eighty and
+
+348
+00:16:35,561 --> 00:16:39,441
+ninety-one GeV soak up ripples directly from that
+
+349
+00:16:39,291 --> 00:16:42,861
+same Higgs ocean, slowing their waves down just
+
+350
+00:16:42,711 --> 00:16:46,741
+like magnetic fields slow down inside a cold
+
+351
+00:16:46,591 --> 00:16:47,571
+superconductor.
+
+352
+00:16:48,631 --> 00:16:50,971
+Now circle all the way back to the
+
+353
+00:16:50,821 --> 00:16:53,031
+wild hook we opened with.
+
+354
+00:16:52,881 --> 00:16:56,471
+Imagine flipping a cosmic dimmer switch tomorrow morning
+
+355
+00:16:56,321 --> 00:17:00,601
+and turning that two-hundred-forty-six GeV Higgs ocean cleanly
+
+356
+00:17:00,451 --> 00:17:03,471
+down to zero while leaving the strong nuclear
+
+357
+00:17:03,321 --> 00:17:04,491
+force untouched.
+
+358
+00:17:04,581 --> 00:17:09,901
+As supercomputer Lattice QCD simulations show, the protons
+
+359
+00:17:09,751 --> 00:17:13,231
+and neutrons inside your body would barely flinch.
+
+360
+00:17:13,081 --> 00:17:16,641
+Even without bare quark masses, the boiling storm
+
+361
+00:17:16,491 --> 00:17:20,141
+of massless gluons keeps every proton above ninety
+
+362
+00:17:20,056 --> 00:17:21,991
+percent of its original weight.
+
+363
+00:17:21,841 --> 00:17:25,201
+So voice the natural reaction: if your protons
+
+364
+00:17:25,051 --> 00:17:27,541
+still weigh almost the same, you'd step off
+
+365
+00:17:27,391 --> 00:17:30,871
+the bathroom scale feeling basically fine, right?
+
+366
+00:17:30,721 --> 00:17:31,231
+No!
+
+367
+00:17:31,641 --> 00:17:35,371
+Here is the jaw-dropping twist that reveals why
+
+368
+00:17:35,221 --> 00:17:37,631
+that tiny one percent from the Higgs field
+
+369
+00:17:37,481 --> 00:17:41,351
+matters more than almost anything in the cosmos.
+
+370
+00:17:41,201 --> 00:17:44,111
+You would keep over ninety percent of your
+
+371
+00:17:43,961 --> 00:17:46,601
+mass yet your body, the planet Earth, and
+
+372
+00:17:46,451 --> 00:17:49,901
+every single atom in the universe would evaporate
+
+373
+00:17:49,751 --> 00:17:51,641
+in a fraction of a nanosecond!
+
+374
+00:17:51,761 --> 00:17:56,331
+Watch three exact Standard Model dominoes fall at
+
+375
+00:17:56,181 --> 00:18:00,071
+once: First: electrons are fundamental.
+
+376
+00:17:59,921 --> 00:18:02,991
+Unlike protons, they have no internal gluon storm
+
+377
+00:18:02,841 --> 00:18:04,111
+to bail them out.
+
+378
+00:18:03,961 --> 00:18:06,611
+One hundred percent of an electron's mass comes
+
+379
+00:18:06,461 --> 00:18:08,191
+from the Higgs field.
+
+380
+00:18:08,041 --> 00:18:10,821
+In quantum mechanics, the size of every atom
+
+381
+00:18:10,671 --> 00:18:13,951
+is inversely proportional to the electron's mass.
+
+382
+00:18:13,801 --> 00:18:17,001
+Drop electron mass to zero, and every atomic
+
+383
+00:18:16,851 --> 00:18:19,351
+orbit inflates to infinity!
+
+384
+00:18:19,201 --> 00:18:22,381
+Instantly, every electron in your body rips free
+
+385
+00:18:22,231 --> 00:18:23,911
+at the speed of light.
+
+386
+00:18:23,761 --> 00:18:25,531
+Every chemical bond snaps.
+
+387
+00:18:25,721 --> 00:18:28,781
+Solid matter dissolves into a ghostly spray of
+
+388
+00:18:28,631 --> 00:18:30,981
+bare nuclei and light-speed electrons.
+
+389
+00:18:31,081 --> 00:18:35,851
+Second: look closely at protons versus neutrons.
+
+390
+00:18:35,961 --> 00:18:38,541
+Right now, a neutron is slightly heavier than
+
+391
+00:18:38,391 --> 00:18:40,811
+a proton only because the Higgs field makes
+
+392
+00:18:40,661 --> 00:18:43,361
+a down quark heavier than an up quark.
+
+393
+00:18:43,481 --> 00:18:46,071
+Turn off the Higgs, and both quarks drop
+
+394
+00:18:45,921 --> 00:18:48,826
+to zero mass leaving only the electric repulsion
+
+395
+00:18:48,721 --> 00:18:51,191
+packed inside a charged proton.
+
+396
+00:18:51,041 --> 00:18:55,111
+Suddenly, protons become heavier than neutrons, putting ordinary
+
+397
+00:18:54,961 --> 00:18:57,991
+hydrogen nuclei in danger of flipping into neutrons!
+
+398
+00:18:58,081 --> 00:19:02,681
+Third: with the W and Z bosons stripped
+
+399
+00:19:02,531 --> 00:19:05,431
+of their Higgs mass, the weak nuclear force
+
+400
+00:19:05,281 --> 00:19:09,481
+stops being trapped inside microscopic nuclei and stretches
+
+401
+00:19:09,331 --> 00:19:14,241
+across space like electricity, scrambling how stars burn.
+
+402
+00:19:14,121 --> 00:19:17,421
+That is the real partnership hiding inside solid
+
+403
+00:19:17,271 --> 00:19:18,171
+matter.
+
+404
+00:19:18,041 --> 00:19:21,121
+The strong nuclear force gives the universe its
+
+405
+00:19:20,971 --> 00:19:21,741
+weight.
+
+406
+00:19:21,601 --> 00:19:25,051
+The Higgs field gives the universe its architecture
+
+407
+00:19:24,921 --> 00:19:29,181
+the delicate one-percent linchpin that slows electrons down
+
+408
+00:19:29,031 --> 00:19:32,871
+long enough for atoms, chemistry, and living observers
+
+409
+00:19:32,721 --> 00:19:33,931
+to exist at all.
+
+410
+00:19:34,820 --> 00:19:37,920
+Before we close, let's honor our rule and
+
+411
+00:19:37,770 --> 00:19:41,090
+draw a sharp line between confirmed science and
+
+412
+00:19:40,940 --> 00:19:43,690
+the mysteries physics still hasn't solved.
+
+413
+00:19:43,770 --> 00:19:49,630
+Here is confirmed experimental fact: Lattice QCD reproduces
+
+414
+00:19:49,480 --> 00:19:53,370
+the masses of protons and neutrons directly from
+
+415
+00:19:53,220 --> 00:19:57,320
+massless gluons, and CERN's ATLAS and CMS detectors
+
+416
+00:19:57,170 --> 00:20:00,060
+have measured the Higgs boson coupling to top
+
+417
+00:19:59,910 --> 00:20:04,170
+quarks, bottom quarks, W and Z bosons, tau
+
+418
+00:20:04,020 --> 00:20:07,930
+leptons, and even muons falling right along the
+
+419
+00:20:07,780 --> 00:20:10,270
+exact mass line predicted by the Standard Model.
+
+420
+00:20:10,330 --> 00:20:15,780
+Yet three enormous mysteries about mass remain completely
+
+421
+00:20:15,630 --> 00:20:16,760
+wide open.
+
+422
+00:20:16,610 --> 00:20:19,490
+First: why does the Higgs field grip a
+
+423
+00:20:19,340 --> 00:20:22,680
+top quark more than three hundred thousand times
+
+424
+00:20:22,530 --> 00:20:24,920
+harder than it grips an electron?
+
+425
+00:20:24,770 --> 00:20:28,320
+The Standard Model has no explanation physicists simply
+
+426
+00:20:28,170 --> 00:20:31,380
+measure each particle's coupling in experiments and type
+
+427
+00:20:31,230 --> 00:20:34,560
+the numbers into the equations by hand.
+
+428
+00:20:34,410 --> 00:20:37,720
+Second: ghostly neutrinos.
+
+429
+00:20:37,570 --> 00:20:41,790
+Confirmed oscillation experiments recognized by the twenty fifteen
+
+430
+00:20:41,640 --> 00:20:45,120
+Nobel Prize proved that neutrinos do carry tiny,
+
+431
+00:20:44,970 --> 00:20:48,230
+non-zero masses, millions of times lighter than an
+
+432
+00:20:48,080 --> 00:20:49,000
+electron.
+
+433
+00:20:48,850 --> 00:20:51,200
+Yet we still do not know whether neutrinos
+
+434
+00:20:51,050 --> 00:20:53,720
+get their mass from the Higgs ocean at
+
+435
+00:20:53,570 --> 00:20:56,560
+all, or from a completely different third mechanism
+
+436
+00:20:56,410 --> 00:21:00,710
+such as heavy invisible "Majorana" partner particles tipping
+
+437
+00:21:00,560 --> 00:21:01,760
+a cosmic seesaw.
+
+438
+00:21:01,690 --> 00:21:05,680
+And third: how does the Higgs boson give
+
+439
+00:21:05,530 --> 00:21:07,600
+mass to itself?
+
+440
+00:21:07,450 --> 00:21:10,130
+Right now, following the end of LHC Run
+
+441
+00:21:09,980 --> 00:21:13,480
+Three in mid-twenty twenty-six, CERN has entered a
+
+442
+00:21:13,330 --> 00:21:17,390
+major multi-year upgrade to build the High-Luminosity Large
+
+443
+00:21:17,240 --> 00:21:19,940
+Hadron Collider, scheduled to switch on in twenty
+
+444
+00:21:19,790 --> 00:21:22,520
+thirty with ten times the collision data.
+
+445
+00:21:22,370 --> 00:21:25,240
+One of its crowning targets is catching pairs
+
+446
+00:21:25,090 --> 00:21:28,780
+of Higgs bosons born together directly probing the
+
+447
+00:21:28,630 --> 00:21:31,890
+Higgs self-coupling and testing whether the cosmic ocean
+
+448
+00:21:31,740 --> 00:21:35,240
+beneath empty space is permanently stable.
+
+449
+00:21:35,090 --> 00:21:39,160
+Mass was never solid little billiard balls.
+
+450
+00:21:39,010 --> 00:21:41,960
+At the deepest level quantum physics has reached,
+
+451
+00:21:41,810 --> 00:21:46,790
+mass is confined energy whether massless gluons raging
+
+452
+00:21:46,640 --> 00:21:50,530
+inside a proton cage, or massless electrons dancing
+
+453
+00:21:50,380 --> 00:21:53,770
+endlessly back and forth with an invisible cosmic
+
+454
+00:21:53,620 --> 00:21:54,640
+ocean.
+
+455
+00:21:54,490 --> 00:21:56,380
+So here is my question for you in
+
+456
+00:21:56,230 --> 00:22:00,000
+the comments pick A or B: A: There
+
+457
+00:21:59,850 --> 00:22:03,930
+is a deeper, unified mathematical law waiting to
+
+458
+00:22:03,780 --> 00:22:07,840
+be discovered that explains every particle's mass including
+
+459
+00:22:07,690 --> 00:22:12,680
+neutrinos and that three-hundred-thousand-to-one gap between top quarks
+
+460
+00:22:12,530 --> 00:22:13,920
+and electrons.
+
+461
+00:22:13,770 --> 00:22:17,080
+Or B: Those Higgs coupling numbers have no
+
+462
+00:22:16,930 --> 00:22:21,160
+deeper formula they are simply frozen random values
+
+463
+00:22:21,010 --> 00:22:24,310
+locked in when our early universe cooled.
+
+464
+00:22:24,170 --> 00:22:27,280
+Drop A or B below and tell me
+
+465
+00:22:27,130 --> 00:22:29,720
+why and if realizing that ninety-nine percent of
+
+466
+00:22:29,570 --> 00:22:33,030
+your weight is pure trapped energy changed how
+
+467
+00:22:32,880 --> 00:22:35,500
+you feel about standing on solid ground, hit
+
+468
+00:22:35,350 --> 00:22:37,150
+subscribe for the next deep dive.

@@ -1,0 +1,47 @@
+{
+  "total": 1358.402,
+  "chapters": [
+    {
+      "id": "ch0",
+      "title": "The 1% Paradox & Our Four-Step Roadmap",
+      "start": 0.4,
+      "end": 129.566
+    },
+    {
+      "id": "ch1",
+      "title": "Einstein's Backwards Equation: Weighing a Box of Light",
+      "start": 130.416,
+      "end": 301.091
+    },
+    {
+      "id": "ch2",
+      "title": "Inside the Proton: The 99% Storm of Massless Glue",
+      "start": 301.941,
+      "end": 597.331
+    },
+    {
+      "id": "ch3",
+      "title": "Throw Away the Molasses: What the Higgs Field Actually Is",
+      "start": 598.181,
+      "end": 791.701
+    },
+    {
+      "id": "ch4",
+      "title": "The Cosmic Pinball Trick: How the Higgs Creates Mass",
+      "start": 792.551,
+      "end": 1007.771
+    },
+    {
+      "id": "ch5",
+      "title": "What If You Switched Off the Higgs Field Tomorrow?",
+      "start": 1008.621,
+      "end": 1173.96
+    },
+    {
+      "id": "ch6",
+      "title": "The Unfinished Frontier of Mass & What Comes Next",
+      "start": 1174.81,
+      "end": 1357.002
+    }
+  ]
+}
