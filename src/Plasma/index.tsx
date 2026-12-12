@@ -23,11 +23,7 @@ const SCENES: Record<string, React.FC> = {
 
 export const PlasmaSFX: React.FC = () => {
   return (
-    <AbsoluteFill
-      style={{
-        translate: "-359px -966.2px"
-      }}
-    >
+    <AbsoluteFill>
       <SpaceBackground starSeed={314} />
       {PLASMA_TIMINGS.chapters.map((c, i) => {
         const Scene = SCENES[c.id];
