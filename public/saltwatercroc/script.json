@@ -1,0 +1,87 @@
+{
+  "slug": "saltwatercroc",
+  "title": "Why You'd Never Want To Meet A Saltwater Crocodile At Night",
+  "channel": "Hostile Earth",
+  "handle": "@hostileearth",
+  "biome": "jungle-night",
+  "voice": "en-us-storyteller-13",
+  "fallbackVoice": "en-us-storyteller-9",
+  "style": "",
+  "chapters": [
+    {
+      "id": "ch0",
+      "title": "The animal that doesn't chase you",
+      "visualBeats": [
+        "[ILLUSTRATION] 2 AM Australian mangrove bank, sweeping beam -> minimal '2:00 AM'",
+        "[ILLUSTRATION] Twin red eyeshine -> blink dark -> '15 METERS OUT' -> 'NO RIPPLES'",
+        "[ILLUSTRATION] Mud bank cutaway + scrape waves -> '3 FEET AWAY'",
+        "[B-ROLL] Dark ocean surface -> 'THEY CHASE YOU'",
+        "[ILLUSTRATION] Submarine croc -> 'LARGEST LIVING REPTILE' -> 'STRONGEST BITE ALIVE' -> 'IT WAITS.'"
+      ],
+      "text": "Picture this. You're standing on a muddy riverbank in northern Australia at two in the morning, and you've done your homework. Don't swim at night. Stay up on dry ground. Keep your flashlight locked on those two dull red eyes floating fifteen meters out in the middle of the river. That's the rule. Then you blink, and those red eyes are gone. No splash. No ripples. Just flat black water. So you keep staring out at the middle. Then you hear it. Not out in the river — right beneath your boots. A slow scrape in six inches of brown silt, three feet from your toes. That's a saltwater crocodile. And it already knows exactly where you're standing. When most people picture a terrifying predator, they think of a great white shark slicing through open water, or a lion sprinting across grass — animals that chase you down. A saltwater crocodile is in a different category. It's the largest living reptile on Earth. It packs the strongest measured bite of any animal alive. And it doesn't need to chase you, because it's already waiting where you're about to step. So let's talk about why you'd never want to meet one at night."
+    },
+    {
+      "id": "ch1",
+      "title": "First, the size — and a 3,700-pound jaw",
+      "visualBeats": [
+        "[ILLUSTRATION + SCALE] Pickup truck vs 5 m bull silhouette -> '5 METERS' / '6.17 M — 1,075 KG'",
+        "[MAP] d3-geo pin: Bunawan, Philippines (2011) -> 'BUNAWAN, PHILIPPINES'",
+        "[DIAGRAM] Bite comparison bars: Lion vs Saltwater Croc -> '3,700 POUNDS' / '4X A LION'S BITE'"
+      ],
+      "text": "First, the size, because it's hard to picture until you stand next to one. An average adult female reaches around three meters. Adult males regularly push past four and a half to five meters and weigh over half a ton — longer than a full-size pickup truck, and heavier than a grand piano. And the biggest ones aren't even in that neighborhood. In September twenty-eleven, villagers in the southern Philippines pulled a massive male named Lolong out of a creek. It took roughly a hundred people just to drag him onto dry land. When a zoologist finally got a tape measure across him, he came in at six point one seven meters long and weighed one thousand seventy-five kilograms. That's the length of a city delivery truck, and heavier than a small car. And it looks like this. Almost a fifth of that entire body is skull and jaw muscle. A shark slices. A lion clamps on the throat to suffocate. A saltwater crocodile doesn't chew and doesn't slice — it grabs like a hydraulic press. When researchers tested a five-meter saltwater crocodile on a bite sensor, it clamped down with roughly three thousand seven hundred pounds of crushing force. For comparison, a lion or a spotted hyena sits around a thousand pounds. This animal hits nearly four times harder. Which raises the obvious question. In pitch-black muddy water where you can't see your own hand in front of your face, how does something this big know the exact millisecond to strike?"
+    },
+    {
+      "id": "ch2",
+      "title": "The invisible sensors and the silent submarine",
+      "visualBeats": [
+        "[ILLUSTRATION] Macro jaw ISO sensory dots -> 'MORE SENSITIVE THAN FINGERTIPS' / '50 MILLISECONDS'",
+        "[ILLUSTRATION] Diving submarine silhouette -> '2 BEATS PER MINUTE' / 'PALATAL VALVE'",
+        "[DIAGRAM] Counter-rotation torque arcs -> 'DEATH ROLL'",
+        "[MAP + B-ROLL] Cape York coastal current -> '590 KM IN 25 DAYS'"
+      ],
+      "text": "Look closely along the edge of a saltwater crocodile's jaw and you'll see hundreds of tiny black dots. Those aren't scars or dirt. They're microscopic pressure domes wired straight into its nervous system, and lab tests found they're actually more sensitive to faint touch than human fingertips. A single tiny ripple on the surface hits those dots, and the jaw can snap shut in fifty to a hundred milliseconds — faster than you can blink. Remember standing on that muddy bank at the start? You never even touched the water. Your boots shifted an inch in the mud, sent a tiny vibration into the shallows, and that was you announcing dinner. And once it goes under, the rest of the body turns into a silent submarine. Warm-blooded animals like us burn oxygen nonstop just to stay alive. A crocodile can practically turn its engine off. Most wild dives only last a few minutes, but when a crocodile settles onto the mud to wait, blood pulls away from its limbs and its heart rate can drop all the way down to two beats per minute. One breath can stretch past thirty minutes — sometimes over an hour. You'd struggle to hold yours for a minute in a swimming pool. At the back of its throat sits a thick muscular flap called the palatal valve. It seals the airway shut completely, which means the crocodile can open its mouth wide underwater, clamp down, and drag prey straight to the bottom without swallowing a drop. And because it can't chew, it uses physics instead. It bends its head one way, whips its heavy tail the other, and spins its entire body one to two full turns every second — the death roll. Just pure twisting torque tearing chunks loose in seconds. You'd at least assume you're safe if you're miles away from a muddy river. Not quite. Tracking studies found saltwater crocodiles aren't actually great long-distance swimmers — they're smarter than that. They wait for the tide to turn and surf surface currents across open ocean. One tagged male rode ocean currents five hundred ninety kilometers around northern Australia in twenty-five days. It basically checked the tide chart and caught a commuter train."
+    },
+    {
+      "id": "ch3",
+      "title": "It doesn't hunt in swarms. It remembers you.",
+      "visualBeats": [
+        "[MAP + B-ROLL] Ramree Island, 1945 archival photo -> 'RAMREE ISLAND, 1945'",
+        "[DIAGRAM] Clean 2-bar reality check -> 'CLAIM: ~1,000' -> 'REALITY: 10 TO 15'",
+        "[ILLUSTRATION] Lone shoreline ambush watcher -> 'IT REMEMBERS ROUTINES'"
+      ],
+      "text": "Here's the part that actually makes saltwater crocodiles unsettling. It isn't just that they're big and patient. They remember routines. That's also why the most famous crocodile story in history got the animal completely backward. You've probably heard the legend of Ramree Island in nineteen forty-five, during World War Two. Roughly a thousand Japanese soldiers retreated into a ten-mile mangrove swamp in Burma, and for decades Guinness World Records claimed hundreds of giant crocodiles wiped almost all of them out in one night. When scientists finally went back to Myanmar and checked the real British and Japanese military logs, the myth fell apart. There were no contemporary reports of a mass crocodile slaughter, and a swamp that size couldn't even hold enough crocs to eat a thousand men. Dehydration, disease, deep mud, and British gunfire killed most of those soldiers. The real crocodile toll was probably ten to fifteen, and Guinness quietly deleted the record. Hollywood loves the idea of a mindless swarm charging out of the dark. The real saltwater crocodile is actually scarier. A big male stakes out miles of river completely alone, watches the shoreline day after day, and learns schedules — the wallaby that drinks at dusk, the dog that runs along the jetty, the fisherman who cleans his catch on the same rock every evening. You don't need a thousand crocodiles in a swamp to be in fatal trouble. You only need one that's been quietly taking notes."
+    },
+    {
+      "id": "ch4",
+      "title": "The giant that attacked boats — and the woman who escaped",
+      "visualBeats": [
+        "[MAP + PHOTO] Finniss River + Sweetheart museum exhibit -> 'FINNISS RIVER, 1974' / '5.1 METERS'",
+        "[ILLUSTRATION] Scarred bull ramming aluminum boat propeller -> 'OUTBOARD MOTOR'",
+        "[ILLUSTRATION] Flooded Kakadu canoe & paperbark branch -> 'KAKADU, 1985' / 'THREE DEATH ROLLS'",
+        "[DIAGRAM] Single crisp stat -> '73% FATAL OVER 4M'"
+      ],
+      "text": "All of this raises an obvious question. What actually happens when a saltwater crocodile turns all that power on people? First, meet Sweetheart. Through the mid nineteen seventies on the Finniss River south of Darwin, fishermen kept getting hit by a massive five-meter, seven-hundred-eighty-kilogram male. He would surge up from the dark, slam aluminum boats, chew right through metal hulls, and bite directly into spinning outboard propellers — leaving broken teeth stuck in his own jaw. Strangely, he never ate a single person. Rangers eventually realized the low rumble of outboard engines sounded just like the territorial bellow of a rival male. Sweetheart wasn't hunting fishermen — he thought their boat motors were another bull talking trash in his river. When rangers trapped him in nineteen seventy-nine to move him somewhere quieter, he tangled in a submerged log and drowned. You can still walk up to him in Darwin's museum today and realize how thin an aluminum boat really is. Six years later came a much closer call. In February nineteen eighty-five, Australian philosopher Val Plumwood was canoeing alone through a flooded channel in Kakadu National Park. Ahead of her floated what looked like a weathered piece of timber. Then the log grew two amber eyes and began ramming the side of her thin canoe. Knowing the boat was about to flip, she jumped for the lowest branch of an overhanging paperbark tree. The crocodile launched straight out of the water, caught her mid-air by the leg, and dragged her down into what she called a centrifuge of boiling blackness. It spun her through one death roll, paused for half a second while she gasped air, then whipped her under for a second roll — and a third. Only when the crocodile briefly shifted its grip did she tear loose, claw up the slick mud bank, and crawl bleeding through flooded bush until a ranger search team found her. Most people aren't that lucky. Decades of Northern Territory records show that when a saltwater crocodile over four meters long grabs a person, seventy-three percent of those attacks end fatally."
+    },
+    {
+      "id": "ch5",
+      "title": "What would you actually do?",
+      "visualBeats": [
+        "[ILLUSTRATION] Shore sprint test -> 'RUN IN A ZIG-ZAG?' -> 'SPRINT STRAIGHT BACK'",
+        "[ILLUSTRATION] Shallow mud vibration -> 'FREEZE STILL?'",
+        "[ILLUSTRATION] Shallow water boat & branch -> 'IN A SMALL BOAT?'",
+        "[ILLUSTRATION] Worst-case release anatomy -> 'PLAY DEAD?' -> '50 METERS BACK' -> 'EYES & THROAT FLAP'"
+      ],
+      "text": "I know the question we're all thinking. If you're standing beside that dark river at two in the morning and a five-meter saltwater crocodile comes straight at you, what would you actually do? Well, let's break it down. You could run in a zig-zag. Everyone's heard that advice — crocodiles have stiff necks, so turning sharply throws them off. Except they don't chase you down like cheetahs. A saltwater crocodile explodes out of the water in one brutal burst and tires fast on dry land. Running in a zig-zag doesn't confuse it — it just keeps you closer to the river for two extra seconds. You could freeze and stay completely quiet in the shallows. Remember those black sensory domes along its jaw? It doesn't need you to splash. It already felt your weight settle into the mud before you stopped breathing. You could scramble into a small boat or grab a low branch over the water. Tell that to Sweetheart's aluminum dinghies — or Val Plumwood, who got pulled straight out of the air before her hands even closed around the bark. And if it already has a leg or an arm, you could try playing dead. That isn't a survival tactic — that's just saving it the effort of dragging you under. So the honest verdict is this. Once a big saltwater crocodile launches from three feet away, the odds are already stacked hard against you. The only real win happens before the strike: camp at least fifty meters back from the water, never clean fish on the bank, and never walk the same shoreline at the same hour twice. On dry ground, skip the zig-zag and sprint straight away from the water as fast as your legs will move. And if it actually has you in the shallows, the only two off-switches survivors have ever made work are driving your thumbs straight into its eyes, or shoving down behind its tongue to pry open that throat flap — flooding its airway until it lets go."
+    },
+    {
+      "id": "ch6",
+      "title": "The twist — and who really owns the edge",
+      "visualBeats": [
+        "[ILLUSTRATION + B-ROLL] Monsoon nest mound + hatchling -> '31.6 C = MALES' -> '3,700 LBS TO ONE EGG'",
+        "[DIAGRAM] 2-point population rebound -> '1971: FEW THOUSAND' -> 'TODAY: ~100,000'",
+        "[ILLUSTRATION] Dawn over calm northern river -> 'RESPECT THE EDGE'"
+      ],
+      "text": "It's really easy to look at all this and assume saltwater crocodiles are pure nightmare fuel. But here's the surprising part almost nobody expects. Come back to that same river during the wet season. A female piles up a mound of mud and rotting plants above the floodline and lays forty to sixty eggs inside. There are no sex chromosomes here — temperature decides everything. Right around thirty-one point six degrees Celsius, the nest hatches almost all males. A couple degrees cooler or hotter, and you get females. About eighty days later, tiny high-pitched chirps start echoing straight up through the crusted mud. The mother digs the nest open. And if a hatchling can't break through a stubborn shell, this exact same predator — the one with three thousand seven hundred pounds of steel-crushing jaw force — picks that fragile egg up inside her mouth and gently rolls it against her palate until the shell cracks without bruising the baby inside. Remember those microscopic pressure dots that felt your boots shift in the dark? They aren't just hunting sensors. They work like precision tweezers, letting a giant reptile scoop dozens of newborn hatchlings into her jaws and carry them safely down to the water, guarding them for weeks. And the real danger actually used to go the other way. Decades of unregulated skin hunting pushed northern Australia's saltwater crocodiles to the brink. When legal protection finally kicked in back in nineteen seventy-one, only a few thousand were left across the entire Northern Territory. Today, there are roughly a hundred thousand. After Val Plumwood survived three death rolls, she didn't demand crocodiles be wiped out. She wrote a famous essay called Being Prey — admitting that out in the flooded dark, humans aren't the owners of the river. We're just visitors stepping across someone else's front door. We tell ourselves that as long as we're standing on dry ground, nothing in the water is looking for us. And honestly, stay fifty meters back and break your routine, and that's mostly true. But somewhere out there in the dark, something older than the dinosaurs is listening, waiting, and remembering your schedule. As long as you respect the edge, it has better things to do than us. Anyway, thanks for watching this one. If there's another creature or extreme corner of Earth you want us to put you face to face with next, let me know in the comments. I do actually read them."
+    }
+  ]
+}

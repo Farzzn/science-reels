@@ -1,0 +1,47 @@
+{
+  "total": 762.33,
+  "chapters": [
+    {
+      "id": "ch0",
+      "title": "The animal that doesn't chase you",
+      "start": 0.4,
+      "end": 69.78
+    },
+    {
+      "id": "ch1",
+      "title": "First, the size — and a 3,700-pound jaw",
+      "start": 70.73,
+      "end": 155.41
+    },
+    {
+      "id": "ch2",
+      "title": "The invisible sensors and the silent submarine",
+      "start": 156.36,
+      "end": 285.81
+    },
+    {
+      "id": "ch3",
+      "title": "It doesn't hunt in swarms. It remembers you.",
+      "start": 286.76,
+      "end": 378.9
+    },
+    {
+      "id": "ch4",
+      "title": "The giant that attacked boats — and the woman who escaped",
+      "start": 379.85,
+      "end": 507.03
+    },
+    {
+      "id": "ch5",
+      "title": "What would you actually do?",
+      "start": 507.98,
+      "end": 615.1
+    },
+    {
+      "id": "ch6",
+      "title": "The twist — and who really owns the edge",
+      "start": 616.05,
+      "end": 760.73
+    }
+  ]
+}

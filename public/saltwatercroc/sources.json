@@ -1,0 +1,127 @@
+{
+  "slug": "saltwatercroc",
+  "title": "Why You'd Never Want To Meet A Saltwater Crocodile At Night",
+  "channel": "Hostile Earth",
+  "handle": "@hostileearth",
+  "biome": "jungle-night",
+  "sources": [
+    {
+      "id": "erickson-2012",
+      "citation": "Erickson, G. M., Gignac, P. M., Steppan, S. J., Lappin, A. K., Vliet, K. A., Brueggen, J. D., Inouye, B. D., Kledzik, D., & Webb, G. J. W. (2012). Insights into the Ecology and Evolutionary Success of Crocodilians Revealed through Bite-Force and Tooth-Pressure Experimentation. PLOS ONE, 7(3), e31781.",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0031781",
+      "key_facts": [
+        "Tested bite forces across all 23 living crocodilian species.",
+        "A ~5.2 m (17 ft) Crocodylus porosus produced 16,414 Newtons (~3,700 lbf), the highest experimentally measured bite force of any living animal at the time.",
+        "Far exceeds large mammalian carnivores such as lions, tigers, and spotted hyenas (~4,450 N / ~1,000 lbf range)."
+      ]
+    },
+    {
+      "id": "leitch-catania-2012",
+      "citation": "Leitch, D. B., & Catania, K. C. (2012). Structure, innervation and response properties of integumentary sensory organs in crocodilians. Journal of Experimental Biology, 215(23), 4217-4230.",
+      "url": "https://journals.biologists.com/jeb/article/215/23/4217/11068",
+      "key_facts": [
+        "Crocodilian jaws are covered in thousands of dome-shaped integumentary sensory organs (ISOs).",
+        "Single-unit mechanical threshold median of 0.08 mN, surpassing the tactile sensitivity of human fingertips.",
+        "Detects subtle surface ripples (20-35 Hz) and enables 50-100 millisecond snap responses as well as delicate manipulation inside the mouth."
+      ]
+    },
+    {
+      "id": "campbell-2010",
+      "citation": "Campbell, H. A., Watts, M. E., Sullivan, S., Read, M. A., Choukroun, S., Irwin, S. R., & Franklin, C. E. (2010). Estuarine crocodiles ride surface currents to facilitate long-distance travel. Journal of Animal Ecology, 79(5), 955-964.",
+      "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/j.1365-2656.2010.01709.x",
+      "key_facts": [
+        "Acoustic and satellite telemetry showed C. porosus ride surface currents and depart within about an hour of favorable tidal changes.",
+        "When currents turn unfavorable, they haul out on riverbanks or dive to wait.",
+        "A tracked 3.84 m male traveled 590 km in 25 days down the west coast of Cape York Peninsula; another traveled 411 km in 20 days."
+      ]
+    },
+    {
+      "id": "fish-2007",
+      "citation": "Fish, F. E., Bostic, S. A., Nicastro, A. J., & Beneski, J. T. (2007). Death roll of the alligator: mechanics of twist feeding in water. Journal of Experimental Biology, 210(16), 2811-2818.",
+      "url": "https://journals.biologists.com/jeb/article/210/16/2811/16908",
+      "key_facts": [
+        "Crocodilians cannot chew and rely on axial rotation (the death roll) to tear manageable chunks from large prey.",
+        "Driven by conservation of angular momentum through opposing flexion of the head (~49 deg) and tail (~103 deg).",
+        "Juvenile alligators averaged 1.5 +/- 0.5 rotations per second (up to 2.7 rps)."
+      ]
+    },
+    {
+      "id": "diving-bradycardia",
+      "citation": "Smith, E. N., Allison, R. D., & Crowder, W. E. (1974) / Franklin, Seebacher & Campbell crocodilian diving physiology research.",
+      "url": "https://journals.biologists.com/jeb",
+      "key_facts": [
+        "During prolonged or defensive dives, crocodilians trigger intense bradycardia and peripheral vasoconstriction.",
+        "Heart rate can drop as low as 2 beats per minute during prolonged or stressful submergence.",
+        "Routine wild dives last a few minutes, while undisturbed resting or defensive dives commonly reach 20-30 minutes and can exceed an hour."
+      ]
+    },
+    {
+      "id": "platt-2001-ramree",
+      "citation": "Platt, S. G., Ko Ko, W., Khaing, L. L., & Rainwater, T. R. (2001). Man-eating by Estuarine Crocodiles: The Ramree Island Massacre Revisited. Herpetological Bulletin, 75, 15-18.",
+      "url": "https://www.thebhs.org/publications/the-herpetological-bulletin/issue-number-75-spring-2001",
+      "key_facts": [
+        "Battle of Ramree Island (Jan-Feb 1945): ~1,000 Japanese soldiers retreated into a 10-mile mangrove swamp; popularized by Bruce Wright (1962) as a ~980-victim crocodile slaughter.",
+        "Platt et al. (2001) found no contemporary British or Japanese military reports supporting a mass slaughter and showed such predator density was ecologically implausible.",
+        "Most casualties died from dehydration, starvation, disease, mud drowning, and British fire; realistic crocodile fatalities were estimated at 10-15. Guinness later removed the record."
+      ]
+    },
+    {
+      "id": "lolong-2011",
+      "citation": "Guinness World Records / Dr. Adam Britton (November 2011 measurement of 'Lolong', Bunawan, Agusan del Sur, Philippines).",
+      "url": "https://www.guinnessworldrecords.com/",
+      "key_facts": [
+        "Captured September 3, 2011 in Bunawan Creek, Philippines, requiring roughly 100 people to haul onto land.",
+        "Verified by zoologist Adam Britton at 6.17 meters (20 ft 3 in) long and 1,075 kg (2,370 lbs).",
+        "Died February 10, 2013 in captivity."
+      ]
+    },
+    {
+      "id": "sweetheart-magnt",
+      "citation": "Museum and Art Gallery of the Northern Territory (MAGNT, Darwin) & NT Parks records on 'Sweetheart' (Finniss River, 1974-1979).",
+      "url": "https://www.magnt.net.au/",
+      "key_facts": [
+        "5.1 m (17 ft), 780 kg male saltwater crocodile at Sweet's Lookout Billabong on the Finniss River (~55 km SW of Darwin).",
+        "Repeatedly attacked aluminum dinghies and outboard motors in the mid-1970s (motor vibrations likely mistaken for rival males).",
+        "Captured in July 1979 for relocation by Territory Parks and Wildlife rangers (led by Dave Lindner), accidentally drowned when tangled with a submerged log; mounted at MAGNT."
+      ]
+    },
+    {
+      "id": "plumwood-1996",
+      "citation": "Plumwood, V. (1996). Being Prey. Terra Nova, 1(3), 32-44 (recounting the February 1985 Kakadu National Park encounter).",
+      "url": "https://nautil.us/",
+      "key_facts": [
+        "In February 1985, philosopher Val Plumwood was canoeing solo in Kakadu National Park when a saltwater crocodile rammed her canoe.",
+        "Intercepted mid-air while leaping toward a paperbark tree branch and dragged through three death rolls.",
+        "Escaped between rolls up a steep muddy bank and crawled/limped until rescued by a search party led by ranger Greg Miles."
+      ]
+    },
+    {
+      "id": "fukuda-2011-recovery",
+      "citation": "Fukuda, Y., Webb, G., Manolis, C., Delaney, R., Letnic, M., Lindner, G., & Whitehead, P. (2011). Recovery of saltwater crocodiles following unregulated hunting in tidal rivers of the Northern Territory, Australia. Journal of Wildlife Management, 75(6), 1253-1266.",
+      "url": "https://wildlife.onlinelibrary.wiley.com/",
+      "key_facts": [
+        "Legal protection enacted in the Northern Territory in 1971 after decades of commercial skin hunting.",
+        "Population recovered from a few thousand survivors in 1971 to roughly 100,000 non-hatchling saltwater crocodiles."
+      ]
+    },
+    {
+      "id": "fukuda-2014-becrocwise",
+      "citation": "Fukuda, Y., Manolis, C., & Appel, K. (2014). Management of human-crocodile conflict in the Northern Territory, Australia: Review of crocodile attacks and removal of problem crocodiles. Journal of Wildlife Management, 78(7), 1239-1249; NT Government 'Be Crocwise' Guidelines.",
+      "url": "https://becrocwise.nt.gov.au/",
+      "key_facts": [
+        "Reviewed Northern Territory attacks from 1971 to 2013.",
+        "Swimming and wading was the most common victim activity; attacks by crocodiles > 400 cm (4 m) had a 73.33% fatality rate.",
+        "Be Crocwise rules: camp at least 50 m from the water's edge and at least 2 m above the high-water mark; clean fish and wash at least 50 m away from banks."
+      ]
+    },
+    {
+      "id": "tsd-maternal-care",
+      "citation": "Webb, G. J. W. / Animal Diversity Web / Northern Territory crocodile biology records on temperature-dependent sex determination and maternal care.",
+      "url": "https://animaldiversity.org/accounts/Crocodylus_porosus/",
+      "key_facts": [
+        "Incubation temperatures near 31.6 deg C (31-32 deg C) produce predominantly male hatchlings; cooler or warmer nests produce predominantly females.",
+        "Ready-to-hatch young chirp from inside eggs; the mother digs open the nest, gently rolls unhatched eggs in her mouth, and carries hatchlings inside her jaws to water."
+      ]
+    }
+  ]
+}

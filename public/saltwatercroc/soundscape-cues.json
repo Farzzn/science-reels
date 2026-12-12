@@ -1,0 +1,575 @@
+{
+  "totalSec": 762.33,
+  "ambienceCount": 5,
+  "musicCount": 24,
+  "sfxCount": 77,
+  "peakBeforeLimiterDb": -15.29,
+  "peakAfterLimiterDb": -15.45,
+  "usageCounts": {
+    "relay-click.flac": 3,
+    "sonar-ping.flac": 10,
+    "whoosh-fast.flac": 7,
+    "impact-deep.flac": 10,
+    "water-plunge.flac": 5,
+    "whoosh-deep.flac": 7,
+    "vault-clank.flac": 5,
+    "rope-or-cable-winch.flac": 1,
+    "tile-clicks.flac": 1,
+    "dslr-shutter.flac": 3,
+    "blade-slice.flac": 4,
+    "padlock-close.flac": 2,
+    "screen-tap.flac": 1,
+    "glass-ting.flac": 5,
+    "phone-vibrate-wood.flac": 1,
+    "bubbles-burst.flac": 3,
+    "clock-tick.flac": 1,
+    "rubber-stamp.flac": 2,
+    "servo-arm.flac": 1,
+    "electrical-hum.flac": 1,
+    "ship-creak.flac": 1,
+    "padlock-open.flac": 1,
+    "pop-soft.flac": 1,
+    "card-riffle.flac": 1
+  },
+  "cues": [
+    {
+      "t": 10.33,
+      "file": "relay-click.flac",
+      "gainDb": -12,
+      "durSec": 0.36,
+      "note": "ch0 flashlight lock switch"
+    },
+    {
+      "t": 12.52,
+      "file": "sonar-ping.flac",
+      "gainDb": -16,
+      "durSec": 1.95,
+      "note": "ch0 red eyeshine ping at 15m"
+    },
+    {
+      "t": 19.32,
+      "file": "whoosh-fast.flac",
+      "gainDb": -15,
+      "durSec": 0.42,
+      "note": "ch0 viewer blink shutter"
+    },
+    {
+      "t": 28.15,
+      "file": "impact-deep.flac",
+      "gainDb": -11,
+      "durSec": 5,
+      "note": "ch0 twist sting beneath your boots"
+    },
+    {
+      "t": 34.09,
+      "file": "water-plunge.flac",
+      "gainDb": -17,
+      "durSec": 1.15,
+      "note": "ch0 slow scrape in brown silt"
+    },
+    {
+      "t": 43.8,
+      "file": "whoosh-deep.flac",
+      "gainDb": -14,
+      "durSec": 0.75,
+      "note": "ch0 shark/lion contrast transition"
+    },
+    {
+      "t": 59.75,
+      "file": "vault-clank.flac",
+      "gainDb": -12,
+      "durSec": 0.65,
+      "note": "ch0 strongest bite alive accent"
+    },
+    {
+      "t": 68.8,
+      "file": "impact-deep.flac",
+      "gainDb": -13,
+      "durSec": 1.3,
+      "note": "ch0 launch hook sting"
+    },
+    {
+      "t": 70.78,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.42,
+      "note": "ch1 size scale grid enter"
+    },
+    {
+      "t": 85.16,
+      "file": "whoosh-deep.flac",
+      "gainDb": -15,
+      "durSec": 0.75,
+      "note": "ch1 pickup truck scale wireframe reveal"
+    },
+    {
+      "t": 93.44,
+      "file": "sonar-ping.flac",
+      "gainDb": -15,
+      "durSec": 1.95,
+      "note": "ch1 Bunawan Mindanao map pin drop"
+    },
+    {
+      "t": 98.41,
+      "file": "rope-or-cable-winch.flac",
+      "gainDb": -15,
+      "durSec": 1.5,
+      "note": "ch1 100 villagers hauling Lolong ashore"
+    },
+    {
+      "t": 102.97,
+      "file": "tile-clicks.flac",
+      "gainDb": -15,
+      "durSec": 0.4,
+      "note": "ch1 steel tape unrolling 6.17m"
+    },
+    {
+      "t": 114.72,
+      "file": "dslr-shutter.flac",
+      "gainDb": -13,
+      "durSec": 0.42,
+      "note": "ch1 archival Lolong photo cut"
+    },
+    {
+      "t": 120.38,
+      "file": "blade-slice.flac",
+      "gainDb": -14,
+      "durSec": 0.65,
+      "note": "ch1 shark slicing tooth cut"
+    },
+    {
+      "t": 121.65,
+      "file": "padlock-close.flac",
+      "gainDb": -13,
+      "durSec": 0.32,
+      "note": "ch1 lion jaws clamping shut"
+    },
+    {
+      "t": 128.27,
+      "file": "vault-clank.flac",
+      "gainDb": -11,
+      "durSec": 0.7,
+      "note": "ch1 hydraulic press slam on open jaws"
+    },
+    {
+      "t": 135.31,
+      "file": "impact-deep.flac",
+      "gainDb": -11,
+      "durSec": 1.2,
+      "note": "ch1 3,700 lb bar slam"
+    },
+    {
+      "t": 153.75,
+      "file": "sonar-ping.flac",
+      "gainDb": -14,
+      "durSec": 1.95,
+      "note": "ch1 sensory dots dark water cliffhanger"
+    },
+    {
+      "t": 161.6,
+      "file": "sonar-ping.flac",
+      "gainDb": -15,
+      "durSec": 1.95,
+      "note": "ch2 jaw sensory black dots"
+    },
+    {
+      "t": 166.38,
+      "file": "screen-tap.flac",
+      "gainDb": -14,
+      "durSec": 0.096,
+      "note": "ch2 microscopic pressure domes"
+    },
+    {
+      "t": 176.51,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 2.597,
+      "note": "ch2 surface ripple hit"
+    },
+    {
+      "t": 181.2,
+      "file": "vault-clank.flac",
+      "gainDb": -11,
+      "durSec": 0.55,
+      "note": "ch2 50-100ms jaw snap shut"
+    },
+    {
+      "t": 190.39,
+      "file": "phone-vibrate-wood.flac",
+      "gainDb": -15,
+      "durSec": 0.9,
+      "note": "ch2 mud vibration beneath boots"
+    },
+    {
+      "t": 200.65,
+      "file": "water-plunge.flac",
+      "gainDb": -15,
+      "durSec": 1.2,
+      "note": "ch2 crocodile submerging silently"
+    },
+    {
+      "t": 219.83,
+      "file": "impact-deep.flac",
+      "gainDb": -13,
+      "durSec": 1.1,
+      "note": "ch2 2 BPM deep heart pulse"
+    },
+    {
+      "t": 223.03,
+      "file": "whoosh-fast.flac",
+      "gainDb": -15,
+      "durSec": 0.42,
+      "note": "ch2 30-60 min breath hold bar sweep"
+    },
+    {
+      "t": 233.49,
+      "file": "padlock-close.flac",
+      "gainDb": -12,
+      "durSec": 0.32,
+      "note": "ch2 palatal valve airway seal shut"
+    },
+    {
+      "t": 249.8,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12,
+      "durSec": 0.95,
+      "note": "ch2 death roll rotational torque"
+    },
+    {
+      "t": 253.91,
+      "file": "bubbles-burst.flac",
+      "gainDb": -13,
+      "durSec": 1.1,
+      "note": "ch2 death roll vortex water burst"
+    },
+    {
+      "t": 277.72,
+      "file": "sonar-ping.flac",
+      "gainDb": -14,
+      "durSec": 1.95,
+      "note": "ch2 Cape York 590 km telemetry ping"
+    },
+    {
+      "t": 294.13,
+      "file": "clock-tick.flac",
+      "gainDb": -14,
+      "durSec": 0.7,
+      "note": "ch3 croc remembers routines tick"
+    },
+    {
+      "t": 304.14,
+      "file": "sonar-ping.flac",
+      "gainDb": -15,
+      "durSec": 1.95,
+      "note": "ch3 Ramree Island Burma map pin"
+    },
+    {
+      "t": 310.12,
+      "file": "water-plunge.flac",
+      "gainDb": -16,
+      "durSec": 1.1,
+      "note": "ch3 1945 flooded Burmese mangrove swamp"
+    },
+    {
+      "t": 320.32,
+      "file": "dslr-shutter.flac",
+      "gainDb": -13,
+      "durSec": 0.42,
+      "note": "ch3 archival 1945 Ramree photo cut"
+    },
+    {
+      "t": 326.13,
+      "file": "rubber-stamp.flac",
+      "gainDb": -12,
+      "durSec": 0.45,
+      "note": "ch3 1000-croc myth debunk stamp"
+    },
+    {
+      "t": 343.99,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.42,
+      "note": "ch3 claim vs 10-15 real toll bars"
+    },
+    {
+      "t": 345.87,
+      "file": "blade-slice.flac",
+      "gainDb": -14,
+      "durSec": 0.65,
+      "note": "ch3 Guinness record strikeout slash"
+    },
+    {
+      "t": 349.75,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12,
+      "durSec": 0.9,
+      "note": "ch3 Hollywood swarm myth sweep"
+    },
+    {
+      "t": 362.72,
+      "file": "relay-click.flac",
+      "gainDb": -13,
+      "durSec": 0.36,
+      "note": "ch3 routine schedule lock"
+    },
+    {
+      "t": 376.6,
+      "file": "impact-deep.flac",
+      "gainDb": -11,
+      "durSec": 1.3,
+      "note": "ch3 solitary watcher taking notes sting"
+    },
+    {
+      "t": 392.42,
+      "file": "sonar-ping.flac",
+      "gainDb": -15,
+      "durSec": 1.95,
+      "note": "ch4 Finniss River NT map pin"
+    },
+    {
+      "t": 403.04,
+      "file": "vault-clank.flac",
+      "gainDb": -11,
+      "durSec": 0.7,
+      "note": "ch4 Sweetheart crunching aluminum hull"
+    },
+    {
+      "t": 407.31,
+      "file": "servo-arm.flac",
+      "gainDb": -14,
+      "durSec": 0.75,
+      "note": "ch4 biting spinning propeller shaft"
+    },
+    {
+      "t": 416.53,
+      "file": "electrical-hum.flac",
+      "gainDb": -16,
+      "durSec": 1.4,
+      "note": "ch4 low outboard frequency match vs bull bellow"
+    },
+    {
+      "t": 437.6,
+      "file": "dslr-shutter.flac",
+      "gainDb": -13,
+      "durSec": 0.42,
+      "note": "ch4 real Sweetheart museum display photo cut"
+    },
+    {
+      "t": 452.55,
+      "file": "water-plunge.flac",
+      "gainDb": -17,
+      "durSec": 1,
+      "note": "ch4 flooded Kakadu paperbark channel"
+    },
+    {
+      "t": 458.47,
+      "file": "sonar-ping.flac",
+      "gainDb": -14,
+      "durSec": 1.95,
+      "note": "ch4 timber log reveals amber eyes"
+    },
+    {
+      "t": 461.89,
+      "file": "ship-creak.flac",
+      "gainDb": -13,
+      "durSec": 0.85,
+      "note": "ch4 ramming thin wooden canoe"
+    },
+    {
+      "t": 471.13,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1.2,
+      "note": "ch4 mid-air strike beneath paperbark branch"
+    },
+    {
+      "t": 479.17,
+      "file": "bubbles-burst.flac",
+      "gainDb": -12.5,
+      "durSec": 1.15,
+      "note": "ch4 centrifuge of boiling blackness roll 1"
+    },
+    {
+      "t": 484.49,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12,
+      "durSec": 0.9,
+      "note": "ch4 third death roll spin"
+    },
+    {
+      "t": 504.53,
+      "file": "impact-deep.flac",
+      "gainDb": -11,
+      "durSec": 1.3,
+      "note": "ch4 73 percent fatal over 4m impact"
+    },
+    {
+      "t": 519.34,
+      "file": "relay-click.flac",
+      "gainDb": -13,
+      "durSec": 0.36,
+      "note": "ch5 breakdown transition click"
+    },
+    {
+      "t": 533.41,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12,
+      "durSec": 0.8,
+      "note": "ch5 crocodile land burst vs zig-zag"
+    },
+    {
+      "t": 541.72,
+      "file": "blade-slice.flac",
+      "gainDb": -14,
+      "durSec": 0.65,
+      "note": "ch5 zig-zag fails slash"
+    },
+    {
+      "t": 547.03,
+      "file": "sonar-ping.flac",
+      "gainDb": -14,
+      "durSec": 1.95,
+      "note": "ch5 sensory dome vibration ping"
+    },
+    {
+      "t": 559.59,
+      "file": "vault-clank.flac",
+      "gainDb": -12,
+      "durSec": 0.6,
+      "note": "ch5 boat option debunk clang"
+    },
+    {
+      "t": 561.46,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13,
+      "durSec": 0.42,
+      "note": "ch5 low branch pulled mid-air"
+    },
+    {
+      "t": 573.28,
+      "file": "impact-deep.flac",
+      "gainDb": -12,
+      "durSec": 1,
+      "note": "ch5 playing dead debunk thud"
+    },
+    {
+      "t": 588.52,
+      "file": "glass-ting.flac",
+      "gainDb": -14,
+      "durSec": 2.597,
+      "note": "ch5 50-meter camp safety margin chime"
+    },
+    {
+      "t": 597.97,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13,
+      "durSec": 0.42,
+      "note": "ch5 sprint straight away vector"
+    },
+    {
+      "t": 611.32,
+      "file": "padlock-open.flac",
+      "gainDb": -12,
+      "durSec": 0.26,
+      "note": "ch5 palatal throat flap pry open"
+    },
+    {
+      "t": 613.33,
+      "file": "bubbles-burst.flac",
+      "gainDb": -12.5,
+      "durSec": 1.15,
+      "note": "ch5 water flooding open crocodile airway"
+    },
+    {
+      "t": 622.64,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.42,
+      "note": "ch6 twist transition whoosh"
+    },
+    {
+      "t": 627.4,
+      "file": "water-plunge.flac",
+      "gainDb": -16,
+      "durSec": 0.9,
+      "note": "ch6 monsoon wet season riverbank swell"
+    },
+    {
+      "t": 640.11,
+      "file": "glass-ting.flac",
+      "gainDb": -14,
+      "durSec": 2.597,
+      "note": "ch6 31.6 C threshold chime"
+    },
+    {
+      "t": 649.93,
+      "file": "pop-soft.flac",
+      "gainDb": -13,
+      "durSec": 0.06,
+      "note": "ch6 hatchling chirp pulse inside nest"
+    },
+    {
+      "t": 661.17,
+      "file": "impact-deep.flac",
+      "gainDb": -13,
+      "durSec": 0.9,
+      "note": "ch6 3700 PSI jaw force reminder"
+    },
+    {
+      "t": 670.83,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 2.597,
+      "note": "ch6 delicate shell roll release"
+    },
+    {
+      "t": 680.27,
+      "file": "sonar-ping.flac",
+      "gainDb": -15,
+      "durSec": 1.95,
+      "note": "ch6 gentle sensory domes ping"
+    },
+    {
+      "t": 694.56,
+      "file": "blade-slice.flac",
+      "gainDb": -14,
+      "durSec": 0.65,
+      "note": "ch6 hunting crash decline sting"
+    },
+    {
+      "t": 701.52,
+      "file": "rubber-stamp.flac",
+      "gainDb": -12.5,
+      "durSec": 0.45,
+      "note": "ch6 1971 legal protection stamp"
+    },
+    {
+      "t": 707.95,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13,
+      "durSec": 0.85,
+      "note": "ch6 recovery surge to 100k"
+    },
+    {
+      "t": 716.81,
+      "file": "card-riffle.flac",
+      "gainDb": -13.5,
+      "durSec": 1.5,
+      "note": "ch6 Val Plumwood essay title reveal"
+    },
+    {
+      "t": 739.96,
+      "file": "impact-deep.flac",
+      "gainDb": -12,
+      "durSec": 1.1,
+      "note": "ch6 ancient predator final reminder sting"
+    },
+    {
+      "t": 747.07,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 2.597,
+      "note": "ch6 respect the edge final chime"
+    }
+  ]
+}
