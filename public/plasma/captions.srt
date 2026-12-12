@@ -1,0 +1,1583 @@
+1
+00:00:00,400 --> 00:00:03,070
+You probably learned in school that matter comes
+
+2
+00:00:02,920 --> 00:00:06,790
+in three states: solid, liquid, and gas.
+
+3
+00:00:06,640 --> 00:00:08,660
+It is one of the first lessons in
+
+4
+00:00:08,510 --> 00:00:09,350
+science.
+
+5
+00:00:09,200 --> 00:00:11,110
+Ice melts into water.
+
+6
+00:00:11,120 --> 00:00:13,530
+Water boils into steam.
+
+7
+00:00:13,400 --> 00:00:16,390
+In a tiny footnote, textbooks mention a fourth
+
+8
+00:00:16,240 --> 00:00:20,250
+state called plasma, tucked beside neon signs and
+
+9
+00:00:20,100 --> 00:00:21,910
+sci-fi lasers.
+
+10
+00:00:21,760 --> 00:00:25,060
+But here is something most explanations never tell
+
+11
+00:00:24,910 --> 00:00:25,670
+you.
+
+12
+00:00:25,520 --> 00:00:28,550
+Step outside Earth's thin shell of air, and
+
+13
+00:00:28,400 --> 00:00:31,130
+that tidy picture flips upside down.
+
+14
+00:00:31,000 --> 00:00:34,520
+Across the universe, dark energy makes up sixty-eight
+
+15
+00:00:34,590 --> 00:00:39,150
+percent, dark matter twenty-seven percent, and ordinary atomic
+
+16
+00:00:39,000 --> 00:00:41,390
+matter just five percent.
+
+17
+00:00:41,240 --> 00:00:44,390
+Zoom in on that five percent: every planet,
+
+18
+00:00:44,390 --> 00:00:47,640
+star, cloud, and galaxy we can see.
+
+19
+00:00:47,520 --> 00:00:51,190
+More than ninety-nine percent of it is plasma.
+
+20
+00:00:51,400 --> 00:00:54,240
+All the solid rock, oceans, and air in
+
+21
+00:00:54,090 --> 00:00:57,550
+the cosmos make up less than one percent.
+
+22
+00:00:57,400 --> 00:00:59,590
+And here is a twist that catches almost
+
+23
+00:00:59,440 --> 00:01:01,170
+everyone off guard.
+
+24
+00:01:01,040 --> 00:01:03,900
+An ordinary candle flame is not even true
+
+25
+00:01:03,750 --> 00:01:04,590
+plasma.
+
+26
+00:01:04,440 --> 00:01:06,670
+Yet a glowing glass sign you can touch
+
+27
+00:01:06,520 --> 00:01:08,480
+with your bare hand is.
+
+28
+00:01:08,800 --> 00:01:10,670
+So what is plasma?
+
+29
+00:01:10,520 --> 00:01:12,850
+Why isn't it just hot gas?
+
+30
+00:01:12,720 --> 00:01:14,750
+How can it sit cool in a shop
+
+31
+00:01:14,600 --> 00:01:17,110
+window, yet power the Sun?
+
+32
+00:01:16,960 --> 00:01:19,363
+And how do engineers trap it at one
+
+33
+00:01:19,213 --> 00:01:23,290
+hundred fifty million degrees without touching a wall?
+
+34
+00:01:23,160 --> 00:01:24,030
+No equations.
+
+35
+00:01:24,010 --> 00:01:25,030
+No heavy jargon.
+
+36
+00:01:25,040 --> 00:01:28,680
+Just four simple ideas: a billiard table, a
+
+37
+00:01:28,530 --> 00:01:31,690
+crowded room, a ping-pong ball, and beads on
+
+38
+00:01:31,540 --> 00:01:32,030
+a wire.
+
+39
+00:01:32,870 --> 00:01:35,460
+Let's start with a question that sounds easy,
+
+40
+00:01:35,690 --> 00:01:36,780
+but isn't.
+
+41
+00:01:36,890 --> 00:01:40,560
+What separates solid, liquid, and gas?
+
+42
+00:01:40,410 --> 00:01:42,360
+And what happens when you keep going?
+
+43
+00:01:42,210 --> 00:01:45,680
+Picture one cube of ice.
+
+44
+00:01:45,530 --> 00:01:48,320
+In a solid, particles sit locked in a
+
+45
+00:01:48,170 --> 00:01:49,320
+neat grid.
+
+46
+00:01:49,170 --> 00:01:50,420
+They cannot roam.
+
+47
+00:01:50,290 --> 00:01:52,600
+They just jiggle in place.
+
+48
+00:01:52,450 --> 00:01:54,080
+Now add heat.
+
+49
+00:01:53,930 --> 00:01:57,440
+At the atomic level, heat is simply motion.
+
+50
+00:01:57,290 --> 00:02:00,730
+As ice warms, particles jiggle faster until they
+
+51
+00:02:00,580 --> 00:02:02,360
+break out of their grid.
+
+52
+00:02:02,240 --> 00:02:05,230
+They still touch, sliding past one another like
+
+53
+00:02:05,380 --> 00:02:06,720
+marbles in a bowl.
+
+54
+00:02:06,570 --> 00:02:08,560
+That is a liquid.
+
+55
+00:02:08,410 --> 00:02:10,120
+Add more heat.
+
+56
+00:02:09,970 --> 00:02:13,720
+At one hundred degrees Celsius, water boils into
+
+57
+00:02:13,570 --> 00:02:14,320
+steam.
+
+58
+00:02:14,170 --> 00:02:16,800
+Particles break free from their neighbors and fly
+
+59
+00:02:16,650 --> 00:02:17,800
+off alone.
+
+60
+00:02:17,650 --> 00:02:19,000
+Now you have a gas.
+
+61
+00:02:19,130 --> 00:02:22,760
+Picture that gas as a giant billiard table
+
+62
+00:02:22,610 --> 00:02:24,760
+covered in fast-moving balls.
+
+63
+00:02:24,610 --> 00:02:27,400
+Each ball is an intact atom or molecule
+
+64
+00:02:27,250 --> 00:02:29,280
+racing through empty space.
+
+65
+00:02:29,130 --> 00:02:31,800
+They ignore their neighbors completely until two collide
+
+66
+00:02:31,650 --> 00:02:32,600
+and bounce away.
+
+67
+00:02:32,690 --> 00:02:36,520
+Now look inside one of those atoms.
+
+68
+00:02:36,370 --> 00:02:39,320
+At its center sits a positive nucleus.
+
+69
+00:02:39,490 --> 00:02:42,480
+Orbiting around it are negative electrons.
+
+70
+00:02:42,330 --> 00:02:45,640
+Positive and negative match, so they cancel out.
+
+71
+00:02:45,490 --> 00:02:48,840
+From outside, the atom has zero electric charge.
+
+72
+00:02:48,690 --> 00:02:50,160
+It is completely neutral.
+
+73
+00:02:50,010 --> 00:02:53,690
+That is why dry air blocks electricity.
+
+74
+00:02:53,570 --> 00:02:56,180
+Hold a magnet beside a helium balloon, and
+
+75
+00:02:56,030 --> 00:02:57,240
+nothing happens.
+
+76
+00:02:57,090 --> 00:02:58,240
+It does not pull.
+
+77
+00:02:58,090 --> 00:02:59,640
+It does not push.
+
+78
+00:02:59,540 --> 00:03:03,120
+To electricity and magnetism, neutral gas is invisible.
+
+79
+00:03:03,170 --> 00:03:05,490
+Now keep turning up the heat.
+
+80
+00:03:05,885 --> 00:03:10,800
+Boiling water only separated molecules from each other.
+
+81
+00:03:10,650 --> 00:03:13,120
+Every atom stayed intact.
+
+82
+00:03:12,970 --> 00:03:16,000
+Breaking an atom takes far more energy.
+
+83
+00:03:15,850 --> 00:03:19,500
+Past ten thousand degrees Celsius, gentle bounces turn
+
+84
+00:03:19,350 --> 00:03:21,240
+into violent crashes.
+
+85
+00:03:21,090 --> 00:03:24,670
+Smash atoms hard enough, and electrons get knocked
+
+86
+00:03:24,520 --> 00:03:25,520
+clean off.
+
+87
+00:03:25,370 --> 00:03:29,080
+For hydrogen, that breaking point is thirteen-point-six electron-volts.
+
+88
+00:03:30,170 --> 00:03:32,880
+There is no sharp boiling point here.
+
+89
+00:03:32,730 --> 00:03:35,920
+As heat climbs, more atoms break apart.
+
+90
+00:03:35,770 --> 00:03:39,400
+One neutral gas splits into two roaming groups:
+
+91
+00:03:39,250 --> 00:03:43,480
+tiny, fast negative electrons, and heavier positive leftovers
+
+92
+00:03:43,770 --> 00:03:45,520
+called ions.
+
+93
+00:03:45,370 --> 00:03:49,060
+In eighteen seventy-nine, William Crookes saw glowing electrified
+
+94
+00:03:49,530 --> 00:03:52,000
+gas bend near magnets in glass tubes and
+
+95
+00:03:51,850 --> 00:03:54,080
+called it a fourth state of matter.
+
+96
+00:03:53,930 --> 00:03:58,440
+In nineteen twenty-eight, Irving Langmuir named it plasma,
+
+97
+00:03:58,390 --> 00:04:02,280
+because it carried loose charges like blood plasma
+
+98
+00:04:02,325 --> 00:04:03,140
+carries cells.
+
+99
+00:04:03,290 --> 00:04:07,870
+Now pause, because a fair objection hits right
+
+100
+00:04:07,720 --> 00:04:07,930
+away.
+
+101
+00:04:08,050 --> 00:04:11,380
+If you only heated a gas until electrons
+
+102
+00:04:11,230 --> 00:04:14,600
+knocked loose, why call it a new state?
+
+103
+00:04:14,705 --> 00:04:17,500
+Isn't plasma still just really hot gas?
+
+104
+00:04:18,390 --> 00:04:20,510
+It is a fair question.
+
+105
+00:04:20,370 --> 00:04:23,600
+The answer comes down to one simple shift:
+
+106
+00:04:23,450 --> 00:04:25,640
+how particles notice each other.
+
+107
+00:04:25,770 --> 00:04:28,700
+Think back to our billiard table.
+
+108
+00:04:28,570 --> 00:04:32,070
+In neutral gas, forces are touch-only.
+
+109
+00:04:31,930 --> 00:04:35,100
+Two air molecules a millimeter apart have no
+
+110
+00:04:34,950 --> 00:04:38,460
+idea the other exists until they physically hit.
+
+111
+00:04:38,610 --> 00:04:42,690
+Break the electrons free, and that rule vanishes.
+
+112
+00:04:42,890 --> 00:04:45,020
+Every free electron is negative.
+
+113
+00:04:44,890 --> 00:04:47,400
+Every bare ion is positive.
+
+114
+00:04:47,290 --> 00:04:50,130
+Electric charges do not need to touch to
+
+115
+00:04:49,980 --> 00:04:51,600
+feel each other.
+
+116
+00:04:51,770 --> 00:04:54,640
+Opposite charges pull across empty space.
+
+117
+00:04:54,490 --> 00:04:58,160
+Matching charges push across empty space.
+
+118
+00:04:58,010 --> 00:05:02,150
+Suddenly, every particle tugs on thousands of distant
+
+119
+00:05:02,000 --> 00:05:03,990
+neighbors at once.
+
+120
+00:05:03,850 --> 00:05:07,330
+That shift unlocks three behaviors neutral gas can
+
+121
+00:05:07,180 --> 00:05:08,660
+never match.
+
+122
+00:05:08,530 --> 00:05:10,800
+First is shielding.
+
+123
+00:05:10,650 --> 00:05:12,960
+Picture a crowded room full of people standing
+
+124
+00:05:12,810 --> 00:05:14,480
+evenly across the floor.
+
+125
+00:05:14,330 --> 00:05:16,400
+That room is our plasma.
+
+126
+00:05:16,280 --> 00:05:19,560
+Now drop one extra positive charge right in
+
+127
+00:05:19,410 --> 00:05:20,520
+the middle.
+
+128
+00:05:20,370 --> 00:05:24,220
+Instantly, fast negative electrons rush in from every
+
+129
+00:05:24,070 --> 00:05:26,870
+side, packing into a tight huddle.
+
+130
+00:05:26,810 --> 00:05:29,750
+Step just outside that huddle, a tiny distance
+
+131
+00:05:29,600 --> 00:05:32,665
+called the Debye length, and the extra charge's
+
+132
+00:05:32,560 --> 00:05:34,160
+pull disappears.
+
+133
+00:05:34,010 --> 00:05:37,600
+The crowd of electrons has cloaked it completely.
+
+134
+00:05:37,450 --> 00:05:40,560
+Zoom out past that bubble, and charges balance
+
+135
+00:05:40,410 --> 00:05:42,120
+almost perfectly.
+
+136
+00:05:41,970 --> 00:05:45,000
+Plasma looks neutral from afar, a state called
+
+137
+00:05:44,850 --> 00:05:49,830
+quasineutral, yet stays alive with free charges inside.
+
+138
+00:05:49,690 --> 00:05:52,760
+Second: moving as one.
+
+139
+00:05:52,767 --> 00:05:55,680
+Nudge a patch of electrons slightly sideways.
+
+140
+00:05:55,530 --> 00:05:59,240
+Heavy positive ions left behind yank them back.
+
+141
+00:05:59,090 --> 00:06:02,320
+They overshoot, bounce again, and a ripple sweeps
+
+142
+00:06:02,170 --> 00:06:04,080
+through the whole swarm.
+
+143
+00:06:03,930 --> 00:06:06,360
+Instead of two billiard balls bumping, it is
+
+144
+00:06:06,210 --> 00:06:09,410
+eighty thousand fans doing a wave around a
+
+145
+00:06:09,260 --> 00:06:10,280
+stadium.
+
+146
+00:06:10,130 --> 00:06:12,600
+Third: extraordinary conductivity.
+
+147
+00:06:13,330 --> 00:06:15,820
+Dry air blocks electricity.
+
+148
+00:06:15,900 --> 00:06:18,950
+Free the electrons, and hot plasma carries current
+
+149
+00:06:18,800 --> 00:06:20,920
+even better than copper.
+
+150
+00:06:20,770 --> 00:06:25,060
+Moving charges also build magnetic fields, twisting plasma
+
+151
+00:06:24,910 --> 00:06:27,800
+into glowing threads and sheets.
+
+152
+00:06:27,900 --> 00:06:30,020
+Pause and let that land.
+
+153
+00:06:29,890 --> 00:06:33,440
+Freeing electrons did not just make hotter gas.
+
+154
+00:06:33,290 --> 00:06:37,080
+It turned blind billiard balls into a connected
+
+155
+00:06:36,930 --> 00:06:40,610
+medium that shields itself, ripples as one, and
+
+156
+00:06:40,460 --> 00:06:42,270
+conducts like metal.
+
+157
+00:06:42,450 --> 00:06:44,830
+If that shift just made plasma click for
+
+158
+00:06:44,680 --> 00:06:46,440
+you, take a second to hit the like
+
+159
+00:06:46,290 --> 00:06:46,960
+button.
+
+160
+00:06:46,810 --> 00:06:50,690
+It genuinely helps clear physics breakdowns reach more
+
+161
+00:06:50,540 --> 00:06:52,240
+curious minds.
+
+162
+00:06:52,090 --> 00:06:53,880
+Now that you have the real test for
+
+163
+00:06:53,730 --> 00:06:56,510
+plasma, we can solve both twists from the
+
+164
+00:06:56,360 --> 00:06:56,950
+start.
+
+165
+00:06:57,050 --> 00:06:59,600
+Why isn't a candle flame plasma?
+
+166
+00:06:59,450 --> 00:07:01,710
+And how can a cool glass sign be?
+
+167
+00:07:02,905 --> 00:07:06,010
+Let's test a birthday candle first.
+
+168
+00:07:05,860 --> 00:07:08,570
+Most people have heard that fire is plasma.
+
+169
+00:07:08,740 --> 00:07:09,665
+It glows.
+
+170
+00:07:09,600 --> 00:07:10,695
+It flickers.
+
+171
+00:07:10,800 --> 00:07:12,730
+It burns your hand.
+
+172
+00:07:12,580 --> 00:07:16,020
+Here is the confirmed verdict: an ordinary candle
+
+173
+00:07:15,870 --> 00:07:19,960
+flame is mostly hot neutral gas, not true
+
+174
+00:07:19,810 --> 00:07:21,110
+plasma.
+
+175
+00:07:20,960 --> 00:07:23,965
+A candle burns around one thousand to fourteen
+
+176
+00:07:23,815 --> 00:07:25,590
+hundred degrees Celsius.
+
+177
+00:07:25,440 --> 00:07:28,490
+Its yellow glow comes from tiny specks of
+
+178
+00:07:28,340 --> 00:07:32,250
+hot carbon soot, not free electrons.
+
+179
+00:07:32,100 --> 00:07:34,790
+The heat knocks a few electrons loose, but
+
+180
+00:07:34,640 --> 00:07:35,820
+barely any.
+
+181
+00:07:36,120 --> 00:07:40,250
+Fewer than one molecule in ten million gets
+
+182
+00:07:40,620 --> 00:07:41,020
+ionized.
+
+183
+00:07:41,140 --> 00:07:43,450
+Apply our crowded-room test.
+
+184
+00:07:43,300 --> 00:07:47,160
+With free charges scattered so thinly, electrons cannot
+
+185
+00:07:47,010 --> 00:07:50,210
+form a shielding huddle inside the flame.
+
+186
+00:07:50,060 --> 00:07:52,850
+The Debye distance grows wider than the flame
+
+187
+00:07:52,700 --> 00:07:54,050
+itself.
+
+188
+00:07:53,900 --> 00:07:57,870
+Without collective shielding or waves, the flame behaves
+
+189
+00:07:57,720 --> 00:07:59,440
+like hot gas.
+
+190
+00:07:59,300 --> 00:08:02,370
+Industrial torches seeded with metals can cross into
+
+191
+00:08:02,220 --> 00:08:05,830
+weak plasma, yet a dinner candle fails the
+
+192
+00:08:05,680 --> 00:08:06,510
+test.
+
+193
+00:08:06,380 --> 00:08:10,470
+Now for the second twist, which feels backwards.
+
+194
+00:08:10,340 --> 00:08:12,910
+Walk past a glowing neon sign in a
+
+195
+00:08:12,760 --> 00:08:14,080
+shop window.
+
+196
+00:08:13,940 --> 00:08:17,050
+Touch the glass, and it feels barely warm.
+
+197
+00:08:16,900 --> 00:08:20,910
+Yet what glows inside is genuine plasma.
+
+198
+00:08:20,780 --> 00:08:21,950
+Wait a second.
+
+199
+00:08:21,820 --> 00:08:25,010
+Earlier we said tearing electrons off by heat
+
+200
+00:08:24,860 --> 00:08:27,360
+takes over ten thousand degrees.
+
+201
+00:08:27,220 --> 00:08:30,810
+How can plasma live inside a cool glass
+
+202
+00:08:30,660 --> 00:08:30,810
+tube?
+
+203
+00:08:30,700 --> 00:08:33,460
+Because heat is not the only way to
+
+204
+00:08:33,310 --> 00:08:35,070
+free an electron.
+
+205
+00:08:34,940 --> 00:08:37,480
+You can pull it loose with electricity.
+
+206
+00:08:37,340 --> 00:08:40,450
+High voltage pulls straight down the tube, whipping
+
+207
+00:08:40,300 --> 00:08:42,650
+loose electrons to huge speeds.
+
+208
+00:08:42,500 --> 00:08:45,990
+They slam into neon atoms, knocking more electrons
+
+209
+00:08:45,840 --> 00:08:50,060
+free and making the gas glow bright crimson-orange.
+
+210
+00:08:49,980 --> 00:08:51,130
+Hold on.
+
+211
+00:08:51,020 --> 00:08:54,170
+Those electrons zip around at an effective temperature
+
+212
+00:08:54,020 --> 00:08:57,490
+of ten thousand to twenty thousand degrees.
+
+213
+00:08:57,340 --> 00:08:59,450
+Why don't they melt the glass?
+
+214
+00:08:59,300 --> 00:09:02,410
+Picture a ping-pong ball and a bowling ball.
+
+215
+00:09:02,260 --> 00:09:05,810
+A neon atom weighs over thirty-six thousand times
+
+216
+00:09:05,660 --> 00:09:07,450
+more than an electron.
+
+217
+00:09:07,300 --> 00:09:09,970
+Throw a fast ping-pong ball at a bowling
+
+218
+00:09:09,820 --> 00:09:09,970
+ball.
+
+219
+00:09:09,820 --> 00:09:12,770
+The ping-pong ball bounces straight back.
+
+220
+00:09:12,620 --> 00:09:15,110
+The bowling ball barely budges.
+
+221
+00:09:15,100 --> 00:09:19,310
+Inside a neon sign, light electrons stay blazing
+
+222
+00:09:19,160 --> 00:09:21,960
+hot while heavy neon atoms stay near room
+
+223
+00:09:21,810 --> 00:09:23,040
+temperature.
+
+224
+00:09:22,960 --> 00:09:27,250
+Physicists call this cold, non-equilibrium plasma.
+
+225
+00:09:27,100 --> 00:09:31,200
+Engineers use this exact trick to etch billion-transistor
+
+226
+00:09:31,050 --> 00:09:35,210
+microchips atom by atom without melting the silicon.
+
+227
+00:09:35,340 --> 00:09:39,240
+Heat electrons and heavy ions together, however, and
+
+228
+00:09:39,090 --> 00:09:42,370
+you get thermal plasma: lightning.
+
+229
+00:09:42,220 --> 00:09:46,290
+In microseconds, a massive electric current heats air
+
+230
+00:09:46,140 --> 00:09:48,450
+to thirty thousand degrees Celsius.
+
+231
+00:09:48,300 --> 00:09:50,750
+That is five times hotter than the Sun's
+
+232
+00:09:50,600 --> 00:09:51,530
+surface.
+
+233
+00:09:51,430 --> 00:09:56,350
+The air expands violently, blasting outward as thunder.
+
+234
+00:09:56,580 --> 00:10:01,290
+Sixty kilometers up, solar ultraviolet light ionizes thin
+
+235
+00:10:01,140 --> 00:10:05,140
+air into the ionosphere, a plasma mirror bouncing
+
+236
+00:10:04,990 --> 00:10:07,250
+radio waves around Earth.
+
+237
+00:10:07,100 --> 00:10:09,500
+And that shell is only the doorway.
+
+238
+00:10:10,260 --> 00:10:14,010
+Step outside Earth's air, and one simple image
+
+239
+00:10:13,860 --> 00:10:18,320
+unlocks almost everything in space: glowing beads threaded
+
+240
+00:10:18,170 --> 00:10:20,350
+onto invisible wires.
+
+241
+00:10:20,200 --> 00:10:23,130
+Remember our helium balloon beside a magnet?
+
+242
+00:10:23,200 --> 00:10:26,110
+Neutral gas glides right through a magnetic field
+
+243
+00:10:25,960 --> 00:10:27,330
+without noticing.
+
+244
+00:10:27,200 --> 00:10:29,350
+Plasma cannot.
+
+245
+00:10:29,200 --> 00:10:32,160
+Whenever a moving charge enters a magnetic field,
+
+246
+00:10:32,190 --> 00:10:35,290
+the field nudges it sideways.
+
+247
+00:10:35,200 --> 00:10:38,120
+Physicists call this the Lorentz force.
+
+248
+00:10:38,240 --> 00:10:41,350
+Instead of flying straight, electrons and ions bend
+
+249
+00:10:41,200 --> 00:10:46,560
+into tight corkscrew spirals locked onto magnetic field
+
+250
+00:10:46,410 --> 00:10:47,140
+lines.
+
+251
+00:10:47,200 --> 00:10:50,350
+Picture beads threaded onto invisible wires.
+
+252
+00:10:50,200 --> 00:10:53,880
+They slide freely along the wire at huge
+
+253
+00:10:53,730 --> 00:10:54,120
+speeds.
+
+254
+00:10:54,210 --> 00:10:56,890
+Push them sideways off the track, and magnetism
+
+255
+00:10:56,920 --> 00:10:58,150
+bends them right back.
+
+256
+00:10:58,200 --> 00:11:02,360
+Now zoom out step by step and watch
+
+257
+00:11:02,210 --> 00:11:04,900
+that one rule sculpt the cosmos.
+
+258
+00:11:05,200 --> 00:11:07,140
+Start above Earth's poles.
+
+259
+00:11:07,270 --> 00:11:11,100
+The Sun blows a supersonic plasma stream past
+
+260
+00:11:10,950 --> 00:11:13,330
+us called the solar wind.
+
+261
+00:11:13,200 --> 00:11:16,620
+It races at four hundred to eight hundred
+
+262
+00:11:16,650 --> 00:11:19,530
+kilometers per second, crossing Earth's width in twenty
+
+263
+00:11:19,380 --> 00:11:20,080
+seconds.
+
+264
+00:11:20,200 --> 00:11:24,290
+Earth's magnetic field deflects most of that storm
+
+265
+00:11:24,140 --> 00:11:25,320
+around us.
+
+266
+00:11:25,200 --> 00:11:29,140
+Near the poles, however, field lines plunge straight
+
+267
+00:11:28,990 --> 00:11:30,350
+down into our sky.
+
+268
+00:11:30,200 --> 00:11:34,890
+Like beads sliding down curved wires, spiraling electrons
+
+269
+00:11:34,740 --> 00:11:36,330
+funnel into our upper air.
+
+270
+00:11:36,580 --> 00:11:39,100
+One hundred to one hundred fifty kilometers up,
+
+271
+00:11:39,640 --> 00:11:42,630
+they hit oxygen atoms and paint glowing green
+
+272
+00:11:42,480 --> 00:11:43,130
+curtains.
+
+273
+00:11:43,200 --> 00:11:47,750
+Higher oxygen glows crimson, and lower nitrogen flashes
+
+274
+00:11:47,600 --> 00:11:48,350
+violet.
+
+275
+00:11:48,200 --> 00:11:51,680
+An aurora is literally a planetary neon sign
+
+276
+00:11:51,530 --> 00:11:53,030
+powered by the Sun.
+
+277
+00:11:53,200 --> 00:11:56,490
+Trace that wind back to its source, and
+
+278
+00:11:56,340 --> 00:11:57,190
+you reach our star.
+
+279
+00:11:57,200 --> 00:11:59,900
+The Sun is a giant ball of plasma
+
+280
+00:11:59,750 --> 00:12:01,030
+held by gravity.
+
+281
+00:12:01,225 --> 00:12:04,080
+Its core burns at fifteen million degrees.
+
+282
+00:12:04,230 --> 00:12:07,165
+Its glowing surface cools to five thousand five
+
+283
+00:12:07,015 --> 00:12:08,070
+hundred degrees.
+
+284
+00:12:08,200 --> 00:12:12,420
+Step above that surface into the solar corona,
+
+285
+00:12:12,470 --> 00:12:15,130
+and plasma hands us a famous mystery.
+
+286
+00:12:15,200 --> 00:12:19,350
+Temperatures suddenly jump past one million degrees.
+
+287
+00:12:19,200 --> 00:12:22,730
+Magnetic waves and snapping field lines are leading
+
+288
+00:12:22,580 --> 00:12:26,350
+suspects, though the exact heating balance remains unsolved.
+
+289
+00:12:26,200 --> 00:12:29,530
+Those invisible wires appear on the Sun as
+
+290
+00:12:29,380 --> 00:12:33,990
+towering coronal loops big enough to swallow dozens
+
+291
+00:12:33,840 --> 00:12:34,640
+of Earths.
+
+292
+00:12:35,200 --> 00:12:39,340
+When twisted lines snap, they fling billion-ton clouds
+
+293
+00:12:39,190 --> 00:12:40,280
+into space.
+
+294
+00:12:40,200 --> 00:12:41,350
+Keep zooming out.
+
+295
+00:12:41,200 --> 00:12:44,940
+Starlight strips interstellar gas into glowing plasma nurseries
+
+296
+00:12:45,200 --> 00:12:47,040
+like the Orion Nebula.
+
+297
+00:12:47,200 --> 00:12:50,140
+Zoom past our Milky Way into the dark
+
+298
+00:12:49,990 --> 00:12:52,010
+space between galaxies.
+
+299
+00:12:52,200 --> 00:12:55,290
+Even that void is not empty.
+
+300
+00:12:55,200 --> 00:12:59,360
+X-ray telescopes and fast radio bursts confirm that
+
+301
+00:12:59,210 --> 00:13:02,150
+over half of all ordinary atoms float in
+
+302
+00:13:02,000 --> 00:13:06,780
+million-degree plasma filaments spanning the cosmic web.
+
+303
+00:13:07,200 --> 00:13:11,530
+Ninety-nine percent of visible reality is plasma sliding
+
+304
+00:13:11,380 --> 00:13:13,350
+on invisible wires.
+
+305
+00:13:13,200 --> 00:13:17,280
+Which raised a bold question: could we use
+
+306
+00:13:17,130 --> 00:13:20,010
+those wires to bottle a star on Earth?
+
+307
+00:13:21,080 --> 00:13:24,660
+Bottling a star hits a staggering temperature catch
+
+308
+00:13:24,510 --> 00:13:25,450
+right away.
+
+309
+00:13:25,600 --> 00:13:29,810
+Inside the Sun, crushing gravity fuses hydrogen at
+
+310
+00:13:29,660 --> 00:13:31,790
+fifteen million degrees.
+
+311
+00:13:31,640 --> 00:13:34,780
+Without a star's mass on Earth, fusing heavy
+
+312
+00:13:34,630 --> 00:13:38,583
+hydrogen, deuterium and tritium, takes roughly one hundred
+
+313
+00:13:38,433 --> 00:13:40,560
+fifty million degrees Celsius.
+
+314
+00:13:40,720 --> 00:13:43,520
+That is ten times hotter than the solar
+
+315
+00:13:43,370 --> 00:13:44,070
+core.
+
+316
+00:13:43,920 --> 00:13:46,310
+Stop and ask the obvious question.
+
+317
+00:13:46,160 --> 00:13:49,440
+Even tungsten melts around three thousand four hundred
+
+318
+00:13:49,290 --> 00:13:50,350
+degrees.
+
+319
+00:13:50,230 --> 00:13:53,397
+What solid wall could hold plasma at one
+
+320
+00:13:53,247 --> 00:13:56,150
+hundred fifty million degrees without vaporizing?
+
+321
+00:13:56,680 --> 00:13:57,590
+None.
+
+322
+00:13:57,440 --> 00:14:01,070
+So engineers never let it touch a wall.
+
+323
+00:14:00,920 --> 00:14:04,190
+They reach back for beads on invisible wires.
+
+324
+00:14:04,040 --> 00:14:07,260
+Inside a donut chamber called a tokamak, superconducting
+
+325
+00:14:07,740 --> 00:14:11,230
+magnets and electric currents twist field lines into
+
+326
+00:14:11,080 --> 00:14:13,080
+a closed corkscrew cage.
+
+327
+00:14:13,360 --> 00:14:18,310
+Star-hot plasma races inside vacuum, hovering centimeters from
+
+328
+00:14:18,160 --> 00:14:20,470
+metal walls without touching them.
+
+329
+00:14:20,320 --> 00:14:23,970
+Now let's separate confirmed lab milestones from the
+
+330
+00:14:23,820 --> 00:14:25,620
+live engineering frontier.
+
+331
+00:14:25,720 --> 00:14:28,830
+First, confirmed laser experiments.
+
+332
+00:14:28,680 --> 00:14:32,440
+At California's National Ignition Facility, one hundred ninety-two
+
+333
+00:14:32,290 --> 00:14:36,970
+lasers crush a peppercorn-sized fuel pellet into brief
+
+334
+00:14:36,820 --> 00:14:38,390
+fusion plasma.
+
+335
+00:14:38,240 --> 00:14:41,510
+After first reaching ignition in December two thousand
+
+336
+00:14:41,360 --> 00:14:44,660
+twenty-two, NIF pushed higher in April two thousand
+
+337
+00:14:44,510 --> 00:14:45,350
+twenty-five.
+
+338
+00:14:45,240 --> 00:14:49,350
+It produced eight-point-six megajoules of fusion output from
+
+339
+00:14:49,200 --> 00:14:53,030
+two-point-zero-eight megajoules of laser light, a target gain
+
+340
+00:14:52,880 --> 00:14:54,510
+above four.
+
+341
+00:14:54,360 --> 00:14:56,830
+Here is the catch headlines skip.
+
+342
+00:14:56,680 --> 00:14:59,800
+That measures target gain, not wall-plug electricity.
+
+343
+00:15:00,090 --> 00:15:03,710
+Firing NIF's older flashlamp lasers still pulls three
+
+344
+00:15:03,560 --> 00:15:06,390
+hundred to four hundred megajoules from the grid.
+
+345
+00:15:06,240 --> 00:15:09,680
+Wall-plug efficiency stays under one percent.
+
+346
+00:15:09,565 --> 00:15:11,390
+NIF proved ignition works.
+
+347
+00:15:11,240 --> 00:15:13,995
+Building a rapid-fire power plant is a steeper
+
+348
+00:15:13,900 --> 00:15:14,490
+climb.
+
+349
+00:15:14,670 --> 00:15:17,830
+Second, confirmed magnetic experiments.
+
+350
+00:15:17,680 --> 00:15:21,670
+Europe's JET tokamak generated sixty-nine megajoules of fusion
+
+351
+00:15:21,520 --> 00:15:25,640
+heat over five seconds from zero-point-two milligrams of
+
+352
+00:15:25,490 --> 00:15:27,910
+fuel, roughly one grain of sand.
+
+353
+00:15:27,760 --> 00:15:32,230
+China's EAST tokamak held steady high-confinement plasma for
+
+354
+00:15:32,080 --> 00:15:36,550
+one thousand sixty-six seconds, nearly eighteen minutes.
+
+355
+00:15:36,400 --> 00:15:40,070
+On the frontier, France's ITER reactor is building
+
+356
+00:15:39,920 --> 00:15:43,310
+a giant magnetic bottle for ten times plasma
+
+357
+00:15:43,160 --> 00:15:46,190
+heat gain, targeting the mid-twenty-thirties.
+
+358
+00:15:46,280 --> 00:15:50,570
+Compact reactors like SPARC in Massachusetts use next-generation
+
+359
+00:15:50,420 --> 00:15:54,833
+superconducting magnets, aiming for first plasma in two
+
+360
+00:15:54,732 --> 00:15:55,750
+thousand twenty-seven.
+
+361
+00:15:55,600 --> 00:15:58,750
+Still, three tough hurdles remain.
+
+362
+00:15:58,810 --> 00:16:02,360
+Taming sudden instabilities that hit walls in milliseconds.
+
+363
+00:16:02,400 --> 00:16:07,180
+Building armor for relentless neutrons while breeding scarce
+
+364
+00:16:07,190 --> 00:16:08,030
+tritium fuel.
+
+365
+00:16:07,880 --> 00:16:12,190
+And turning lab pulses into affordable round-the-clock power.
+
+366
+00:16:12,120 --> 00:16:14,510
+So let's bring it all together.
+
+367
+00:16:14,360 --> 00:16:18,220
+In solids, liquids, and gases, neutral atoms bounce
+
+368
+00:16:18,070 --> 00:16:20,190
+like balls on a billiard table.
+
+369
+00:16:20,320 --> 00:16:23,990
+Strip electrons loose with heat or voltage, and
+
+370
+00:16:23,840 --> 00:16:27,510
+electric forces wire them into a connected swarm.
+
+371
+00:16:27,360 --> 00:16:30,430
+They cloak charges like a crowded room and
+
+372
+00:16:30,280 --> 00:16:32,230
+ripple as one.
+
+373
+00:16:32,300 --> 00:16:35,660
+Whip light electrons past heavy atoms, and ping-pong
+
+374
+00:16:35,510 --> 00:16:39,280
+collisions give you cold plasma in neon signs
+
+375
+00:16:39,130 --> 00:16:41,170
+and microchip factories.
+
+376
+00:16:41,490 --> 00:16:45,070
+Thread charges onto magnetic fields, and they slide
+
+377
+00:16:44,920 --> 00:16:49,540
+like beads on invisible wires, sculpting auroras, stars,
+
+378
+00:16:49,590 --> 00:16:52,670
+galaxies, and fusion bottles.
+
+379
+00:16:52,520 --> 00:16:54,630
+Here is a thought to leave you with.
+
+380
+00:16:54,480 --> 00:16:58,030
+Solid ground, oceans, and air feel normal because
+
+381
+00:16:57,880 --> 00:16:59,640
+they are all we ever touch.
+
+382
+00:16:59,840 --> 00:17:03,270
+Climb sixty kilometers up, and our quiet oasis
+
+383
+00:17:03,120 --> 00:17:03,950
+ends.
+
+384
+00:17:03,800 --> 00:17:07,730
+Across ninety-nine percent of the visible universe, plasma
+
+385
+00:17:07,580 --> 00:17:10,350
+is not the strange fourth state.
+
+386
+00:17:10,240 --> 00:17:13,060
+We are the rare exception.
+
+387
+00:17:13,320 --> 00:17:16,110
+Pick A or B in the comments.
+
+388
+00:17:15,960 --> 00:17:20,500
+A: Magnetic bottles, like tokamaks or stellarators, will
+
+389
+00:17:20,350 --> 00:17:23,870
+deliver the first commercial fusion electricity.
+
+390
+00:17:23,720 --> 00:17:27,590
+Or B: Rapid-fire laser ignition will cross the
+
+391
+00:17:27,440 --> 00:17:29,190
+finish line first.
+
+392
+00:17:29,040 --> 00:17:32,180
+Drop A or B below and tell me
+
+393
+00:17:32,030 --> 00:17:32,630
+why.
+
+394
+00:17:32,480 --> 00:17:35,270
+If this changed how you picture ninety-nine percent
+
+395
+00:17:35,120 --> 00:17:38,350
+of the universe, hit subscribe for the next
+
+396
+00:17:38,200 --> 00:17:38,350
+deep dive.

@@ -1,0 +1,41 @@
+{
+  "total": 1059.605,
+  "chapters": [
+    {
+      "id": "ch0",
+      "title": "The 99% Blind Spot",
+      "start": 0.4,
+      "end": 91.88
+    },
+    {
+      "id": "ch1",
+      "title": "The Break That Changes Everything",
+      "start": 92.73,
+      "end": 257.52
+    },
+    {
+      "id": "ch2",
+      "title": "Why Plasma Isn't Just Hot Gas",
+      "start": 258.37,
+      "end": 421.81
+    },
+    {
+      "id": "ch3",
+      "title": "The Earth Twist: Fire, Cold Neon, and Lightning",
+      "start": 422.66,
+      "end": 609.35
+    },
+    {
+      "id": "ch4",
+      "title": "Beads on Invisible Wires: How Magnetism Sculpts Space",
+      "start": 610.2,
+      "end": 800.19
+    },
+    {
+      "id": "ch5",
+      "title": "Bottling a Star: Fact, Frontier, and the Big Picture",
+      "start": 801.04,
+      "end": 1058.205
+    }
+  ]
+}

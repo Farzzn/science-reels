@@ -4,7 +4,14 @@
 import fs from 'node:fs';
 
 const [, , textFile, outWav, voice = 'Charon', style = 'calm, curious documentary narrator, clear and engaging, natural pacing'] = process.argv;
-const keys = [process.env.GEMINI_API_KEY, process.env.GEMINI_API_KEY_FALLBACK].filter(Boolean);
+const keys = [...new Set([
+  process.env.GEMINI_API_KEY,
+  process.env.GEMINI_API_KEY_FALLBACK,
+  process.env.GEMINI_API_KEY_FALLBACK_2,
+  process.env.GEMINI_API_KEY_FALLBACK2,
+  process.env.GEMINI_API_KEY_FALLBACK_3,
+  process.env.GEMINI_API_KEY_FALLBACK3,
+].filter(Boolean))];
 if (!keys.length) { console.error('GEMINI_API_KEY not set'); process.exit(3); }
 if (!textFile || !outWav) { console.error('usage: node scripts/tts.mjs <textFile> <outWav> [voice] [style]'); process.exit(2); }
 
@@ -17,7 +24,7 @@ const body = {
 };
 
 let keyIdx = 0;
-for (let attempt = 1; attempt <= 5; attempt++) {
+for (let attempt = 1; attempt <= Math.max(6, keys.length + 3); attempt++) {
   const key = keys[keyIdx];
   const res = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
     method: 'POST',

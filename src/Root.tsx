@@ -100,6 +100,10 @@ import {
 import { SaltwaterCrocSFX } from "./SaltwaterCroc/SaltwaterCrocVideo";
 import { EPISODE_FRAMES as SALTWATER_CROC_FRAMES } from "./SaltwaterCroc/data";
 import {
+  PLASMA_FRAMES,
+  PlasmaSFX,
+} from "./Plasma";
+import {
   SOLAR_DARK_MATTER_FRAMES,
   SolarDarkMatter,
   SolarDarkMatterSFX,
@@ -120,6 +124,14 @@ export const RemotionRoot: React.FC = () => {
         id="SaltwaterCrocSFX"
         component={SaltwaterCrocSFX}
         durationInFrames={SALTWATER_CROC_FRAMES}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="PlasmaSFX"
+        component={PlasmaSFX}
+        durationInFrames={PLASMA_FRAMES}
         fps={30}
         width={1920}
         height={1080}
