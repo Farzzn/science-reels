@@ -1,0 +1,654 @@
+{
+  "totalSec": 841.781,
+  "ambienceCount": 12,
+  "musicCount": 23,
+  "sfxCount": 89,
+  "peakBeforeLimiterDb": -15.38,
+  "peakAfterLimiterDb": -15.39,
+  "usageCounts": {
+    "relay-click.flac": 3,
+    "impact-deep.flac": 15,
+    "whoosh-deep.flac": 8,
+    "whoosh-fast.flac": 6,
+    "sonar-ping.flac": 8,
+    "tile-clicks.flac": 10,
+    "blade-slice.flac": 4,
+    "rubber-stamp.flac": 5,
+    "servo-arm.flac": 1,
+    "water-plunge.flac": 3,
+    "padlock-close.flac": 5,
+    "bubbles-burst.flac": 5,
+    "dslr-shutter.flac": 2,
+    "clock-tick.flac": 2,
+    "ship-horn-distant.flac": 2,
+    "glass-ting.flac": 4,
+    "pop-soft.flac": 4,
+    "card-riffle.flac": 1,
+    "padlock-open.flac": 1
+  },
+  "cues": [
+    {
+      "t": 11.42,
+      "file": "relay-click.flac",
+      "gainDb": -12,
+      "durSec": 0.36,
+      "note": "ch0 headlamp switch over water"
+    },
+    {
+      "t": 19.62,
+      "file": "impact-deep.flac",
+      "gainDb": -11.5,
+      "durSec": 5,
+      "note": "ch0 twist sting behind you in tall grass"
+    },
+    {
+      "t": 28.11,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13,
+      "durSec": 0.75,
+      "note": "ch0 grass tearing movement"
+    },
+    {
+      "t": 30.72,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.42,
+      "note": "ch0 swinging headlamp inland"
+    },
+    {
+      "t": 36.64,
+      "file": "impact-deep.flac",
+      "gainDb": -12,
+      "durSec": 0.9,
+      "note": "ch0 two tons of bone reveal impact"
+    },
+    {
+      "t": 43.12,
+      "file": "sonar-ping.flac",
+      "gainDb": -15,
+      "durSec": 1.95,
+      "note": "ch0 tactical river exit trap realization"
+    },
+    {
+      "t": 61.24,
+      "file": "impact-deep.flac",
+      "gainDb": -11.5,
+      "durSec": 1,
+      "note": "ch0 500 fatalities headline impact"
+    },
+    {
+      "t": 64.52,
+      "file": "tile-clicks.flac",
+      "gainDb": -13.5,
+      "durSec": 0.35,
+      "note": "ch0 lion bar reveal tick"
+    },
+    {
+      "t": 65.63,
+      "file": "tile-clicks.flac",
+      "gainDb": -14,
+      "durSec": 0.35,
+      "note": "ch0 leopard bar reveal tick"
+    },
+    {
+      "t": 67.64,
+      "file": "tile-clicks.flac",
+      "gainDb": -14.5,
+      "durSec": 0.35,
+      "note": "ch0 shark bar reveal tick"
+    },
+    {
+      "t": 70.81,
+      "file": "blade-slice.flac",
+      "gainDb": -13,
+      "durSec": 0.65,
+      "note": "ch0 territorial paradox sting"
+    },
+    {
+      "t": 90.48,
+      "file": "impact-deep.flac",
+      "gainDb": -12,
+      "durSec": 0.9,
+      "note": "ch1 two metric tons impact"
+    },
+    {
+      "t": 99.35,
+      "file": "rubber-stamp.flac",
+      "gainDb": -12.5,
+      "durSec": 0.45,
+      "note": "ch1 5cm living kevlar deflection lock"
+    },
+    {
+      "t": 110.12,
+      "file": "servo-arm.flac",
+      "gainDb": -13.5,
+      "durSec": 0.9,
+      "note": "ch1 150-degree jaw hinge opening"
+    },
+    {
+      "t": 115.65,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.42,
+      "note": "ch1 human torso scale overlay swoosh"
+    },
+    {
+      "t": 125.18,
+      "file": "blade-slice.flac",
+      "gainDb": -14,
+      "durSec": 0.65,
+      "note": "ch1 lower tusk reveal gleam"
+    },
+    {
+      "t": 139.96,
+      "file": "blade-slice.flac",
+      "gainDb": -13,
+      "durSec": 0.65,
+      "note": "ch1 self-sharpening tusk bevel grind"
+    },
+    {
+      "t": 153.75,
+      "file": "impact-deep.flac",
+      "gainDb": -11,
+      "durSec": 1.1,
+      "note": "ch1 bull combat clash impact"
+    },
+    {
+      "t": 163.61,
+      "file": "impact-deep.flac",
+      "gainDb": -12,
+      "durSec": 0.9,
+      "note": "ch1 1800 PSI bite force slam"
+    },
+    {
+      "t": 170.83,
+      "file": "tile-clicks.flac",
+      "gainDb": -14,
+      "durSec": 0.35,
+      "note": "ch1 African lion bite comparison tick"
+    },
+    {
+      "t": 180.447,
+      "file": "sonar-ping.flac",
+      "gainDb": -14.5,
+      "durSec": 1.95,
+      "note": "ch1 dominant male untested warning ping"
+    },
+    {
+      "t": 186.07,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13,
+      "durSec": 0.85,
+      "note": "ch1 teaser bridge to movement chapter"
+    },
+    {
+      "t": 196.37,
+      "file": "water-plunge.flac",
+      "gainDb": -13,
+      "durSec": 1.7,
+      "note": "ch2 submerged anchor entry"
+    },
+    {
+      "t": 212.53,
+      "file": "impact-deep.flac",
+      "gainDb": -11.5,
+      "durSec": 0.9,
+      "note": "ch2 heavy sink anchor hit"
+    },
+    {
+      "t": 215.88,
+      "file": "padlock-close.flac",
+      "gainDb": -12.5,
+      "durSec": 0.32,
+      "note": "ch2 waterproof valves seal"
+    },
+    {
+      "t": 219.1,
+      "file": "bubbles-burst.flac",
+      "gainDb": -13,
+      "durSec": 1.7,
+      "note": "ch2 riverbed moon-walk pushoff"
+    },
+    {
+      "t": 236.18,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.42,
+      "note": "ch2 surface auto-breathe rise"
+    },
+    {
+      "t": 237.39,
+      "file": "bubbles-burst.flac",
+      "gainDb": -13.5,
+      "durSec": 1.4,
+      "note": "ch2 subconscious O2 surface gulp"
+    },
+    {
+      "t": 250.46,
+      "file": "dslr-shutter.flac",
+      "gainDb": -12.5,
+      "durSec": 0.42,
+      "note": "ch2 2024 RVC high-speed study capture"
+    },
+    {
+      "t": 252.33,
+      "file": "tile-clicks.flac",
+      "gainDb": -14,
+      "durSec": 0.35,
+      "note": "ch2 32 hippos counter tick"
+    },
+    {
+      "t": 254.135,
+      "file": "tile-clicks.flac",
+      "gainDb": -14,
+      "durSec": 0.35,
+      "note": "ch2 169 stride cycles tick"
+    },
+    {
+      "t": 267.49,
+      "file": "clock-tick.flac",
+      "gainDb": -13,
+      "durSec": 0.8,
+      "note": "ch2 diagonal gait cadence tick"
+    },
+    {
+      "t": 271.27,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12.5,
+      "durSec": 0.85,
+      "note": "ch2 30 km/h sprint whoosh"
+    },
+    {
+      "t": 275.72,
+      "file": "impact-deep.flac",
+      "gainDb": -11.5,
+      "durSec": 0.9,
+      "note": "ch2 all four feet airborne shock"
+    },
+    {
+      "t": 300.2,
+      "file": "ship-horn-distant.flac",
+      "gainDb": -12,
+      "durSec": 1.4,
+      "note": "ch2 115 dB airborne wheeze-honk resonance"
+    },
+    {
+      "t": 304.19,
+      "file": "sonar-ping.flac",
+      "gainDb": -13.5,
+      "durSec": 1.95,
+      "note": "ch2 underwater jawbone sonar clicks"
+    },
+    {
+      "t": 322.808,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.42,
+      "note": "ch3 sunbaked lagoon heat shift"
+    },
+    {
+      "t": 333.888,
+      "file": "clock-tick.flac",
+      "gainDb": -13,
+      "durSec": 0.9,
+      "note": "ch3 16-hour dial sweep"
+    },
+    {
+      "t": 342.428,
+      "file": "glass-ting.flac",
+      "gainDb": -13.5,
+      "durSec": 2.597,
+      "note": "ch3 2004 Japanese chemists isolation"
+    },
+    {
+      "t": 350.698,
+      "file": "pop-soft.flac",
+      "gainDb": -13,
+      "durSec": 0.06,
+      "note": "ch3 clear to crimson pigment shift"
+    },
+    {
+      "t": 352.268,
+      "file": "pop-soft.flac",
+      "gainDb": -13.5,
+      "durSec": 0.06,
+      "note": "ch3 oxidation to norhipposudoric rust"
+    },
+    {
+      "t": 361.548,
+      "file": "padlock-close.flac",
+      "gainDb": -12.5,
+      "durSec": 0.32,
+      "note": "ch3 UV sunscreen shield lock"
+    },
+    {
+      "t": 363.358,
+      "file": "rubber-stamp.flac",
+      "gainDb": -12.5,
+      "durSec": 0.45,
+      "note": "ch3 sterile antibiotic seal"
+    },
+    {
+      "t": 370.278,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12.5,
+      "durSec": 0.9,
+      "note": "ch3 sunset riverbank rules flip"
+    },
+    {
+      "t": 381.028,
+      "file": "tile-clicks.flac",
+      "gainDb": -13.5,
+      "durSec": 0.35,
+      "note": "ch3 inland hippo trail trace"
+    },
+    {
+      "t": 386.028,
+      "file": "impact-deep.flac",
+      "gainDb": -12.5,
+      "durSec": 0.85,
+      "note": "ch3 40 kg grass harvest lock"
+    },
+    {
+      "t": 396.388,
+      "file": "sonar-ping.flac",
+      "gainDb": -13,
+      "durSec": 1.95,
+      "note": "ch3 deep water safety reflex ping"
+    },
+    {
+      "t": 400.578,
+      "file": "relay-click.flac",
+      "gainDb": -12,
+      "durSec": 0.36,
+      "note": "ch3 night trail startle beam click"
+    },
+    {
+      "t": 408.338,
+      "file": "impact-deep.flac",
+      "gainDb": -11,
+      "durSec": 1,
+      "note": "ch3 emergency exit charge impact"
+    },
+    {
+      "t": 433.088,
+      "file": "dslr-shutter.flac",
+      "gainDb": -13,
+      "durSec": 0.42,
+      "note": "ch4 case 01 zambezi dossier"
+    },
+    {
+      "t": 452.208,
+      "file": "sonar-ping.flac",
+      "gainDb": -13.5,
+      "durSec": 1.95,
+      "note": "ch4 rogue bull territory ping"
+    },
+    {
+      "t": 458.478,
+      "file": "water-plunge.flac",
+      "gainDb": -11.5,
+      "durSec": 1.7,
+      "note": "ch4 evans launched from kayak"
+    },
+    {
+      "t": 468.488,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1,
+      "note": "ch4 templer boat eruption hit"
+    },
+    {
+      "t": 471.728,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12,
+      "durSec": 0.9,
+      "note": "ch4 trapped inside jaws darkness"
+    },
+    {
+      "t": 481.978,
+      "file": "padlock-close.flac",
+      "gainDb": -12,
+      "durSec": 0.32,
+      "note": "ch4 headfirst to waist jaws lock"
+    },
+    {
+      "t": 491.598,
+      "file": "bubbles-burst.flac",
+      "gainDb": -12.5,
+      "durSec": 1.7,
+      "note": "ch4 tossed and dragged underwater"
+    },
+    {
+      "t": 497.958,
+      "file": "impact-deep.flac",
+      "gainDb": -12,
+      "durSec": 0.85,
+      "note": "ch4 40 trauma wounds count"
+    },
+    {
+      "t": 506.098,
+      "file": "padlock-close.flac",
+      "gainDb": -12.5,
+      "durSec": 0.32,
+      "note": "ch4 axillary artery self-clamp"
+    },
+    {
+      "t": 514.358,
+      "file": "card-riffle.flac",
+      "gainDb": -13,
+      "durSec": 1.5,
+      "note": "ch4 field chest seal with snack wrappers"
+    },
+    {
+      "t": 525.608,
+      "file": "ship-horn-distant.flac",
+      "gainDb": -13,
+      "durSec": 1.4,
+      "note": "ch4 evans somber loss toll"
+    },
+    {
+      "t": 535.248,
+      "file": "tile-clicks.flac",
+      "gainDb": -13.5,
+      "durSec": 0.35,
+      "note": "ch4 case 02 vaal river dossier"
+    },
+    {
+      "t": 550.038,
+      "file": "pop-soft.flac",
+      "gainDb": -14,
+      "durSec": 0.06,
+      "note": "ch4 humphrey pet illusion apple"
+    },
+    {
+      "t": 556.728,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12.5,
+      "durSec": 0.9,
+      "note": "ch4 age 5 1.2 ton escalation"
+    },
+    {
+      "t": 566.468,
+      "file": "impact-deep.flac",
+      "gainDb": -12,
+      "durSec": 0.9,
+      "note": "ch4 livestock escalation strike"
+    },
+    {
+      "t": 575.028,
+      "file": "blade-slice.flac",
+      "gainDb": -12.5,
+      "durSec": 0.65,
+      "note": "ch4 november 2011 vaal river reckoning"
+    },
+    {
+      "t": 586.701,
+      "file": "relay-click.flac",
+      "gainDb": -12,
+      "durSec": 0.36,
+      "note": "ch5 11 pm headlamp lock"
+    },
+    {
+      "t": 591.071,
+      "file": "sonar-ping.flac",
+      "gainDb": -14,
+      "durSec": 1.95,
+      "note": "ch5 ear flick radar ping"
+    },
+    {
+      "t": 602.341,
+      "file": "rubber-stamp.flac",
+      "gainDb": -12,
+      "durSec": 0.45,
+      "note": "ch5 mistake 01 sprint straight stamp"
+    },
+    {
+      "t": 616.591,
+      "file": "water-plunge.flac",
+      "gainDb": -12,
+      "durSec": 1.7,
+      "note": "ch5 mistake 02 river jump plunge"
+    },
+    {
+      "t": 629.071,
+      "file": "bubbles-burst.flac",
+      "gainDb": -12.5,
+      "durSec": 1.7,
+      "note": "ch5 bull bounding under canoe"
+    },
+    {
+      "t": 641.451,
+      "file": "impact-deep.flac",
+      "gainDb": -12,
+      "durSec": 0.8,
+      "note": "ch5 mistake 03 shout challenge sting"
+    },
+    {
+      "t": 648.911,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12.5,
+      "durSec": 0.9,
+      "note": "ch5 150 deg yawn pre-charge warning"
+    },
+    {
+      "t": 651.481,
+      "file": "rubber-stamp.flac",
+      "gainDb": -12.5,
+      "durSec": 0.45,
+      "note": "ch5 mistake 04 play dead fails"
+    },
+    {
+      "t": 660.901,
+      "file": "glass-ting.flac",
+      "gainDb": -13,
+      "durSec": 2.597,
+      "note": "ch5 survival protocol verdict"
+    },
+    {
+      "t": 678.771,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13,
+      "durSec": 0.42,
+      "note": "ch5 break 90 deg sideways evade"
+    },
+    {
+      "t": 686.261,
+      "file": "tile-clicks.flac",
+      "gainDb": -13.5,
+      "durSec": 0.35,
+      "note": "ch5 solid cover checklist ticks"
+    },
+    {
+      "t": 693.181,
+      "file": "padlock-close.flac",
+      "gainDb": -13,
+      "durSec": 0.32,
+      "note": "ch5 obstacles block bulldozer"
+    },
+    {
+      "t": 703.811,
+      "file": "sonar-ping.flac",
+      "gainDb": -14,
+      "durSec": 1.95,
+      "note": "ch5 water pod back out warning"
+    },
+    {
+      "t": 717.351,
+      "file": "glass-ting.flac",
+      "gainDb": -13,
+      "durSec": 2.597,
+      "note": "ch6 opening ecological twist sting"
+    },
+    {
+      "t": 724.151,
+      "file": "sonar-ping.flac",
+      "gainDb": -14,
+      "durSec": 1.95,
+      "note": "ch6 mara river study beacon"
+    },
+    {
+      "t": 742.601,
+      "file": "pop-soft.flac",
+      "gainDb": -13.5,
+      "durSec": 0.06,
+      "note": "ch6 silica plant glass reveal"
+    },
+    {
+      "t": 748.791,
+      "file": "bubbles-burst.flac",
+      "gainDb": -13,
+      "durSec": 1.7,
+      "note": "ch6 river silicon current release"
+    },
+    {
+      "t": 755.871,
+      "file": "glass-ting.flac",
+      "gainDb": -12.5,
+      "durSec": 2.597,
+      "note": "ch6 76 percent dissolved silicon lock"
+    },
+    {
+      "t": 779.211,
+      "file": "impact-deep.flac",
+      "gainDb": -12,
+      "durSec": 5,
+      "note": "ch6 conveyor belt unplugged drop"
+    },
+    {
+      "t": 786.771,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 0.7,
+      "note": "ch6 carved floodplain channels sweep"
+    },
+    {
+      "t": 796.591,
+      "file": "tile-clicks.flac",
+      "gainDb": -13.5,
+      "durSec": 0.4,
+      "note": "ch6 conservation threat checklist ticks"
+    },
+    {
+      "t": 803.061,
+      "file": "rubber-stamp.flac",
+      "gainDb": -12.5,
+      "durSec": 0.45,
+      "note": "ch6 iucn vulnerable status stamp"
+    },
+    {
+      "t": 822.991,
+      "file": "padlock-open.flac",
+      "gainDb": -13,
+      "durSec": 0.26,
+      "note": "ch6 final survival takeaway lock"
+    },
+    {
+      "t": 837.991,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.42,
+      "note": "ch6 outro comment prompt shimmer"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "total": 841.781,
+  "chapters": [
+    {
+      "id": "ch0",
+      "title": "The herbivore blocking your path",
+      "start": 0.4,
+      "end": 75.18
+    },
+    {
+      "id": "ch1",
+      "title": "First, the size — and the jaw built for war",
+      "start": 76.13,
+      "end": 190.78
+    },
+    {
+      "id": "ch2",
+      "title": "It can't swim — and it actually flies",
+      "start": 191.73,
+      "end": 313.918
+    },
+    {
+      "id": "ch3",
+      "title": "Why the dark is when the rules flip",
+      "start": 314.868,
+      "end": 420.538
+    },
+    {
+      "id": "ch4",
+      "title": "Two true encounters: the river bull and the 'pet'",
+      "start": 421.488,
+      "end": 579.441
+    },
+    {
+      "id": "ch5",
+      "title": "What would you actually do?",
+      "start": 580.391,
+      "end": 705.121
+    },
+    {
+      "id": "ch6",
+      "title": "The twist — the monster that keeps Africa's rivers alive",
+      "start": 706.071,
+      "end": 840.181
+    }
+  ]
+}

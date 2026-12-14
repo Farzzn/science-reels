@@ -97,6 +97,8 @@ import {
   ORIGIN_OF_MASS_FRAMES,
   OriginOfMassSFX,
 } from "./OriginOfMass";
+import { HippoAtNightSFX } from "./HippoAtNight/HippoAtNightVideo";
+import { EPISODE_FRAMES as HIPPO_AT_NIGHT_FRAMES } from "./HippoAtNight/data";
 import { SaltwaterCrocSFX } from "./SaltwaterCroc/SaltwaterCrocVideo";
 import { EPISODE_FRAMES as SALTWATER_CROC_FRAMES } from "./SaltwaterCroc/data";
 import {
@@ -120,6 +122,14 @@ import {
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="HippoAtNightSFX"
+        component={HippoAtNightSFX}
+        durationInFrames={HIPPO_AT_NIGHT_FRAMES}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
       <Composition
         id="SaltwaterCrocSFX"
         component={SaltwaterCrocSFX}

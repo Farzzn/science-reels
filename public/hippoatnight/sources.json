@@ -1,0 +1,86 @@
+{
+  "slug": "hippoatnight",
+  "title": "Why You'd Never Want To Meet A Hippo At Night",
+  "channel": "Hostile Earth",
+  "handle": "@hostileearth",
+  "biome": "jungle-night",
+  "sources": [
+    {
+      "id": "rvc-2024-gait",
+      "citation": "Hutchinson, J. R., & Pringle, E. V. (2024). Footfall patterns and stride parameters of common hippopotamus (Hippopotamus amphibius) on land. PeerJ, 12:e17675.",
+      "url": "https://peerj.com/articles/17675/",
+      "key_facts": [
+        "Analyzed 169 movement cycles from 32 individual common hippopotamuses.",
+        "Hippos almost exclusively use a diagonal trot gait across speeds rather than galloping.",
+        "At top speeds (~30 km/h / ~19 mph), all four feet lift off the ground simultaneously for roughly 15% (~0.3 s) of each stride cycle (airborne phase)."
+      ]
+    },
+    {
+      "id": "saikawa-2004-sweat",
+      "citation": "Saikawa, Y., Hashimoto, K., Nakata, M., Yoshihara, M., Nagai, K., Ida, M., & Komiya, T. (2004). Pigment chemistry: The red sweat of the hippopotamus. Nature, 429, 363.",
+      "url": "https://www.nature.com/articles/429363a",
+      "key_facts": [
+        "Isolated two unstable non-benzenoid aromatic pigments: red hipposudoric acid and orange norhipposudoric acid.",
+        "Secreted as a clear alkaline fluid that turns red then brown within minutes via polymerization.",
+        "Provides broad UVA/UVB sunscreen protection and antimicrobial inhibition against pathogens such as Pseudomonas aeruginosa and Klebsiella pneumoniae."
+      ]
+    },
+    {
+      "id": "barklow-2004-acoustics",
+      "citation": "Barklow, W. E. (2004). Low-frequency sounds and amphibious communication in Hippopotamus amphibius. Animal Behaviour / Journal of the Acoustical Society of America.",
+      "url": "https://journals.asm.org/",
+      "key_facts": [
+        "Hippos produce simultaneous amphibious vocalizations—in-air wheeze-honks and underwater jawbone-conducted clicks/rumbles at the exact same time.",
+        "Close-range vocalizations reach roughly 115 decibels in air."
+      ]
+    },
+    {
+      "id": "schoelynck-2019-silicon",
+      "citation": "Schoelynck, J., Subalusky, A. L., Struyf, E., Dutton, C. L., Unzué-Belmonte, D., Van Damme, B., Rosi, E. J., Post, D. M., & Meire, P. (2019). Hippos (Hippopotamus amphibius): The animal silicon pump. Science Advances, 5(5), eaav0395.",
+      "url": "https://www.science.org/doi/10.1126/sciadv.aav0395",
+      "key_facts": [
+        "Hippos graze heavily inland on silica-rich savanna grasses at night (25-40 kg/night) and defecate in river pools by day.",
+        "Supply up to 76% of total dissolved silicon flux along stretches of Kenya's Mara River, fueling diatom blooms at the base of the river food web."
+      ]
+    },
+    {
+      "id": "jaw-bite-canines",
+      "citation": "Barr, B. / Field biomechanics estimates & Britannica / Mammalian dental anatomy of Hippopotamus amphibius.",
+      "url": "https://www.britannica.com/animal/hippopotamus-mammal-species",
+      "key_facts": [
+        "Adult male hippos typically weigh 1,500-1,800 kg with large bulls exceeding 2,000 kg (2+ metric tons) and skin up to 5 cm thick.",
+        "Jaw can hinge open 150-180 degrees with continuously growing lower canines typically 40-50 cm (~16-20 in) long.",
+        "Adult female bite force field estimates center around 1,800 PSI (~8,000 N); male wild sensor telemetry remains scarce due to aggression.",
+        "Dense bodies sink in deep water; hippos bound along riverbeds with 3-5 minute breath holds and subconscious sleeping resurfacing reflexes."
+      ]
+    },
+    {
+      "id": "templer-1996-zambezi",
+      "citation": "Templer, P. — March 9, 1996 Zambezi River attack upstream of Victoria Falls (The Guardian, Washington Post, CBC, eyewitness medical accounts).",
+      "url": "https://www.theguardian.com/lifeandstyle/2013/may/04/i-was-swallowed-by-a-hippo",
+      "key_facts": [
+        "Apprentice guide Evans Namasango was flung from his kayak by a rogue bull; he tragically drowned.",
+        "When paddling back to rescue Evans, guide Paul Templer was dragged headfirst down to his waist inside the hippo's jaws, smelling rotten sulfur in total darkness.",
+        "Sustained nearly 40 wounds, sliced axillary artery (spontaneously clotted), exposed lung puncture (sealed with snack wrappers during an 8-hour evacuation to Bulawayo), and left-arm amputation."
+      ]
+    },
+    {
+      "id": "els-2011-humphrey",
+      "citation": "Marius Els & 'Humphrey' — November 12, 2011 Vaal River farm fatality near Orkney, South Africa (The Guardian, IOL, Telegraph archival reports).",
+      "url": "https://www.theguardian.com/world/2011/nov/14/pet-hippo-humphrey-kills-owner",
+      "key_facts": [
+        "Rescued as a 5-month-old flood calf and kept by Marius Els as a pet, weighing ~1.2 tonnes (~2,645 lbs) by age 5-6.",
+        "Previously chased a man and 7-year-old grandson up a tree for 2 hours and killed calves; killed Els in the Vaal River dam in November 2011."
+      ]
+    },
+    {
+      "id": "iucn-mortality",
+      "citation": "Lewison, R., & Pluhacek, J. (2017). Hippopotamus amphibius. The IUCN Red List of Threatened Species; BBC Wildlife & wildlife mortality compilations (~500 human deaths/year).",
+      "url": "https://www.iucnredlist.org/",
+      "key_facts": [
+        "Wild common hippopotamus population estimated at 115,000-130,000 individuals; listed as Vulnerable (VU) due to habitat loss and ivory/meat poaching.",
+        "Estimated ~500 human fatalities annually across Africa."
+      ]
+    }
+  ]
+}
