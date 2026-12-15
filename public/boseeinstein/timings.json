@@ -1,0 +1,59 @@
+{
+  "total": 1012.26,
+  "chapters": [
+    {
+      "id": "ch0",
+      "title": "The Coldest Place in the Universe",
+      "start": 0.4,
+      "end": 99.76
+    },
+    {
+      "id": "ch1",
+      "title": "Why Ultracold Atoms Don't Freeze Solid",
+      "start": 100.61,
+      "end": 238.9,
+      "joinSec": 62.815,
+      "joinAbsSec": 163.425
+    },
+    {
+      "id": "ch2",
+      "title": "Bosons vs. Fermions: The Seating Rule of Reality",
+      "start": 239.75,
+      "end": 389.38,
+      "joinSec": 75.855,
+      "joinAbsSec": 315.605
+    },
+    {
+      "id": "ch3",
+      "title": "Laser Cooling: How Light Becomes a Brake",
+      "start": 390.23,
+      "end": 541.599,
+      "joinSec": 72.593,
+      "joinAbsSec": 462.823
+    },
+    {
+      "id": "ch4",
+      "title": "Blowing on Hot Soup: The 1995 Breakthrough",
+      "start": 542.449,
+      "end": 689.668,
+      "joinSec": 68.005,
+      "joinAbsSec": 610.454
+    },
+    {
+      "id": "ch5",
+      "title": "When Millions of Atoms Act as One Giant Wave",
+      "start": 690.518,
+      "end": 837.92,
+      "joinSec": 65.085,
+      "joinAbsSec": 755.603
+    },
+    {
+      "id": "ch6",
+      "title": "Escaping Gravity: Space Labs and the Quantum Frontier",
+      "start": 838.77,
+      "end": 1010.86,
+      "joinSec": 88.495,
+      "joinAbsSec": 927.265
+    }
+  ]
+}

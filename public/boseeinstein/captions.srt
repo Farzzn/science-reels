@@ -1,0 +1,1379 @@
+1
+00:00:00,410 --> 00:00:03,170
+You learned in school that matter comes in
+
+2
+00:00:03,020 --> 00:00:07,860
+three familiar states: solid, liquid, and gas.
+
+3
+00:00:07,760 --> 00:00:10,570
+Heat a gas far enough, and electrons rip
+
+4
+00:00:10,420 --> 00:00:13,790
+free into a fourth state called plasma.
+
+5
+00:00:13,640 --> 00:00:16,470
+Now go the exact opposite way.
+
+6
+00:00:16,320 --> 00:00:19,550
+Cool steam down, and it becomes liquid water.
+
+7
+00:00:19,400 --> 00:00:22,790
+Cool water past zero degrees Celsius, and it
+
+8
+00:00:22,640 --> 00:00:24,910
+locks into solid ice.
+
+9
+00:00:24,760 --> 00:00:28,870
+For everyday life, the story ends there.
+
+10
+00:00:28,720 --> 00:00:32,200
+Out in deep space between galaxies, the cosmic
+
+11
+00:00:32,050 --> 00:00:35,710
+background still glows at two point seven kelvin.
+
+12
+00:00:35,600 --> 00:00:38,780
+Even the coldest natural cloud ever spotted, the
+
+13
+00:00:39,143 --> 00:00:42,460
+Boomerang Nebula, stops near one kelvin.
+
+14
+00:00:42,360 --> 00:00:44,880
+Inside vacuum labs on Earth, and aboard the
+
+15
+00:00:44,730 --> 00:00:49,180
+International Space Station, physicists go far colder.
+
+16
+00:00:49,080 --> 00:00:52,290
+They cool thin atomic clouds to billionths of
+
+17
+00:00:52,140 --> 00:00:55,540
+a degree above absolute zero, minus two hundred
+
+18
+00:00:55,390 --> 00:00:58,380
+seventy-three point one five degrees Celsius.
+
+19
+00:00:58,680 --> 00:01:00,360
+Here is the twist.
+
+20
+00:01:00,560 --> 00:01:03,420
+Those atoms do not freeze into an ice
+
+21
+00:01:03,270 --> 00:01:03,630
+cube.
+
+22
+00:01:03,960 --> 00:01:08,010
+Instead, individual atoms lose their separate identities.
+
+23
+00:01:08,160 --> 00:01:12,170
+They stretch into overlapping quantum waves and merge
+
+24
+00:01:12,020 --> 00:01:16,320
+into one giant super-atom: a Bose-Einstein condensate.
+
+25
+00:01:17,200 --> 00:01:19,110
+Why don't they freeze solid?
+
+26
+00:01:19,240 --> 00:01:22,010
+How can laser light make atoms colder?
+
+27
+00:01:22,200 --> 00:01:25,390
+Why do some atoms pile together while others
+
+28
+00:01:25,240 --> 00:01:25,590
+refuse?
+
+29
+00:01:26,280 --> 00:01:29,930
+And what weird physics appears when millions act
+
+30
+00:01:29,780 --> 00:01:30,420
+as one?
+
+31
+00:01:30,600 --> 00:01:31,810
+No heavy math.
+
+32
+00:01:32,080 --> 00:01:36,950
+Just four simple pictures: pond ripples, theater seats,
+
+33
+00:01:36,800 --> 00:01:39,760
+a hailstorm headwind, and hot soup.
+
+34
+00:01:40,650 --> 00:01:43,840
+Start with what temperature really means.
+
+35
+00:01:43,690 --> 00:01:47,000
+At the atomic scale, heat is simply random
+
+36
+00:01:46,850 --> 00:01:47,920
+motion.
+
+37
+00:01:47,770 --> 00:01:51,120
+At room temperature, air molecules race at roughly
+
+38
+00:01:50,970 --> 00:01:53,990
+five hundred meters per second, faster than a
+
+39
+00:01:53,840 --> 00:01:55,360
+commercial jet.
+
+40
+00:01:55,210 --> 00:01:58,180
+Picture a giant billiard table packed with fast
+
+41
+00:01:58,030 --> 00:01:59,120
+spheres.
+
+42
+00:01:58,970 --> 00:02:02,320
+They ignore each other until they physically collide.
+
+43
+00:02:02,170 --> 00:02:04,950
+Cool a gas down, and those billiard balls
+
+44
+00:02:04,800 --> 00:02:07,000
+slow to a crawl.
+
+45
+00:02:06,850 --> 00:02:10,010
+Electric attractions pull them into a liquid, then
+
+46
+00:02:09,860 --> 00:02:12,640
+lock them into a solid crystal.
+
+47
+00:02:12,490 --> 00:02:13,760
+Wait a second.
+
+48
+00:02:13,610 --> 00:02:16,820
+If cooling always makes liquids and ice, why
+
+49
+00:02:16,670 --> 00:02:20,400
+doesn't an ultracold gas just freeze solid?
+
+50
+00:02:20,250 --> 00:02:24,480
+That exact trap stalled physicists for seventy years.
+
+51
+00:02:24,330 --> 00:02:26,750
+To see the escape hatch, we need one
+
+52
+00:02:26,600 --> 00:02:30,465
+confirmed quantum rule proposed by Louis de Broglie
+
+53
+00:02:30,370 --> 00:02:31,910
+in nineteen twenty-four.
+
+54
+00:02:31,770 --> 00:02:35,560
+Every moving particle also behaves like a wave.
+
+55
+00:02:35,450 --> 00:02:38,400
+A fast, hot atom has a tiny wavelength,
+
+56
+00:02:38,260 --> 00:02:40,400
+narrower than the atom itself.
+
+57
+00:02:40,250 --> 00:02:42,490
+So at room temperature, it acts like a
+
+58
+00:02:42,340 --> 00:02:44,120
+hard billiard ball.
+
+59
+00:02:43,970 --> 00:02:47,200
+Now slow that atom down.
+
+60
+00:02:47,050 --> 00:02:51,640
+As temperature drops toward absolute zero, its quantum
+
+61
+00:02:51,490 --> 00:02:54,800
+wave stretches wider and wider.
+
+62
+00:02:54,650 --> 00:02:58,920
+At nanokelvins, each wave swells thousands of times
+
+63
+00:02:58,770 --> 00:03:02,290
+wider than the atom itself, turning a sharp
+
+64
+00:03:02,140 --> 00:03:05,700
+marble into spreading ripples on a pond.
+
+65
+00:03:05,850 --> 00:03:07,600
+Here is the catch.
+
+66
+00:03:07,470 --> 00:03:12,040
+In normal air, molecules sit packed tightly together.
+
+67
+00:03:11,890 --> 00:03:14,970
+Cool them down, and three atoms crash at
+
+68
+00:03:14,820 --> 00:03:15,680
+once.
+
+69
+00:03:15,530 --> 00:03:18,570
+Two bind into a molecule while the third
+
+70
+00:03:18,420 --> 00:03:22,350
+carries away heat, freezing the gas into ordinary
+
+71
+00:03:22,200 --> 00:03:22,950
+frost.
+
+72
+00:03:22,970 --> 00:03:26,360
+So physicists pull a clever trick.
+
+73
+00:03:26,210 --> 00:03:29,090
+They pump almost everything out of a vacuum
+
+74
+00:03:28,940 --> 00:03:32,570
+chamber, leaving a vapor roughly one hundred thousand
+
+75
+00:03:32,420 --> 00:03:35,520
+times thinner than the air you breathe.
+
+76
+00:03:35,420 --> 00:03:39,160
+Because atoms float so far apart, three-way crashes
+
+77
+00:03:39,010 --> 00:03:41,280
+become extremely rare.
+
+78
+00:03:41,130 --> 00:03:44,130
+Before they can freeze into a crystal, cooling
+
+79
+00:03:43,980 --> 00:03:49,120
+stretches each quantum ripple until neighboring waves overlap.
+
+80
+00:03:48,970 --> 00:03:53,160
+That creates a fragile, gaseous super-wave.
+
+81
+00:03:53,010 --> 00:03:56,440
+Still, overlapping waves are not enough.
+
+82
+00:03:56,290 --> 00:03:58,580
+Not every atom is allowed to join the
+
+83
+00:03:58,430 --> 00:03:58,930
+crowd.
+
+84
+00:03:59,760 --> 00:04:02,620
+To see who gets invited, wind the clock
+
+85
+00:04:02,470 --> 00:04:04,560
+back to nineteen twenty-four.
+
+86
+00:04:04,750 --> 00:04:09,920
+In Dhaka, young Indian physicist Satyendra Nath Bose
+
+87
+00:04:09,770 --> 00:04:13,950
+sent a bold four-page paper to Albert Einstein.
+
+88
+00:04:13,945 --> 00:04:17,570
+Bose treated particles of light, called photons, as
+
+89
+00:04:17,420 --> 00:04:19,900
+truly indistinguishable.
+
+90
+00:04:19,770 --> 00:04:22,320
+You cannot label one photon to tell it
+
+91
+00:04:22,170 --> 00:04:24,110
+apart from another.
+
+92
+00:04:23,970 --> 00:04:27,660
+Einstein translated the paper, then pushed the idea
+
+93
+00:04:27,510 --> 00:04:28,550
+further.
+
+94
+00:04:28,410 --> 00:04:31,780
+In nineteen twenty-four and twenty-five, he proved the
+
+95
+00:04:31,630 --> 00:04:34,920
+same math applied to ordinary atoms.
+
+96
+00:04:34,770 --> 00:04:37,020
+Cool the right gas low enough, and a
+
+97
+00:04:36,870 --> 00:04:39,650
+huge fraction of atoms would drop into one
+
+98
+00:04:39,500 --> 00:04:42,540
+shared lowest-energy state.
+
+99
+00:04:42,410 --> 00:04:45,810
+Notice the catch: only the right kind of
+
+100
+00:04:45,660 --> 00:04:46,560
+atom.
+
+101
+00:04:46,410 --> 00:04:50,190
+Quantum physics divides all particles into two tribes:
+
+102
+00:04:50,550 --> 00:04:52,425
+fermions and bosons.
+
+103
+00:04:52,610 --> 00:04:54,880
+Picture a concert theater.
+
+104
+00:04:55,030 --> 00:04:58,600
+Fermions obey Wolfgang Pauli's exclusion principle.
+
+105
+00:04:58,450 --> 00:05:01,020
+They live in an assigned-seating theater.
+
+106
+00:05:00,890 --> 00:05:04,390
+Only one particle gets each quantum seat.
+
+107
+00:05:04,250 --> 00:05:08,545
+Electrons, protons, and neutrons are all fermions.
+
+108
+00:05:08,690 --> 00:05:12,640
+That rule stacks electrons into shells, builds chemistry,
+
+109
+00:05:12,490 --> 00:05:14,860
+and keeps solid matter from collapsing.
+
+110
+00:05:15,300 --> 00:05:18,990
+Bosons follow the opposite rule.
+
+111
+00:05:18,850 --> 00:05:23,070
+They share a pile-in VIP front row.
+
+112
+00:05:22,930 --> 00:05:26,020
+Unlimited bosons can pack into the exact same
+
+113
+00:05:25,870 --> 00:05:29,320
+seat, and quantum rules make them prefer joining
+
+114
+00:05:29,170 --> 00:05:32,080
+an already occupied state.
+
+115
+00:05:31,930 --> 00:05:33,320
+Hold on.
+
+116
+00:05:33,170 --> 00:05:37,360
+If electrons, protons, and neutrons are all fermions,
+
+117
+00:05:37,490 --> 00:05:40,270
+how can a whole atom act like a
+
+118
+00:05:40,585 --> 00:05:40,985
+boson?
+
+119
+00:05:41,050 --> 00:05:43,840
+You count the total fermions inside.
+
+120
+00:05:43,970 --> 00:05:46,040
+Take rubidium eighty-seven.
+
+121
+00:05:45,890 --> 00:05:49,810
+It holds thirty-seven protons, fifty neutrons, and thirty-seven
+
+122
+00:05:49,660 --> 00:05:50,920
+electrons.
+
+123
+00:05:50,810 --> 00:05:53,670
+That adds up to one hundred twenty-four, an
+
+124
+00:05:53,520 --> 00:05:55,120
+even number.
+
+125
+00:05:54,970 --> 00:05:58,690
+Their spins combine into a whole integer, making
+
+126
+00:05:58,540 --> 00:06:01,580
+the entire atom a composite boson.
+
+127
+00:06:01,650 --> 00:06:04,900
+Sodium twenty-three works the same way: eleven protons,
+
+128
+00:06:05,310 --> 00:06:09,200
+twelve neutrons, eleven electrons, thirty-four total, even again.
+
+129
+00:06:09,050 --> 00:06:14,480
+Odd-numbered fermion atoms refuse to condense alone.
+
+130
+00:06:14,330 --> 00:06:17,560
+Yet pair two fermions tightly together, and the
+
+131
+00:06:17,410 --> 00:06:19,800
+even duo can condense as a team.
+
+132
+00:06:20,710 --> 00:06:23,580
+Einstein doubted anyone would ever reach temperatures low
+
+133
+00:06:23,430 --> 00:06:25,000
+enough to see it.
+
+134
+00:06:25,115 --> 00:06:28,370
+Reaching nanokelvins needed a cooling tool that sounds
+
+135
+00:06:28,220 --> 00:06:29,530
+completely backwards.
+
+136
+00:06:30,290 --> 00:06:31,280
+Wait a minute.
+
+137
+00:06:31,420 --> 00:06:34,350
+How on Earth can blasting an atom with
+
+138
+00:06:34,200 --> 00:06:35,820
+a laser make it colder?
+
+139
+00:06:36,450 --> 00:06:39,890
+Lasers cut steel and pop balloons.
+
+140
+00:06:39,950 --> 00:06:41,620
+Light carries energy.
+
+141
+00:06:41,640 --> 00:06:43,150
+It heats things up.
+
+142
+00:06:43,190 --> 00:06:48,620
+That objection feels airtight, until you remember two
+
+143
+00:06:48,470 --> 00:06:48,690
+facts.
+
+144
+00:06:48,870 --> 00:06:51,540
+Temperature is just atomic speed.
+
+145
+00:06:51,570 --> 00:06:55,540
+And light particles carry tiny kicks of momentum.
+
+146
+00:06:55,660 --> 00:06:59,120
+Shine regular lasers from every side, and atoms
+
+147
+00:06:58,970 --> 00:07:01,090
+just get jiggled hotter.
+
+148
+00:07:00,990 --> 00:07:04,830
+In nineteen seventy-five, Theodor Haensch and Arthur Schawlow
+
+149
+00:07:04,720 --> 00:07:07,450
+proposed a brilliant workaround.
+
+150
+00:07:07,640 --> 00:07:11,480
+Steven Chu, Claude Cohen-Tannoudji, and William Phillips later
+
+151
+00:07:11,330 --> 00:07:15,710
+perfected it, winning the nineteen ninety-seven Nobel Prize.
+
+152
+00:07:15,670 --> 00:07:19,010
+Tune the lasers slightly below the atom's natural
+
+153
+00:07:18,860 --> 00:07:20,730
+absorption frequency.
+
+154
+00:07:20,590 --> 00:07:24,030
+Physicists call this red-detuned light.
+
+155
+00:07:23,950 --> 00:07:26,990
+When an atom stands still, those photons are
+
+156
+00:07:26,840 --> 00:07:29,470
+out of tune and pass right through it.
+
+157
+00:07:29,390 --> 00:07:32,060
+Now let that atom fly toward a laser
+
+158
+00:07:31,910 --> 00:07:32,740
+beam.
+
+159
+00:07:32,590 --> 00:07:35,680
+Imagine running head-on into a hailstorm.
+
+160
+00:07:35,830 --> 00:07:38,530
+Standing still, hail barely taps you.
+
+161
+00:07:38,510 --> 00:07:42,340
+Running forward, every pellet smacks your face faster
+
+162
+00:07:42,190 --> 00:07:43,250
+and harder.
+
+163
+00:07:43,110 --> 00:07:45,960
+The Doppler effect does the same thing to
+
+164
+00:07:45,810 --> 00:07:46,600
+light.
+
+165
+00:07:46,510 --> 00:07:49,540
+As an atom flies toward a red-detuned beam,
+
+166
+00:07:49,560 --> 00:07:54,490
+incoming light waves squeeze higher in frequency, shifting
+
+167
+00:07:54,340 --> 00:07:56,050
+right into tune.
+
+168
+00:07:55,950 --> 00:07:59,150
+The atom absorbs a head-on photon and takes
+
+169
+00:07:59,000 --> 00:08:01,590
+a tiny braking kick backward.
+
+170
+00:08:01,470 --> 00:08:04,170
+The beam behind it shifts even further out
+
+171
+00:08:04,020 --> 00:08:05,610
+of tune and gets ignored.
+
+172
+00:08:05,750 --> 00:08:09,110
+Wait, doesn't the atom spit that photon right
+
+173
+00:08:08,960 --> 00:08:09,660
+back out?
+
+174
+00:08:09,830 --> 00:08:14,350
+Yes, it does, in a completely random direction.
+
+175
+00:08:14,310 --> 00:08:17,120
+Repeat that cycle tens of thousands of times
+
+176
+00:08:16,970 --> 00:08:18,000
+per second.
+
+177
+00:08:17,870 --> 00:08:21,720
+The random outward kicks average to zero, while
+
+178
+00:08:21,570 --> 00:08:25,490
+the head-on braking kicks add up relentlessly.
+
+179
+00:08:25,590 --> 00:08:29,200
+Cross six beams inside a gentle magnetic trap,
+
+180
+00:08:29,050 --> 00:08:32,620
+and atoms wade through thick light syrup called
+
+181
+00:08:32,470 --> 00:08:34,165
+optical molasses.
+
+182
+00:08:34,350 --> 00:08:37,980
+In milliseconds, jet-fast atoms slow to a gentle
+
+183
+00:08:37,830 --> 00:08:41,340
+stroll, plunging to millionths of a degree above
+
+184
+00:08:41,190 --> 00:08:43,280
+absolute zero.
+
+185
+00:08:43,470 --> 00:08:46,060
+If that hailstorm trick just made laser cooling
+
+186
+00:08:45,910 --> 00:08:47,970
+click, take a second to hit the like
+
+187
+00:08:47,820 --> 00:08:48,860
+button.
+
+188
+00:08:48,790 --> 00:08:51,970
+It really helps clear physics reach more curious
+
+189
+00:08:51,820 --> 00:08:52,590
+minds.
+
+190
+00:08:52,710 --> 00:08:57,290
+Still, random photon recoils set a hard floor.
+
+191
+00:08:57,190 --> 00:09:00,210
+To drop a thousand times colder, physicists had
+
+192
+00:09:00,060 --> 00:09:01,470
+to turn the lasers off.
+
+193
+00:09:02,509 --> 00:09:07,609
+To jump from microkelvins down to nanokelvins, physicists
+
+194
+00:09:07,459 --> 00:09:10,839
+turned off the lasers and borrowed a dinner-table
+
+195
+00:09:10,689 --> 00:09:11,829
+trick.
+
+196
+00:09:11,809 --> 00:09:14,389
+How do you cool a steaming bowl of
+
+197
+00:09:14,239 --> 00:09:15,259
+hot soup?
+
+198
+00:09:15,169 --> 00:09:17,459
+You blow across the top.
+
+199
+00:09:17,529 --> 00:09:21,719
+Only the fastest, hottest molecules have enough energy
+
+200
+00:09:21,569 --> 00:09:23,039
+to escape as steam.
+
+201
+00:09:23,009 --> 00:09:26,899
+Blow them away, and the slower survivors collide
+
+202
+00:09:26,749 --> 00:09:30,019
+and settle at a lower average temperature.
+
+203
+00:09:30,244 --> 00:09:32,939
+Physicists call this evaporative cooling.
+
+204
+00:09:33,089 --> 00:09:36,659
+Wait: what kind of bowl holds atoms at
+
+205
+00:09:36,944 --> 00:09:38,739
+millionths of a degree?
+
+206
+00:09:38,689 --> 00:09:41,969
+Any solid glass wall sits at room temperature
+
+207
+00:09:41,819 --> 00:09:44,549
+and would boil the cloud on contact.
+
+208
+00:09:44,529 --> 00:09:48,749
+So researchers suspend the cloud in vacuum inside
+
+209
+00:09:48,599 --> 00:09:51,349
+an invisible magnetic bowl.
+
+210
+00:09:51,209 --> 00:09:55,289
+Atomic magnets naturally settle into the quiet center
+
+211
+00:09:55,139 --> 00:09:57,669
+without ever touching a wall.
+
+212
+00:09:57,529 --> 00:10:01,579
+Next, tuned radio waves gently lower the bowl's
+
+213
+00:10:01,629 --> 00:10:03,189
+magnetic rim.
+
+214
+00:10:03,089 --> 00:10:05,769
+They flip the magnetic poles of only the
+
+215
+00:10:05,619 --> 00:10:09,839
+hottest, highest-flying atoms, letting them spill cleanly out
+
+216
+00:10:09,689 --> 00:10:10,889
+of the trap.
+
+217
+00:10:10,849 --> 00:10:15,339
+You sacrifice over ninety-nine percent of your cloud.
+
+218
+00:10:15,329 --> 00:10:19,499
+Yet the survivors share their dwindling energy and
+
+219
+00:10:19,349 --> 00:10:21,349
+plunge into tens of nanokelvins.
+
+220
+00:10:22,289 --> 00:10:26,359
+On June fifth, nineteen ninety-five, at JILA in
+
+221
+00:10:26,209 --> 00:10:30,519
+Boulder, Colorado, Eric Cornell and Carl Wieman crossed
+
+222
+00:10:30,369 --> 00:10:31,999
+the finish line.
+
+223
+00:10:31,889 --> 00:10:35,249
+They cooled rubidium eighty-seven below one hundred seventy
+
+224
+00:10:35,099 --> 00:10:40,009
+nanokelvins, locking roughly two thousand atoms into the
+
+225
+00:10:39,859 --> 00:10:43,029
+first gaseous Bose-Einstein condensate.
+
+226
+00:10:43,969 --> 00:10:47,679
+Four months later at MIT, Wolfgang Ketterle built
+
+227
+00:10:47,529 --> 00:10:50,599
+a much larger condensate of half a million
+
+228
+00:10:50,459 --> 00:10:52,829
+sodium twenty-three atoms.
+
+229
+00:10:52,689 --> 00:10:56,339
+Together, they shared the two thousand one Nobel
+
+230
+00:10:56,189 --> 00:10:57,759
+Prize in Physics.
+
+231
+00:10:57,729 --> 00:11:00,989
+To prove it, they switched the magnetic bowl
+
+232
+00:11:00,839 --> 00:11:03,349
+off, let the cloud fall and expand, and
+
+233
+00:11:03,199 --> 00:11:05,689
+snapped a shadow photo.
+
+234
+00:11:05,849 --> 00:11:09,439
+Just above the threshold, atoms spread into a
+
+235
+00:11:09,289 --> 00:11:11,779
+wide, blurry hill of random speeds.
+
+236
+00:11:12,099 --> 00:11:15,389
+Drop a hair colder, and a razor-sharp spike
+
+237
+00:11:15,239 --> 00:11:17,709
+shot straight up in the center.
+
+238
+00:11:17,769 --> 00:11:22,219
+Thousands of separate atoms had collapsed into virtually
+
+239
+00:11:22,069 --> 00:11:24,259
+the same near-zero speed.
+
+240
+00:11:24,169 --> 00:11:27,739
+Seventy years after Einstein's math, the fifth state
+
+241
+00:11:27,589 --> 00:11:29,779
+of matter stood before a camera.
+
+242
+00:11:30,528 --> 00:11:34,588
+Once those pond ripples lock in step, quantum
+
+243
+00:11:34,438 --> 00:11:37,648
+weirdness steps off the chalkboard and onto a
+
+244
+00:11:37,498 --> 00:11:39,578
+camera sensor.
+
+245
+00:11:39,878 --> 00:11:42,448
+Everything you are about to see is a
+
+246
+00:11:42,298 --> 00:11:44,138
+confirmed lab experiment.
+
+247
+00:11:44,278 --> 00:11:48,548
+First: atoms canceling atoms.
+
+248
+00:11:48,478 --> 00:11:52,898
+In nineteen ninety-seven, Wolfgang Ketterle's MIT team sliced
+
+249
+00:11:52,748 --> 00:11:56,268
+one sodium condensate in half with a sheet
+
+250
+00:11:56,148 --> 00:11:59,878
+of laser light, then dropped both clouds so
+
+251
+00:11:59,728 --> 00:12:00,888
+they overlapped.
+
+252
+00:12:01,478 --> 00:12:04,498
+Hard billiard balls would simply mix into a
+
+253
+00:12:04,348 --> 00:12:05,258
+smooth heap.
+
+254
+00:12:05,398 --> 00:12:10,008
+Instead, the camera captured crisp dark and bright
+
+255
+00:12:09,858 --> 00:12:10,888
+stripes.
+
+256
+00:12:10,918 --> 00:12:14,828
+Just like colliding pond ripples, wave crests doubled
+
+257
+00:12:14,678 --> 00:12:16,328
+up into bright bands.
+
+258
+00:12:16,318 --> 00:12:19,668
+Where crests met troughs, they canceled out.
+
+259
+00:12:19,598 --> 00:12:24,318
+In those dark stripes, atoms plus atoms literally
+
+260
+00:12:24,168 --> 00:12:25,988
+made zero atoms.
+
+261
+00:12:25,858 --> 00:12:29,853
+Second: frictionless superfluid whirlpools.
+
+262
+00:12:30,238 --> 00:12:33,478
+Stir hot coffee, and it swirls smoothly at
+
+263
+00:12:33,328 --> 00:12:36,068
+any speed before drag stops it.
+
+264
+00:12:35,958 --> 00:12:40,148
+Stir a Bose-Einstein condensate with a laser beam,
+
+265
+00:12:39,998 --> 00:12:43,378
+and smooth swirling becomes impossible.
+
+266
+00:12:43,398 --> 00:12:47,968
+Because this superfluid is one unbroken quantum wave,
+
+267
+00:12:47,838 --> 00:12:53,993
+rotation punches tiny, identical whirlpools called quantized vortices.
+
+268
+00:12:54,368 --> 00:12:58,038
+They lock into neat triangular grids and spin
+
+269
+00:12:57,888 --> 00:13:00,028
+without ordinary friction.
+
+270
+00:13:00,158 --> 00:13:03,188
+Third: the atom laser.
+
+271
+00:13:03,038 --> 00:13:05,718
+Tap a small leak in the magnetic bowl
+
+272
+00:13:05,568 --> 00:13:07,188
+with radio waves.
+
+273
+00:13:07,038 --> 00:13:10,178
+Instead of random droplets from a showerhead, the
+
+274
+00:13:10,028 --> 00:13:13,698
+condensate pours out a synchronized beam of matter
+
+275
+00:13:13,548 --> 00:13:14,548
+waves.
+
+276
+00:13:14,398 --> 00:13:17,438
+Just as an optical laser aligns light, an
+
+277
+00:13:17,288 --> 00:13:20,228
+atom laser aligns whole atoms.
+
+278
+00:13:20,498 --> 00:13:24,558
+Fourth: slowing light to bicycle speed.
+
+279
+00:13:24,598 --> 00:13:28,498
+Light normally races through vacuum at three hundred
+
+280
+00:13:28,528 --> 00:13:30,148
+thousand kilometers per second.
+
+281
+00:13:29,998 --> 00:13:33,668
+In nineteen ninety-nine, Harvard physicist Lene Hau used
+
+282
+00:13:33,518 --> 00:13:36,358
+a coupling laser to steer a light pulse
+
+283
+00:13:36,208 --> 00:13:37,638
+through a sodium condensate.
+
+284
+00:13:38,518 --> 00:13:42,878
+Inside that cloud, light slowed nearly eighteen million
+
+285
+00:13:42,728 --> 00:13:46,728
+times, crawling at seventeen meters per second, about
+
+286
+00:13:46,578 --> 00:13:48,638
+thirty-eight miles per hour.
+
+287
+00:13:48,528 --> 00:13:50,908
+Two years later, her team paused a light
+
+288
+00:13:50,758 --> 00:13:55,138
+pulse completely inside an ultracold sodium gas, stored
+
+289
+00:13:54,988 --> 00:13:57,708
+it in atomic spins, and released it intact.
+
+290
+00:13:58,780 --> 00:14:03,230
+On Earth, these fragile super-atoms hit one stubborn
+
+291
+00:14:03,080 --> 00:14:05,640
+obstacle: gravity.
+
+292
+00:14:05,690 --> 00:14:08,720
+Switch off the magnetic bowl in a ground
+
+293
+00:14:08,570 --> 00:14:10,520
+lab, and gravity yanks the cloud to the
+
+294
+00:14:10,370 --> 00:14:13,680
+chamber floor in tens of milliseconds.
+
+295
+00:14:13,530 --> 00:14:17,270
+Holding it up takes tight magnetic fields that
+
+296
+00:14:17,120 --> 00:14:19,600
+squeeze and disturb the wave.
+
+297
+00:14:19,450 --> 00:14:23,080
+So physicists sent the lab to space.
+
+298
+00:14:22,970 --> 00:14:25,810
+In two thousand eighteen, NASA installed the Cold
+
+299
+00:14:25,660 --> 00:14:29,030
+Atom Lab aboard the International Space Station.
+
+300
+00:14:29,010 --> 00:14:32,560
+It packs an entire optical table inside a
+
+301
+00:14:32,410 --> 00:14:34,770
+mini-fridge-sized box.
+
+302
+00:14:34,730 --> 00:14:39,040
+In orbital free fall, rubidium condensates float freely
+
+303
+00:14:38,890 --> 00:14:40,670
+for over a full second.
+
+304
+00:14:40,610 --> 00:14:44,220
+In two thousand twenty-three and twenty-four, the station
+
+305
+00:14:44,070 --> 00:14:48,420
+team built dual-species rubidium and potassium condensates and
+
+306
+00:14:48,270 --> 00:14:51,800
+ran matter-wave interferometry in orbit.
+
+307
+00:14:51,750 --> 00:14:56,440
+Meanwhile, researchers in Bremen's one-hundred-twenty-meter drop tower lensed
+
+308
+00:14:56,325 --> 00:15:00,840
+a falling rubidium wave to thirty-eight picokelvins, thirty-eight
+
+309
+00:15:01,080 --> 00:15:03,960
+trillionths of a degree above absolute zero.
+
+310
+00:15:04,050 --> 00:15:08,170
+Now let's separate confirmed milestones from the live
+
+311
+00:15:08,020 --> 00:15:08,820
+frontier.
+
+312
+00:15:08,970 --> 00:15:13,680
+Confirmed today: cold-atom sensors already measure tiny gravity
+
+313
+00:15:13,530 --> 00:15:17,220
+shifts on Earth and proved interferometry works in
+
+314
+00:15:17,070 --> 00:15:17,810
+space.
+
+315
+00:15:17,890 --> 00:15:21,080
+Labs also load condensates into grids of laser
+
+316
+00:15:20,930 --> 00:15:25,410
+light as quantum simulators, modeling complex materials classical
+
+317
+00:15:25,260 --> 00:15:27,600
+computers struggle to calculate.
+
+318
+00:15:27,450 --> 00:15:31,760
+On the live frontier, engineers are building toward
+
+319
+00:15:31,610 --> 00:15:34,070
+GPS-free quantum navigation.
+
+320
+00:15:33,930 --> 00:15:37,180
+Because matter waves shift phase whenever a craft
+
+321
+00:15:37,030 --> 00:15:42,480
+turns or accelerates, future submarines, ships, and spacecraft
+
+322
+00:15:42,330 --> 00:15:45,770
+could navigate for weeks without satellite signals.
+
+323
+00:15:46,030 --> 00:15:50,420
+Future orbital interferometers could also map hidden groundwater
+
+324
+00:15:50,270 --> 00:15:54,450
+and melting ice sheets, test Einstein's equivalence principle,
+
+325
+00:15:54,690 --> 00:15:59,280
+and hunt for faint dark-matter or gravitational waves.
+
+326
+00:15:59,130 --> 00:16:01,520
+Be honest about the hurdle, though.
+
+327
+00:16:01,700 --> 00:16:05,960
+Shrinking vacuum chambers, stabilized lasers, and magnetic shields
+
+328
+00:16:05,810 --> 00:16:09,940
+into rugged field gear remains a steep engineering
+
+329
+00:16:09,790 --> 00:16:10,880
+climb.
+
+330
+00:16:10,730 --> 00:16:13,040
+Bring all four pictures home.
+
+331
+00:16:12,970 --> 00:16:17,320
+Cool billiard-ball atoms until their pond ripples overlap.
+
+332
+00:16:17,170 --> 00:16:20,850
+Let bosons pack the VIP front row where
+
+333
+00:16:21,040 --> 00:16:23,240
+fermions keep separate seats.
+
+334
+00:16:23,280 --> 00:16:26,080
+Brake them with a laser hailstorm, skim the
+
+335
+00:16:25,930 --> 00:16:29,510
+hottest off like hot soup, and thermal noise
+
+336
+00:16:29,360 --> 00:16:32,780
+fades, showing matter was waves all along.
+
+337
+00:16:32,930 --> 00:16:35,040
+Pick A or B in the comments.
+
+338
+00:16:34,890 --> 00:16:38,010
+A: Freezing atoms with laser light blows your
+
+339
+00:16:37,860 --> 00:16:38,600
+mind more.
+
+340
+00:16:38,870 --> 00:16:41,950
+Or B: Watching millions of atoms merge into
+
+341
+00:16:41,800 --> 00:16:44,180
+one wave that cancels itself out.
+
+342
+00:16:44,370 --> 00:16:46,390
+Drop A or B below and tell me
+
+343
+00:16:46,240 --> 00:16:46,640
+why.
+
+344
+00:16:46,810 --> 00:16:48,930
+If this made the fifth state of matter
+
+345
+00:16:48,780 --> 00:16:50,790
+click, hit subscribe for the next deep dive.

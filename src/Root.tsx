@@ -97,6 +97,7 @@ import {
   ORIGIN_OF_MASS_FRAMES,
   OriginOfMassSFX,
 } from "./OriginOfMass";
+import { BEC_FRAMES, BoseEinsteinSFX } from "./BoseEinstein";
 import { HippoAtNightSFX } from "./HippoAtNight/HippoAtNightVideo";
 import { EPISODE_FRAMES as HIPPO_AT_NIGHT_FRAMES } from "./HippoAtNight/data";
 import { SaltwaterCrocSFX } from "./SaltwaterCroc/SaltwaterCrocVideo";
@@ -122,6 +123,14 @@ import {
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="BoseEinsteinSFX"
+        component={BoseEinsteinSFX}
+        durationInFrames={BEC_FRAMES}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
       <Composition
         id="HippoAtNightSFX"
         component={HippoAtNightSFX}

@@ -1,0 +1,2316 @@
+{
+  "totalSec": 1012.26,
+  "cueCount": 326,
+  "peakBeforeLimiterDb": -11.41,
+  "peakAfterLimiterDb": -11.41,
+  "usageCounts": {
+    "pop-soft.flac": 67,
+    "whoosh-fast.flac": 51,
+    "electric-zap.flac": 9,
+    "water-plunge.flac": 3,
+    "glass-ting.flac": 42,
+    "padlock-close.flac": 11,
+    "relay-click.flac": 18,
+    "whoosh-deep.flac": 22,
+    "sonar-ping.flac": 5,
+    "servo-arm.flac": 8,
+    "impact-deep.flac": 18,
+    "bubbles-burst.flac": 10,
+    "tile-clicks.flac": 17,
+    "electric-spark-crackle.flac": 4,
+    "clock-tick.flac": 2,
+    "card-riffle.flac": 1,
+    "rubber-stamp.flac": 5,
+    "padlock-open.flac": 5,
+    "wing-flutter.flac": 2,
+    "screen-tap.flac": 16,
+    "vault-clank.flac": 2,
+    "blade-slice.flac": 2,
+    "radio-static.flac": 2,
+    "dslr-shutter.flac": 4
+  },
+  "cues": [
+    {
+      "t": 0.52,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch0 opening card"
+    },
+    {
+      "t": 4.81,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch0 solid card"
+    },
+    {
+      "t": 5.67,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch0 liquid card"
+    },
+    {
+      "t": 6.47,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch0 gas card"
+    },
+    {
+      "t": 7.66,
+      "file": "whoosh-fast.flac",
+      "gainDb": -16,
+      "durSec": 0.36,
+      "note": "ch0 heat gas"
+    },
+    {
+      "t": 11.19,
+      "file": "electric-zap.flac",
+      "gainDb": -14.5,
+      "durSec": 0.22,
+      "note": "ch0 plasma reveal"
+    },
+    {
+      "t": 14.33,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch0 reverse cooling stage"
+    },
+    {
+      "t": 16.27,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch0 steam tile"
+    },
+    {
+      "t": 17.66,
+      "file": "water-plunge.flac",
+      "gainDb": -13,
+      "durSec": 0.65,
+      "note": "ch0 condense water"
+    },
+    {
+      "t": 20.57,
+      "file": "glass-ting.flac",
+      "gainDb": -15.5,
+      "durSec": 0.9,
+      "note": "ch0 zero C gate"
+    },
+    {
+      "t": 22.6,
+      "file": "padlock-close.flac",
+      "gainDb": -13,
+      "durSec": 0.32,
+      "note": "ch0 solid ice lock"
+    },
+    {
+      "t": 26.83,
+      "file": "relay-click.flac",
+      "gainDb": -13.5,
+      "durSec": 0.36,
+      "note": "ch0 limit wall"
+    },
+    {
+      "t": 28.97,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.15,
+      "note": "ch0 deep space backdrop"
+    },
+    {
+      "t": 33.8,
+      "file": "sonar-ping.flac",
+      "gainDb": -16.5,
+      "durSec": 0.95,
+      "note": "ch0 2.7 K CMB"
+    },
+    {
+      "t": 39.093,
+      "file": "glass-ting.flac",
+      "gainDb": -16,
+      "durSec": 1,
+      "note": "ch0 1.0 K boomerang"
+    },
+    {
+      "t": 42.72,
+      "file": "servo-arm.flac",
+      "gainDb": -15.5,
+      "durSec": 0.9,
+      "note": "ch0 earth vacuum lab"
+    },
+    {
+      "t": 44.68,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch0 ISS card"
+    },
+    {
+      "t": 51.58,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1.65,
+      "note": "ch0 nanokelvin drop"
+    },
+    {
+      "t": 54.39,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1.1,
+      "note": "ch0 absolute zero floor"
+    },
+    {
+      "t": 58.6,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch0 twist transition"
+    },
+    {
+      "t": 61.91,
+      "file": "relay-click.flac",
+      "gainDb": -13.5,
+      "durSec": 0.36,
+      "note": "ch0 not ice cube"
+    },
+    {
+      "t": 64.6,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch0 separate atoms"
+    },
+    {
+      "t": 69.4,
+      "file": "bubbles-burst.flac",
+      "gainDb": -16.5,
+      "durSec": 0.9,
+      "note": "ch0 matter waves expand"
+    },
+    {
+      "t": 71.48,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12.5,
+      "durSec": 1.2,
+      "note": "ch0 atoms merge to center"
+    },
+    {
+      "t": 74.837,
+      "file": "impact-deep.flac",
+      "gainDb": -9.5,
+      "durSec": 1.85,
+      "note": "ch0 BEC peak reveal [sub]"
+    },
+    {
+      "t": 74.847,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 1.35,
+      "note": "ch0 BEC shimmer"
+    },
+    {
+      "t": 77.15,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch0 Q1"
+    },
+    {
+      "t": 79.19,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch0 Q2"
+    },
+    {
+      "t": 82.15,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch0 Q3"
+    },
+    {
+      "t": 86.28,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch0 Q4"
+    },
+    {
+      "t": 90.55,
+      "file": "relay-click.flac",
+      "gainDb": -14,
+      "durSec": 0.36,
+      "note": "ch0 no math cross"
+    },
+    {
+      "t": 92.02,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14.5,
+      "durSec": 0.38,
+      "note": "ch0 4 pictures stage"
+    },
+    {
+      "t": 94.24,
+      "file": "tile-clicks.flac",
+      "gainDb": -14,
+      "durSec": 0.25,
+      "note": "ch0 pic 1 ripples"
+    },
+    {
+      "t": 95.76,
+      "file": "tile-clicks.flac",
+      "gainDb": -14,
+      "durSec": 0.25,
+      "note": "ch0 pic 2 seats"
+    },
+    {
+      "t": 97.345,
+      "file": "tile-clicks.flac",
+      "gainDb": -14,
+      "durSec": 0.25,
+      "note": "ch0 pic 3 hailstorm"
+    },
+    {
+      "t": 98.98,
+      "file": "tile-clicks.flac",
+      "gainDb": -14,
+      "durSec": 0.25,
+      "note": "ch0 pic 4 hot soup"
+    },
+    {
+      "t": 100.75,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch1 thermal viewport enter"
+    },
+    {
+      "t": 105.09,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -14.5,
+      "durSec": 0.55,
+      "note": "ch1 fast motion burst"
+    },
+    {
+      "t": 110.92,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch1 500 m/s bar"
+    },
+    {
+      "t": 112.88,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14.5,
+      "durSec": 0.36,
+      "note": "ch1 jet compare"
+    },
+    {
+      "t": 115.64,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch1 billiard stage"
+    },
+    {
+      "t": 120.56,
+      "file": "tile-clicks.flac",
+      "gainDb": -12.5,
+      "durSec": 0.3,
+      "note": "ch1 collision clack"
+    },
+    {
+      "t": 124.75,
+      "file": "whoosh-deep.flac",
+      "gainDb": -14,
+      "durSec": 1.15,
+      "note": "ch1 cooling slowdown"
+    },
+    {
+      "t": 128.11,
+      "file": "water-plunge.flac",
+      "gainDb": -13,
+      "durSec": 0.7,
+      "note": "ch1 condense liquid"
+    },
+    {
+      "t": 129.82,
+      "file": "padlock-close.flac",
+      "gainDb": -12.5,
+      "durSec": 0.32,
+      "note": "ch1 crystal lattice lock"
+    },
+    {
+      "t": 132.43,
+      "file": "relay-click.flac",
+      "gainDb": -13.5,
+      "durSec": 0.36,
+      "note": "ch1 paradox card"
+    },
+    {
+      "t": 136.36,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch1 ultracold gas question"
+    },
+    {
+      "t": 141.36,
+      "file": "padlock-close.flac",
+      "gainDb": -13.5,
+      "durSec": 0.32,
+      "note": "ch1 70-year lock"
+    },
+    {
+      "t": 149.13,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1.1,
+      "note": "ch1 de Broglie 1924"
+    },
+    {
+      "t": 153.72,
+      "file": "whoosh-fast.flac",
+      "gainDb": -15,
+      "durSec": 0.36,
+      "note": "ch1 particle wave trail"
+    },
+    {
+      "t": 156.95,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch1 hot sphere zoom"
+    },
+    {
+      "t": 162.3,
+      "file": "tile-clicks.flac",
+      "gainDb": -13.5,
+      "durSec": 0.3,
+      "note": "ch1 hard sphere badge"
+    },
+    {
+      "t": 163.89,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch1 wave stretch stage"
+    },
+    {
+      "t": 171.86,
+      "file": "whoosh-deep.flac",
+      "gainDb": -14.5,
+      "durSec": 1.35,
+      "note": "ch1 wave stretches wide"
+    },
+    {
+      "t": 177.61,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1.05,
+      "note": "ch1 1000x scale bar"
+    },
+    {
+      "t": 183.06,
+      "file": "water-plunge.flac",
+      "gainDb": -13,
+      "durSec": 0.7,
+      "note": "ch1 pond ripple morph"
+    },
+    {
+      "t": 185.79,
+      "file": "relay-click.flac",
+      "gainDb": -13.5,
+      "durSec": 0.36,
+      "note": "ch1 density catch"
+    },
+    {
+      "t": 189.79,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch1 normal air density"
+    },
+    {
+      "t": 193.23,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch1 3-body collision"
+    },
+    {
+      "t": 195.35,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1.4,
+      "note": "ch1 3-body molecule impact"
+    },
+    {
+      "t": 195.49,
+      "file": "electric-zap.flac",
+      "gainDb": -15,
+      "durSec": 0.2,
+      "note": "ch1 dimer lock"
+    },
+    {
+      "t": 198.06,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.36,
+      "note": "ch1 third atom fling"
+    },
+    {
+      "t": 201.42,
+      "file": "glass-ting.flac",
+      "gainDb": -15.5,
+      "durSec": 0.9,
+      "note": "ch1 frost needles"
+    },
+    {
+      "t": 204.32,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch1 vacuum chamber enter"
+    },
+    {
+      "t": 206.45,
+      "file": "whoosh-deep.flac",
+      "gainDb": -12.5,
+      "durSec": 1.35,
+      "note": "ch1 vacuum pump exhaust"
+    },
+    {
+      "t": 210.93,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1,
+      "note": "ch1 100k thinner badge"
+    },
+    {
+      "t": 218.07,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch1 crashes suppressed"
+    },
+    {
+      "t": 226.56,
+      "file": "bubbles-burst.flac",
+      "gainDb": -16,
+      "durSec": 1,
+      "note": "ch1 overlapping pond waves"
+    },
+    {
+      "t": 230.12,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 1.25,
+      "note": "ch1 super-wave formed"
+    },
+    {
+      "t": 233.7,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch1 gate cliffhanger"
+    },
+    {
+      "t": 236.51,
+      "file": "padlock-close.flac",
+      "gainDb": -13,
+      "durSec": 0.32,
+      "note": "ch1 gate blocked"
+    },
+    {
+      "t": 239.89,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch2 chronometer enter"
+    },
+    {
+      "t": 241.65,
+      "file": "clock-tick.flac",
+      "gainDb": -16,
+      "durSec": 2,
+      "note": "ch2 chronometer rewind"
+    },
+    {
+      "t": 244.69,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch2 Dhaka node"
+    },
+    {
+      "t": 248.535,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch2 Bose card"
+    },
+    {
+      "t": 250.72,
+      "file": "card-riffle.flac",
+      "gainDb": -14.5,
+      "durSec": 0.85,
+      "note": "ch2 4-page paper send"
+    },
+    {
+      "t": 252.09,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1,
+      "note": "ch2 Berlin Einstein"
+    },
+    {
+      "t": 254.58,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch2 photons chamber"
+    },
+    {
+      "t": 257.37,
+      "file": "glass-ting.flac",
+      "gainDb": -15.5,
+      "durSec": 0.9,
+      "note": "ch2 indistinguishable glow"
+    },
+    {
+      "t": 260.13,
+      "file": "relay-click.flac",
+      "gainDb": -13.5,
+      "durSec": 0.36,
+      "note": "ch2 tags rejected"
+    },
+    {
+      "t": 263.92,
+      "file": "rubber-stamp.flac",
+      "gainDb": -13.5,
+      "durSec": 0.45,
+      "note": "ch2 translation card"
+    },
+    {
+      "t": 266.43,
+      "file": "whoosh-fast.flac",
+      "gainDb": -15,
+      "durSec": 0.36,
+      "note": "ch2 Einstein idea extend"
+    },
+    {
+      "t": 269.98,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch2 1924-25 extension"
+    },
+    {
+      "t": 273.1,
+      "file": "glass-ting.flac",
+      "gainDb": -15.5,
+      "durSec": 0.9,
+      "note": "ch2 ordinary atoms"
+    },
+    {
+      "t": 274.59,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.25,
+      "note": "ch2 energy ladder cool"
+    },
+    {
+      "t": 279.45,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1.5,
+      "note": "ch2 E0 wave"
+    },
+    {
+      "t": 282.35,
+      "file": "relay-click.flac",
+      "gainDb": -13.5,
+      "durSec": 0.36,
+      "note": "ch2 selection gate"
+    },
+    {
+      "t": 283.35,
+      "file": "padlock-close.flac",
+      "gainDb": -13,
+      "durSec": 0.32,
+      "note": "ch2 blocked atom"
+    },
+    {
+      "t": 288.87,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch2 two tribes enter"
+    },
+    {
+      "t": 290.85,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch2 tribe split"
+    },
+    {
+      "t": 292.43,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.2,
+      "note": "ch2 concert theater arcs"
+    },
+    {
+      "t": 294.98,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch2 Pauli grid"
+    },
+    {
+      "t": 299.19,
+      "file": "tile-clicks.flac",
+      "gainDb": -13,
+      "durSec": 0.45,
+      "note": "ch2 seats filled"
+    },
+    {
+      "t": 301.49,
+      "file": "padlock-close.flac",
+      "gainDb": -12.5,
+      "durSec": 0.32,
+      "note": "ch2 fermion bounce lock"
+    },
+    {
+      "t": 304.19,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch2 e p n badges"
+    },
+    {
+      "t": 309.21,
+      "file": "servo-arm.flac",
+      "gainDb": -15.5,
+      "durSec": 1.05,
+      "note": "ch2 orbital shells build"
+    },
+    {
+      "t": 312.98,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1,
+      "note": "ch2 Pauli solid pressure"
+    },
+    {
+      "t": 315.24,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch2 boson rules"
+    },
+    {
+      "t": 320.433,
+      "file": "padlock-open.flac",
+      "gainDb": -13,
+      "durSec": 0.26,
+      "note": "ch2 VIP sanctuary open"
+    },
+    {
+      "t": 322.88,
+      "file": "wing-flutter.flac",
+      "gainDb": -13.5,
+      "durSec": 0.95,
+      "note": "ch2 16 bosons rush E0"
+    },
+    {
+      "t": 328.32,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1.45,
+      "note": "ch2 Bose enhancement"
+    },
+    {
+      "t": 331.88,
+      "file": "relay-click.flac",
+      "gainDb": -13,
+      "durSec": 0.36,
+      "note": "ch2 objection sting"
+    },
+    {
+      "t": 333.12,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch2 fermion constituent recap"
+    },
+    {
+      "t": 337.44,
+      "file": "glass-ting.flac",
+      "gainDb": -15.5,
+      "durSec": 0.9,
+      "note": "ch2 paradox arrow"
+    },
+    {
+      "t": 341.27,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch2 Rb-87 tally"
+    },
+    {
+      "t": 344.62,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch2 Rb-87 card"
+    },
+    {
+      "t": 346.48,
+      "file": "screen-tap.flac",
+      "gainDb": -13,
+      "durSec": 0.096,
+      "note": "ch2 Rb protons"
+    },
+    {
+      "t": 347.47,
+      "file": "screen-tap.flac",
+      "gainDb": -13,
+      "durSec": 0.096,
+      "note": "ch2 Rb neutrons"
+    },
+    {
+      "t": 349.1,
+      "file": "screen-tap.flac",
+      "gainDb": -13,
+      "durSec": 0.096,
+      "note": "ch2 Rb electrons"
+    },
+    {
+      "t": 352.04,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 0.95,
+      "note": "ch2 124 even total"
+    },
+    {
+      "t": 356.8,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch2 whole integer spin"
+    },
+    {
+      "t": 359.88,
+      "file": "electric-zap.flac",
+      "gainDb": -15,
+      "durSec": 0.22,
+      "note": "ch2 Rb boson halo"
+    },
+    {
+      "t": 361.6,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch2 Na-23 card"
+    },
+    {
+      "t": 364.02,
+      "file": "screen-tap.flac",
+      "gainDb": -13,
+      "durSec": 0.096,
+      "note": "ch2 Na protons"
+    },
+    {
+      "t": 365.28,
+      "file": "screen-tap.flac",
+      "gainDb": -13,
+      "durSec": 0.096,
+      "note": "ch2 Na neutrons"
+    },
+    {
+      "t": 366.19,
+      "file": "screen-tap.flac",
+      "gainDb": -13,
+      "durSec": 0.096,
+      "note": "ch2 Na electrons"
+    },
+    {
+      "t": 367.54,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 0.9,
+      "note": "ch2 34 even total"
+    },
+    {
+      "t": 368.99,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch2 odd card"
+    },
+    {
+      "t": 371.9,
+      "file": "vault-clank.flac",
+      "gainDb": -14.5,
+      "durSec": 0.65,
+      "note": "ch2 odd rebound"
+    },
+    {
+      "t": 374.63,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch2 pair bond"
+    },
+    {
+      "t": 377.77,
+      "file": "padlock-open.flac",
+      "gainDb": -12.5,
+      "durSec": 0.26,
+      "note": "ch2 duo pass gate"
+    },
+    {
+      "t": 380.53,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.25,
+      "note": "ch2 doubt barrier"
+    },
+    {
+      "t": 385.065,
+      "file": "electric-zap.flac",
+      "gainDb": -15,
+      "durSec": 0.22,
+      "note": "ch2 nanokelvin card"
+    },
+    {
+      "t": 387.8,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1.5,
+      "note": "ch2 cliffhanger"
+    },
+    {
+      "t": 390.37,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch3 wait card"
+    },
+    {
+      "t": 392.33,
+      "file": "electric-zap.flac",
+      "gainDb": -14.5,
+      "durSec": 0.22,
+      "note": "ch3 laser blast beam"
+    },
+    {
+      "t": 396.35,
+      "file": "blade-slice.flac",
+      "gainDb": -13.5,
+      "durSec": 0.51,
+      "note": "ch3 cut steel"
+    },
+    {
+      "t": 398.63,
+      "file": "pop-soft.flac",
+      "gainDb": -11.5,
+      "durSec": 0.06,
+      "note": "ch3 pop balloon"
+    },
+    {
+      "t": 399.9,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -14.5,
+      "durSec": 0.55,
+      "note": "ch3 heat up badge"
+    },
+    {
+      "t": 406.8,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14.5,
+      "durSec": 0.38,
+      "note": "ch3 two facts transition"
+    },
+    {
+      "t": 408.81,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch3 fact 1 speed"
+    },
+    {
+      "t": 413.57,
+      "file": "tile-clicks.flac",
+      "gainDb": -13,
+      "durSec": 0.32,
+      "note": "ch3 fact 2 photon kick"
+    },
+    {
+      "t": 415.6,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch3 regular lasers enter"
+    },
+    {
+      "t": 419.795,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -14.5,
+      "durSec": 0.55,
+      "note": "ch3 thermal jitter"
+    },
+    {
+      "t": 421.09,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch3 1975 proposal"
+    },
+    {
+      "t": 422.56,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch3 Haensch Schawlow"
+    },
+    {
+      "t": 427.6,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch3 Chu trio"
+    },
+    {
+      "t": 432.62,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 1.15,
+      "note": "ch3 1997 Nobel badge"
+    },
+    {
+      "t": 435.61,
+      "file": "servo-arm.flac",
+      "gainDb": -15.5,
+      "durSec": 1.1,
+      "note": "ch3 tune below peak"
+    },
+    {
+      "t": 438.28,
+      "file": "glass-ting.flac",
+      "gainDb": -15.5,
+      "durSec": 0.9,
+      "note": "ch3 resonance curve"
+    },
+    {
+      "t": 442.22,
+      "file": "rubber-stamp.flac",
+      "gainDb": -13.5,
+      "durSec": 0.45,
+      "note": "ch3 red-detuned stamp"
+    },
+    {
+      "t": 443.9,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch3 stationary chamber"
+    },
+    {
+      "t": 447.67,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14.5,
+      "durSec": 0.38,
+      "note": "ch3 photons pass through"
+    },
+    {
+      "t": 450.55,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch3 moving atom track"
+    },
+    {
+      "t": 453.14,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.15,
+      "note": "ch3 hailstorm stage"
+    },
+    {
+      "t": 455.79,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch3 hail still card"
+    },
+    {
+      "t": 460.818,
+      "file": "tile-clicks.flac",
+      "gainDb": -12.5,
+      "durSec": 0.48,
+      "note": "ch3 hail head-on hits"
+    },
+    {
+      "t": 463.615,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch3 Doppler hero stage"
+    },
+    {
+      "t": 471.11,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1,
+      "note": "ch3 front beam blueshift"
+    },
+    {
+      "t": 476.5,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch3 head-on braking kick"
+    },
+    {
+      "t": 481.65,
+      "file": "relay-click.flac",
+      "gainDb": -14,
+      "durSec": 0.36,
+      "note": "ch3 rear beam ignored"
+    },
+    {
+      "t": 487.32,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch3 re-emission stage"
+    },
+    {
+      "t": 491.5,
+      "file": "wing-flutter.flac",
+      "gainDb": -13.5,
+      "durSec": 0.9,
+      "note": "ch3 random compass emit"
+    },
+    {
+      "t": 495.35,
+      "file": "tile-clicks.flac",
+      "gainDb": -13.5,
+      "durSec": 0.65,
+      "note": "ch3 10k cycles badge"
+    },
+    {
+      "t": 499.64,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch3 random sum 0"
+    },
+    {
+      "t": 501.8,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1.45,
+      "note": "ch3 net braking add up"
+    },
+    {
+      "t": 505.41,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13,
+      "durSec": 1.25,
+      "note": "ch3 6-beam molasses enter"
+    },
+    {
+      "t": 512.42,
+      "file": "bubbles-burst.flac",
+      "gainDb": -16,
+      "durSec": 0.95,
+      "note": "ch3 molasses cloud"
+    },
+    {
+      "t": 517.28,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch3 speed gauge stroll"
+    },
+    {
+      "t": 519.605,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 1.15,
+      "note": "ch3 microkelvin drop"
+    },
+    {
+      "t": 526.14,
+      "file": "pop-soft.flac",
+      "gainDb": -11.5,
+      "durSec": 0.06,
+      "note": "ch3 LikePromptToast enter"
+    },
+    {
+      "t": 526.94,
+      "file": "screen-tap.flac",
+      "gainDb": -11.5,
+      "durSec": 0.096,
+      "note": "ch3 LikePromptToast click"
+    },
+    {
+      "t": 533.43,
+      "file": "padlock-close.flac",
+      "gainDb": -12.5,
+      "durSec": 0.32,
+      "note": "ch3 photon recoil floor"
+    },
+    {
+      "t": 537.63,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch3 lasers off card"
+    },
+    {
+      "t": 540.24,
+      "file": "relay-click.flac",
+      "gainDb": -12.5,
+      "durSec": 0.36,
+      "note": "ch3 lasers switch off"
+    },
+    {
+      "t": 540.36,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1.55,
+      "note": "ch3 nK plunge cliffhanger"
+    },
+    {
+      "t": 542.589,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch4 opening bridge card"
+    },
+    {
+      "t": 547.299,
+      "file": "relay-click.flac",
+      "gainDb": -13,
+      "durSec": 0.36,
+      "note": "ch4 lasers off toggle"
+    },
+    {
+      "t": 549.469,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch4 dinner trick card"
+    },
+    {
+      "t": 553.159,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch4 hot soup stage"
+    },
+    {
+      "t": 555.309,
+      "file": "whoosh-deep.flac",
+      "gainDb": -14.5,
+      "durSec": 1.1,
+      "note": "ch4 soup breeze"
+    },
+    {
+      "t": 557.939,
+      "file": "bubbles-burst.flac",
+      "gainDb": -16.5,
+      "durSec": 0.9,
+      "note": "ch4 steam escape"
+    },
+    {
+      "t": 562.829,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.42,
+      "note": "ch4 blow steam away"
+    },
+    {
+      "t": 564.639,
+      "file": "tile-clicks.flac",
+      "gainDb": -13.5,
+      "durSec": 0.45,
+      "note": "ch4 survivor collisions"
+    },
+    {
+      "t": 567.649,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1,
+      "note": "ch4 lower avg temp"
+    },
+    {
+      "t": 571.109,
+      "file": "rubber-stamp.flac",
+      "gainDb": -13.5,
+      "durSec": 0.45,
+      "note": "ch4 evap cooling stamp"
+    },
+    {
+      "t": 572.929,
+      "file": "relay-click.flac",
+      "gainDb": -13,
+      "durSec": 0.36,
+      "note": "ch4 wait container"
+    },
+    {
+      "t": 576.784,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch4 microkelvin cup card"
+    },
+    {
+      "t": 578.509,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch4 glass wall stage"
+    },
+    {
+      "t": 582.349,
+      "file": "electric-spark-crackle.flac",
+      "gainDb": -14.5,
+      "durSec": 0.65,
+      "note": "ch4 wall contact boil"
+    },
+    {
+      "t": 585.689,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.2,
+      "note": "ch4 vacuum suspend stage"
+    },
+    {
+      "t": 588.629,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1.05,
+      "note": "ch4 magnetic bowl curve"
+    },
+    {
+      "t": 591.039,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch4 dipole settle"
+    },
+    {
+      "t": 594.979,
+      "file": "padlock-open.flac",
+      "gainDb": -13,
+      "durSec": 0.26,
+      "note": "ch4 zero wall touch"
+    },
+    {
+      "t": 598.139,
+      "file": "servo-arm.flac",
+      "gainDb": -15.5,
+      "durSec": 0.9,
+      "note": "ch4 RF rim lower"
+    },
+    {
+      "t": 598.349,
+      "file": "radio-static.flac",
+      "gainDb": -24.5,
+      "durSec": 1.6,
+      "note": "ch4 RF wave tone"
+    },
+    {
+      "t": 603.239,
+      "file": "electric-zap.flac",
+      "gainDb": -15,
+      "durSec": 0.22,
+      "note": "ch4 pole flip sting"
+    },
+    {
+      "t": 608.119,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14.5,
+      "durSec": 0.42,
+      "note": "ch4 hot spill out"
+    },
+    {
+      "t": 611.049,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch4 sacrifice card"
+    },
+    {
+      "t": 615.739,
+      "file": "tile-clicks.flac",
+      "gainDb": -14,
+      "durSec": 0.42,
+      "note": "ch4 survivors share"
+    },
+    {
+      "t": 620.109,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1.55,
+      "note": "ch4 tens of nK drop"
+    },
+    {
+      "t": 620.119,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 1.15,
+      "note": "ch4 tens of nK ring"
+    },
+    {
+      "t": 622.279,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.15,
+      "note": "ch4 June 5 1995 JILA"
+    },
+    {
+      "t": 627.709,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch4 Cornell Wieman"
+    },
+    {
+      "t": 632.914,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch4 Rb-87 species card"
+    },
+    {
+      "t": 633.869,
+      "file": "screen-tap.flac",
+      "gainDb": -12.5,
+      "durSec": 0.096,
+      "note": "ch4 170 nK stat"
+    },
+    {
+      "t": 636.809,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch4 2000 atoms"
+    },
+    {
+      "t": 639.689,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 1.15,
+      "note": "ch4 first BEC"
+    },
+    {
+      "t": 643.789,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch4 MIT card glide"
+    },
+    {
+      "t": 645.779,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch4 Ketterle name card"
+    },
+    {
+      "t": 649.209,
+      "file": "bubbles-burst.flac",
+      "gainDb": -16,
+      "durSec": 0.9,
+      "note": "ch4 500k Na atoms"
+    },
+    {
+      "t": 654.529,
+      "file": "impact-deep.flac",
+      "gainDb": -11,
+      "durSec": 1.45,
+      "note": "ch4 2001 Nobel sub"
+    },
+    {
+      "t": 654.539,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 1.25,
+      "note": "ch4 2001 Nobel chime"
+    },
+    {
+      "t": 657.549,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch4 proof stage"
+    },
+    {
+      "t": 658.719,
+      "file": "relay-click.flac",
+      "gainDb": -12.5,
+      "durSec": 0.36,
+      "note": "ch4 bowl switched off"
+    },
+    {
+      "t": 660.819,
+      "file": "whoosh-deep.flac",
+      "gainDb": -14.5,
+      "durSec": 1.05,
+      "note": "ch4 fall expand"
+    },
+    {
+      "t": 663.039,
+      "file": "dslr-shutter.flac",
+      "gainDb": -12.5,
+      "durSec": 0.42,
+      "note": "ch4 shadow camera"
+    },
+    {
+      "t": 665.669,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch4 thermal hill plot"
+    },
+    {
+      "t": 669.119,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch4 blurry hill label"
+    },
+    {
+      "t": 671.929,
+      "file": "servo-arm.flac",
+      "gainDb": -16,
+      "durSec": 0.65,
+      "note": "ch4 drop colder"
+    },
+    {
+      "t": 673.669,
+      "file": "impact-deep.flac",
+      "gainDb": -9.5,
+      "durSec": 1.85,
+      "note": "ch4 spike shoot up sub"
+    },
+    {
+      "t": 673.679,
+      "file": "glass-ting.flac",
+      "gainDb": -14,
+      "durSec": 1.45,
+      "note": "ch4 spike chime"
+    },
+    {
+      "t": 681.119,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch4 near-zero box"
+    },
+    {
+      "t": 683.999,
+      "file": "clock-tick.flac",
+      "gainDb": -16.5,
+      "durSec": 1.45,
+      "note": "ch4 70 years bar"
+    },
+    {
+      "t": 686.809,
+      "file": "dslr-shutter.flac",
+      "gainDb": -13.5,
+      "durSec": 0.42,
+      "note": "ch4 closing camera click"
+    },
+    {
+      "t": 690.658,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch5 ripples bridge enter"
+    },
+    {
+      "t": 691.458,
+      "file": "bubbles-burst.flac",
+      "gainDb": -16.5,
+      "durSec": 0.9,
+      "note": "ch5 ripples phase lock"
+    },
+    {
+      "t": 695.018,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch5 chalkboard enter"
+    },
+    {
+      "t": 697.048,
+      "file": "dslr-shutter.flac",
+      "gainDb": -12.5,
+      "durSec": 0.42,
+      "note": "ch5 camera sensor shutter"
+    },
+    {
+      "t": 702.248,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 1.05,
+      "note": "ch5 four experiments lock"
+    },
+    {
+      "t": 704.228,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch5 exp1 intro"
+    },
+    {
+      "t": 708.598,
+      "file": "screen-tap.flac",
+      "gainDb": -12.5,
+      "durSec": 0.096,
+      "note": "ch5 MIT 1997 card"
+    },
+    {
+      "t": 712.128,
+      "file": "blade-slice.flac",
+      "gainDb": -13.5,
+      "durSec": 0.51,
+      "note": "ch5 laser light slice"
+    },
+    {
+      "t": 717.808,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.15,
+      "note": "ch5 clouds drop"
+    },
+    {
+      "t": 719.678,
+      "file": "bubbles-burst.flac",
+      "gainDb": -16,
+      "durSec": 0.95,
+      "note": "ch5 wave overlap"
+    },
+    {
+      "t": 721.438,
+      "file": "tile-clicks.flac",
+      "gainDb": -13,
+      "durSec": 0.45,
+      "note": "ch5 billiard balls mix"
+    },
+    {
+      "t": 725.358,
+      "file": "dslr-shutter.flac",
+      "gainDb": -12.5,
+      "durSec": 0.42,
+      "note": "ch5 MIT camera capture"
+    },
+    {
+      "t": 728.608,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1,
+      "note": "ch5 bright dark stripes"
+    },
+    {
+      "t": 733.278,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch5 crests doubled"
+    },
+    {
+      "t": 738.388,
+      "file": "relay-click.flac",
+      "gainDb": -13,
+      "durSec": 0.36,
+      "note": "ch5 crests cancel"
+    },
+    {
+      "t": 741.658,
+      "file": "rubber-stamp.flac",
+      "gainDb": -13.5,
+      "durSec": 0.45,
+      "note": "ch5 matter cancel stamp"
+    },
+    {
+      "t": 744.478,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1.5,
+      "note": "ch5 zero atoms badge sub"
+    },
+    {
+      "t": 744.488,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 1.15,
+      "note": "ch5 zero atoms badge chime"
+    },
+    {
+      "t": 745.798,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch5 exp2 enter"
+    },
+    {
+      "t": 750.188,
+      "file": "whoosh-fast.flac",
+      "gainDb": -15,
+      "durSec": 0.4,
+      "note": "ch5 stir hot coffee"
+    },
+    {
+      "t": 754.568,
+      "file": "padlock-close.flac",
+      "gainDb": -13,
+      "durSec": 0.32,
+      "note": "ch5 coffee drag lock"
+    },
+    {
+      "t": 755.778,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.15,
+      "note": "ch5 BEC stir glide"
+    },
+    {
+      "t": 760.158,
+      "file": "relay-click.flac",
+      "gainDb": -13,
+      "durSec": 0.36,
+      "note": "ch5 smooth swirl forbidden"
+    },
+    {
+      "t": 765.488,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch5 unbroken quantum wave"
+    },
+    {
+      "t": 768.638,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch5 punch vortices"
+    },
+    {
+      "t": 768.768,
+      "file": "bubbles-burst.flac",
+      "gainDb": -16,
+      "durSec": 0.9,
+      "note": "ch5 vortex swirl"
+    },
+    {
+      "t": 772.268,
+      "file": "screen-tap.flac",
+      "gainDb": -13,
+      "durSec": 0.096,
+      "note": "ch5 quantized vortices badge"
+    },
+    {
+      "t": 775.268,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 1.1,
+      "note": "ch5 triangular grid lock"
+    },
+    {
+      "t": 777.438,
+      "file": "impact-deep.flac",
+      "gainDb": -11,
+      "durSec": 1.4,
+      "note": "ch5 frictionless badge"
+    },
+    {
+      "t": 780.098,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch5 exp3 atom laser"
+    },
+    {
+      "t": 782.988,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch5 tap small leak"
+    },
+    {
+      "t": 785.848,
+      "file": "servo-arm.flac",
+      "gainDb": -15.5,
+      "durSec": 0.75,
+      "note": "ch5 RF tap valve"
+    },
+    {
+      "t": 786.028,
+      "file": "radio-static.flac",
+      "gainDb": -24.5,
+      "durSec": 1.2,
+      "note": "ch5 RF tap carrier"
+    },
+    {
+      "t": 787.618,
+      "file": "tile-clicks.flac",
+      "gainDb": -13.5,
+      "durSec": 0.5,
+      "note": "ch5 showerhead drops"
+    },
+    {
+      "t": 791.368,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 1.15,
+      "note": "ch5 synchronized beam"
+    },
+    {
+      "t": 794.968,
+      "file": "screen-tap.flac",
+      "gainDb": -12.5,
+      "durSec": 0.096,
+      "note": "ch5 optical laser pill"
+    },
+    {
+      "t": 797.238,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch5 atom laser pill"
+    },
+    {
+      "t": 797.328,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1,
+      "note": "ch5 atom laser chime"
+    },
+    {
+      "t": 800.438,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch5 exp4 slow light"
+    },
+    {
+      "t": 804.538,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14.5,
+      "durSec": 0.36,
+      "note": "ch5 light races intro"
+    },
+    {
+      "t": 807.518,
+      "file": "electric-zap.flac",
+      "gainDb": -15,
+      "durSec": 0.22,
+      "note": "ch5 vacuum light streak"
+    },
+    {
+      "t": 810.118,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch5 1999 Hau milestone"
+    },
+    {
+      "t": 813.538,
+      "file": "servo-arm.flac",
+      "gainDb": -15.5,
+      "durSec": 0.7,
+      "note": "ch5 coupling laser arm"
+    },
+    {
+      "t": 814.758,
+      "file": "whoosh-deep.flac",
+      "gainDb": -14,
+      "durSec": 1.1,
+      "note": "ch5 probe pulse enter"
+    },
+    {
+      "t": 820.448,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1.5,
+      "note": "ch5 18m slower sub"
+    },
+    {
+      "t": 824.018,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch5 17ms bicycle speed"
+    },
+    {
+      "t": 828.468,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch5 2001 stopped light stage"
+    },
+    {
+      "t": 829.958,
+      "file": "padlock-close.flac",
+      "gainDb": -12.5,
+      "durSec": 0.32,
+      "note": "ch5 light paused lock"
+    },
+    {
+      "t": 834.508,
+      "file": "sonar-ping.flac",
+      "gainDb": -15.5,
+      "durSec": 1.05,
+      "note": "ch5 spin wave imprint"
+    },
+    {
+      "t": 836.468,
+      "file": "padlock-open.flac",
+      "gainDb": -12.5,
+      "durSec": 0.26,
+      "note": "ch5 pulse released"
+    },
+    {
+      "t": 836.568,
+      "file": "glass-ting.flac",
+      "gainDb": -14,
+      "durSec": 1.35,
+      "note": "ch5 release chime"
+    },
+    {
+      "t": 838.91,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch6 opening trap"
+    },
+    {
+      "t": 844.28,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1.45,
+      "note": "ch6 gravity obstacle"
+    },
+    {
+      "t": 845.65,
+      "file": "relay-click.flac",
+      "gainDb": -12.5,
+      "durSec": 0.36,
+      "note": "ch6 bowl switched off"
+    },
+    {
+      "t": 849.44,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.05,
+      "note": "ch6 gravity yank"
+    },
+    {
+      "t": 851.5,
+      "file": "padlock-close.flac",
+      "gainDb": -12.5,
+      "durSec": 0.32,
+      "note": "ch6 ms floor hit"
+    },
+    {
+      "t": 853.47,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14.5,
+      "durSec": 0.38,
+      "note": "ch6 hold against gravity"
+    },
+    {
+      "t": 854.95,
+      "file": "servo-arm.flac",
+      "gainDb": -15.5,
+      "durSec": 0.8,
+      "note": "ch6 squeeze coils"
+    },
+    {
+      "t": 857.07,
+      "file": "electric-zap.flac",
+      "gainDb": -16,
+      "durSec": 0.22,
+      "note": "ch6 squeeze disturb zap"
+    },
+    {
+      "t": 860.68,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13.5,
+      "durSec": 0.42,
+      "note": "ch6 lab to orbit"
+    },
+    {
+      "t": 860.82,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 1.15,
+      "note": "ch6 orbit shimmer"
+    },
+    {
+      "t": 863.08,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch6 2018 ISS enter"
+    },
+    {
+      "t": 865.29,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1,
+      "note": "ch6 Cold Atom Lab"
+    },
+    {
+      "t": 869.85,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch6 entire optical table"
+    },
+    {
+      "t": 872.37,
+      "file": "screen-tap.flac",
+      "gainDb": -12.5,
+      "durSec": 0.096,
+      "note": "ch6 mini-fridge shrink"
+    },
+    {
+      "t": 874.74,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.15,
+      "note": "ch6 0g free fall"
+    },
+    {
+      "t": 879.21,
+      "file": "sonar-ping.flac",
+      "gainDb": -15.5,
+      "durSec": 1,
+      "note": "ch6 over 1s float"
+    },
+    {
+      "t": 884.69,
+      "file": "bubbles-burst.flac",
+      "gainDb": -16,
+      "durSec": 0.9,
+      "note": "ch6 dual species Rb+K"
+    },
+    {
+      "t": 888.48,
+      "file": "glass-ting.flac",
+      "gainDb": -14.5,
+      "durSec": 1.15,
+      "note": "ch6 orbit interferometry"
+    },
+    {
+      "t": 891.69,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch6 Bremen tower stage"
+    },
+    {
+      "t": 893.94,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch6 120m drop tower"
+    },
+    {
+      "t": 895.89,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.25,
+      "note": "ch6 lensed rubidium wave"
+    },
+    {
+      "t": 898.36,
+      "file": "impact-deep.flac",
+      "gainDb": -10.5,
+      "durSec": 1.55,
+      "note": "ch6 38 pK sub"
+    },
+    {
+      "t": 898.37,
+      "file": "glass-ting.flac",
+      "gainDb": -14,
+      "durSec": 1.25,
+      "note": "ch6 38 pK chime"
+    },
+    {
+      "t": 900.13,
+      "file": "tile-clicks.flac",
+      "gainDb": -13.5,
+      "durSec": 0.45,
+      "note": "ch6 38 trillionths tick"
+    },
+    {
+      "t": 904.81,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.4,
+      "note": "ch6 confirmed vs frontier"
+    },
+    {
+      "t": 908.92,
+      "file": "rubber-stamp.flac",
+      "gainDb": -13.5,
+      "durSec": 0.45,
+      "note": "ch6 confirmed stamp"
+    },
+    {
+      "t": 910.5,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch6 gravity sensor pillar"
+    },
+    {
+      "t": 915.24,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1,
+      "note": "ch6 space proved check"
+    },
+    {
+      "t": 918.41,
+      "file": "tile-clicks.flac",
+      "gainDb": -13.5,
+      "durSec": 0.45,
+      "note": "ch6 optical lattice grid"
+    },
+    {
+      "t": 921.45,
+      "file": "electric-zap.flac",
+      "gainDb": -15,
+      "durSec": 0.22,
+      "note": "ch6 quantum simulator"
+    },
+    {
+      "t": 923.52,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch6 complex materials card"
+    },
+    {
+      "t": 927.27,
+      "file": "whoosh-deep.flac",
+      "gainDb": -13.5,
+      "durSec": 1.15,
+      "note": "ch6 live frontier nav"
+    },
+    {
+      "t": 931.56,
+      "file": "sonar-ping.flac",
+      "gainDb": -15.5,
+      "durSec": 0.95,
+      "note": "ch6 GPS-free sensing"
+    },
+    {
+      "t": 935.21,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1,
+      "note": "ch6 Sagnac phase shift"
+    },
+    {
+      "t": 939.4,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch6 craft icons"
+    },
+    {
+      "t": 943.8,
+      "file": "relay-click.flac",
+      "gainDb": -13,
+      "durSec": 0.36,
+      "note": "ch6 zero satellite lock"
+    },
+    {
+      "t": 945.97,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch6 orbital interferometers"
+    },
+    {
+      "t": 948.91,
+      "file": "sonar-ping.flac",
+      "gainDb": -15.5,
+      "durSec": 0.9,
+      "note": "ch6 groundwater scan"
+    },
+    {
+      "t": 952.2,
+      "file": "glass-ting.flac",
+      "gainDb": -15,
+      "durSec": 1.05,
+      "note": "ch6 equivalence card"
+    },
+    {
+      "t": 955.46,
+      "file": "impact-deep.flac",
+      "gainDb": -11,
+      "durSec": 1.35,
+      "note": "ch6 dark matter GW"
+    },
+    {
+      "t": 959.08,
+      "file": "relay-click.flac",
+      "gainDb": -13,
+      "durSec": 0.36,
+      "note": "ch6 hurdle stage"
+    },
+    {
+      "t": 962,
+      "file": "screen-tap.flac",
+      "gainDb": -13,
+      "durSec": 0.096,
+      "note": "ch6 row1 vacuum"
+    },
+    {
+      "t": 963.22,
+      "file": "screen-tap.flac",
+      "gainDb": -13,
+      "durSec": 0.096,
+      "note": "ch6 row2 lasers"
+    },
+    {
+      "t": 964.63,
+      "file": "screen-tap.flac",
+      "gainDb": -13,
+      "durSec": 0.096,
+      "note": "ch6 row3 shields"
+    },
+    {
+      "t": 966.13,
+      "file": "vault-clank.flac",
+      "gainDb": -14,
+      "durSec": 0.65,
+      "note": "ch6 field chassis"
+    },
+    {
+      "t": 968.32,
+      "file": "padlock-close.flac",
+      "gainDb": -12.5,
+      "durSec": 0.32,
+      "note": "ch6 miniaturization lock"
+    },
+    {
+      "t": 970.67,
+      "file": "whoosh-fast.flac",
+      "gainDb": -13.5,
+      "durSec": 0.42,
+      "note": "ch6 recap stage"
+    },
+    {
+      "t": 972.92,
+      "file": "pop-soft.flac",
+      "gainDb": -12.5,
+      "durSec": 0.06,
+      "note": "ch6 recap atoms cool"
+    },
+    {
+      "t": 975.35,
+      "file": "bubbles-burst.flac",
+      "gainDb": -16,
+      "durSec": 0.85,
+      "note": "ch6 pic1 ripples"
+    },
+    {
+      "t": 978.94,
+      "file": "padlock-open.flac",
+      "gainDb": -13,
+      "durSec": 0.26,
+      "note": "ch6 pic2 VIP seats"
+    },
+    {
+      "t": 984.04,
+      "file": "tile-clicks.flac",
+      "gainDb": -13,
+      "durSec": 0.4,
+      "note": "ch6 pic3 hailstorm"
+    },
+    {
+      "t": 987.19,
+      "file": "whoosh-deep.flac",
+      "gainDb": -14.5,
+      "durSec": 0.9,
+      "note": "ch6 pic4 hot soup"
+    },
+    {
+      "t": 990.47,
+      "file": "impact-deep.flac",
+      "gainDb": -10,
+      "durSec": 1.65,
+      "note": "ch6 standing wave sub"
+    },
+    {
+      "t": 990.48,
+      "file": "glass-ting.flac",
+      "gainDb": -14,
+      "durSec": 1.35,
+      "note": "ch6 standing wave chime"
+    },
+    {
+      "t": 992.87,
+      "file": "whoosh-fast.flac",
+      "gainDb": -14,
+      "durSec": 0.38,
+      "note": "ch6 AB fork enter"
+    },
+    {
+      "t": 994.85,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch6 option A card"
+    },
+    {
+      "t": 998.83,
+      "file": "pop-soft.flac",
+      "gainDb": -12,
+      "durSec": 0.06,
+      "note": "ch6 option B card"
+    },
+    {
+      "t": 1004.34,
+      "file": "screen-tap.flac",
+      "gainDb": -12.5,
+      "durSec": 0.096,
+      "note": "ch6 comment CTA pill"
+    },
+    {
+      "t": 1009.19,
+      "file": "glass-ting.flac",
+      "gainDb": -14,
+      "durSec": 1.35,
+      "note": "ch6 subscribe chime"
+    },
+    {
+      "t": 1009.27,
+      "file": "pop-soft.flac",
+      "gainDb": -11.5,
+      "durSec": 0.06,
+      "note": "ch6 subscribe click"
+    }
+  ]
+}
